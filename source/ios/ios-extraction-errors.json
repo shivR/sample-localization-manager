@@ -1,0 +1,33 @@
+{
+  "platform": "ios",
+  "repository": "ethos-ios",
+  "commitSha": "4befed0373354b07ee77da921e27fa3ca78d320b",
+  "extractionVersion": "1.0",
+  "totalErrorsCount": 3,
+  "errors": [
+    {
+      "id": "err-defective-key-popmenudict",
+      "filePath": "en.lproj/Localizable.strings",
+      "lineNumber": 19,
+      "construct": "\\((popMenuDict[Constants.KeyName.kMenuTitle] as? String)!)",
+      "reason": "Interpolation expression literally written as key in Localizable.strings: \\((popMenuDict[Constants.KeyName.kMenuTitle] as? String)!)",
+      "severity": "HIGH_CORRUPTION"
+    },
+    {
+      "id": "err-dynamic-localstring-l485",
+      "filePath": "EthOS/ViewController/Chat Screens/Chat/ChatViewModel.swift",
+      "lineNumber": 485,
+      "construct": "description: localString(\"You must complete this Heat Map task on a laptop or desktop computer. Please go to \\(Constants.EthOSAPI.kDesktopLoginUrl) on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.\")",
+      "reason": "String interpolation used inside localString(...) argument; runtime key cannot match static translation table",
+      "severity": "HIGH_TECHNICAL_DEBT"
+    },
+    {
+      "id": "uncertain-ios-localizable-l19-popmenudict-constants-ke-389176cd",
+      "filePath": "en.lproj/Localizable.strings",
+      "lineNumber": 19,
+      "construct": "\\((popMenuDict[Constants.KeyName.kMenuTitle] as? String)!)",
+      "reason": "Uncertain classification candidate in \\((popMenuDict[Constants.KeyName.kMenuTitle] as? String)!)",
+      "severity": "LOW_AMBIGUITY"
+    }
+  ]
+}

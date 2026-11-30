@@ -1,0 +1,129 @@
+{
+  "platform": "android",
+  "repository": "ethos-android",
+  "commitSha": "4cb968a41f2d8175e2623cc4d15ec1544c791b9d",
+  "extractionVersion": "1.0",
+  "totalErrorsCount": 15,
+  "errors": [
+    {
+      "id": "err-uncertain-res-file_provider_name",
+      "filePath": "app/src/main/res/values/strings.xml",
+      "lineNumber": 19,
+      "construct": "<string name=\"file_provider_name\">.fileProvider</string>",
+      "reason": "Non-user-facing technical constant or empty value declared in strings.xml (translatable=False)",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-uncertain-res-textt",
+      "filePath": "app/src/main/res/values/strings.xml",
+      "lineNumber": 76,
+      "construct": "<string name=\"textt\">text/plain</string>",
+      "reason": "Non-user-facing technical constant or empty value declared in strings.xml (translatable=False)",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-mock-layout-activity_notific_test-l30",
+      "filePath": "app/src/main/res/layout/activity_notific_test.xml",
+      "lineNumber": 30,
+      "construct": "android:text=\"knklnnn\"",
+      "reason": "Design-time placeholder or mock data hardcoded in layout XML: 'knklnnn'",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-mock-layout-chips_ediitext-l10",
+      "filePath": "app/src/main/res/layout/chips_ediitext.xml",
+      "lineNumber": 10,
+      "construct": "android:text=\"Coffee\"",
+      "reason": "Design-time placeholder or mock data hardcoded in layout XML: 'Coffee'",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-mock-layout-content_project_details-l92",
+      "filePath": "app/src/main/res/layout/content_project_details.xml",
+      "lineNumber": 92,
+      "construct": "android:text=\"caksnklcnak\"",
+      "reason": "Design-time placeholder or mock data hardcoded in layout XML: 'caksnklcnak'",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-mock-layout-message_mcq_scale_left-l20",
+      "filePath": "app/src/main/res/layout/message_mcq_scale_left.xml",
+      "lineNumber": 20,
+      "construct": "android:text=\"acjasc\"",
+      "reason": "Design-time placeholder or mock data hardcoded in layout XML: 'acjasc'",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-mock-layout-message_mcq_scale_right-l16",
+      "filePath": "app/src/main/res/layout/message_mcq_scale_right.xml",
+      "lineNumber": 16,
+      "construct": "android:text=\"acjasc\"",
+      "reason": "Design-time placeholder or mock data hardcoded in layout XML: 'acjasc'",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-mock-layout-message_reply_layout-l42",
+      "filePath": "app/src/main/res/layout/message_reply_layout.xml",
+      "lineNumber": 42,
+      "construct": "android:text=\"asclmlsac\"",
+      "reason": "Design-time placeholder or mock data hardcoded in layout XML: 'asclmlsac'",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-mock-layout-message_reply_layout-l49",
+      "filePath": "app/src/main/res/layout/message_reply_layout.xml",
+      "lineNumber": 49,
+      "construct": "android:text=\"#asckamc\"",
+      "reason": "Design-time placeholder or mock data hardcoded in layout XML: '#asckamc'",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-mock-layout-notification_list_items-l27",
+      "filePath": "app/src/main/res/layout/notification_list_items.xml",
+      "lineNumber": 27,
+      "construct": "android:text=\"test\"",
+      "reason": "Design-time placeholder or mock data hardcoded in layout XML: 'test'",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-mock-layout-notification_list_items-l37",
+      "filePath": "app/src/main/res/layout/notification_list_items.xml",
+      "lineNumber": 37,
+      "construct": "android:text=\"test\"",
+      "reason": "Design-time placeholder or mock data hardcoded in layout XML: 'test'",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-mock-layout-tag_item_details-l25",
+      "filePath": "app/src/main/res/layout/tag_item_details.xml",
+      "lineNumber": 25,
+      "construct": "android:text=\"TextView\" />",
+      "reason": "Design-time placeholder or mock data hardcoded in layout XML: 'TextView'",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-menu-untranslated-home_menu-l10",
+      "filePath": "app/src/main/res/menu/home_menu.xml",
+      "lineNumber": 10,
+      "construct": "android:contentDescription=\"noNotificationContentDesc\"",
+      "reason": "Menu attribute contains internal identifier or unlocalized string: 'noNotificationContentDesc'",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-menu-untranslated-home_menu-l15",
+      "filePath": "app/src/main/res/menu/home_menu.xml",
+      "lineNumber": 15,
+      "construct": "android:title=\"Home_Menu\"",
+      "reason": "Menu attribute contains internal identifier or unlocalized string: 'Home_Menu'",
+      "severity": "UNCERTAIN_CANDIDATE"
+    },
+    {
+      "id": "err-corrupt-string-ethosauthutils",
+      "filePath": "app/src/main/java/com/pcg/ethos/utils/EthosAuthenticationUtils.java",
+      "lineNumber": 111,
+      "construct": "Html.fromHtml(\\\"<font color='#000000'>Your user role is currently set to view only. To change your user role, please contact the project owner or moderator.</font>",
+      "reason": "Java code call Html.fromHtml(...) literally embedded inside a string literal argument to setMessage()",
+      "severity": "HIGH_CORRUPTION"
+    }
+  ]
+}

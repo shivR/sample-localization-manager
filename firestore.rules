@@ -1,0 +1,423 @@
+rules_version = '2';
+
+// ===============================================================
+// EthOS Localization Cloud Firestore Security Rules
+// ===============================================================
+// Production-grade security rules for the EthOS localization workspace.
+// Environments are isolated via discrete Firebase projects:
+//   - Development: ethos-dev-cb87f
+//   - Staging:     ethos-chat
+//   - Production:  ethosapp-11363
+//
+// Path Hierarchy:
+//   - Manifest:   /localization/manifest
+//   - Locales:    /localization/manifest/locales/{locale} (and /locales/{locale})
+//   - Releases:   /releases/{releaseId} (and /localization/manifest/releases/{releaseId})
+// ===============================================================
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// Collection/Document: /localization/manifest
+// Fields:
+//   - schema_version: string (required, semver format, 1-32 chars) - Manifest schema version
+//   - environment: string (required, immutable, enum: 'development' | 'staging' | 'production') - Bound environment
+//   - default_locale: string (required, BCP 47 format, 2-16 chars) - Canonical fallback locale (e.g. 'en')
+//   - updated_at: string | timestamp (required, ISO 8601 or timestamp, 10-50 chars if string) - Last update time
+//   - source_catalog_sha256: string (required, 64-char hex) - SHA-256 hash of master catalog baseline
+//   - source_catalog_version: string (optional, 1-32 chars) - Master catalog version
+//   - locales: map (optional) - Active locale summary map
+//   - manifest_type: string (optional, 1-50 chars) - Type of manifest
+//   - manifest_purpose: string (optional, 1-200 chars) - Functional description
+//   - master_catalog: map (optional) - Baseline master catalog metadata
+//   - distribution_delivery: map (optional) - Edge distribution configurations
+//   - summary: map (optional) - Distribution summary counts
+//   - created_at: string | timestamp (optional, immutable) - Document creation time
+//   - generated_at: string | timestamp (optional) - Generation timestamp
+//
+// Subcollection: /localization/manifest/locales/{locale}
+// Direct Collection: /locales/{locale}
+// Document ID: BCP 47 locale code (e.g. 'en', 'id', 'vi', 'th', 'pl', 'es-419')
+// Fields:
+//   - locale: string (required, immutable, 2-16 chars, matches document ID) - BCP 47 locale code
+//   - version: string (required, semver format, 1-32 chars) - Semantic version of bundle
+//   - path: string (required, 5-500 chars) - Cloud Storage bundle path (e.g. 'localization/locales/{locale}/{version}/bundle.json')
+//   - checksum: string (required, 64-char hex) - SHA-256 hash of uploaded bundle file
+//   - status: string (required, enum: 'ACTIVE' | 'ROLLED_BACK' | 'DEPRECATED' | 'PENDING')
+//   - payload_hash: string (optional, 64-char hex) - SHA-256 hash of canonical strings payload
+//   - coverage_percent: number (optional, float/int 0.0 - 100.0) - Approved key coverage percentage
+//   - approved_keys_count: integer/number (optional, >= 0, <= 100000) - Approved keys count
+//   - total_catalog_keys: integer/number (optional, >= 0, <= 100000) - Total eligible keys in catalog
+//   - published_at: string | timestamp (optional, 10-50 chars if string) - Publication timestamp
+//   - publisher_id: string (optional, 1-128 chars) - Identifier of publishing actor or CI agent
+//   - min_client_version: string | null (optional, <= 32 chars) - Minimum supported mobile app version
+//   - previous_version: string | null (optional, <= 32 chars) - Previous version pointer for rollback
+//   - rollback_metadata: map (optional) - Rollback tracking details (is_rollback, actor, reason, etc.)
+//   - bundle_file: string (optional, <= 256 chars) - Source file reference
+//   - bundle_version: string (optional, <= 32 chars) - Release bundle version
+//   - revision: number (optional, >= 0) - Monotonic store revision number
+//   - storage_path: string (optional, <= 256 chars) - Cloud storage path alias
+//   - bundle_sha256: string (optional, 64-char hex) - SHA-256 hash of bundle file
+//   - total_keys: number (optional, >= 0, <= 100000) - Total keys in bundle
+//
+// Direct Collection: /releases/{releaseId}
+// Subcollection: /localization/manifest/releases/{releaseId}
+// Document ID: Release identifier (e.g. 'rel-en-1.0.0-20261109190000')
+// Fields:
+//   - release_id: string (required, immutable, 5-128 chars, matches document ID)
+//   - environment: string (required, immutable, enum: 'development' | 'staging' | 'production')
+//   - locale: string (required, immutable, BCP 47 code, 2-16 chars)
+//   - version: string (required, immutable, semver format, 1-32 chars)
+//   - bundle_path: string (required, immutable, 5-500 chars)
+//   - bundle_checksum: string (required, immutable, 64-char hex)
+//   - status: string (required, immutable, enum: 'STAGED'|'VERIFIED'|'PUBLISHED'|'ROLLED_BACK'|'ABORTED'|'ACTIVE'|'PENDING')
+//   - created_at: string | timestamp (required, immutable, 10-50 chars if string)
+//   - schema_version: string (optional, immutable, <= 32 chars)
+//   - payload_hash: string (optional, immutable, 64-char hex)
+//   - source_catalog_version: string (optional, immutable, <= 32 chars)
+//   - source_catalog_sha256: string (optional, immutable, 64-char hex)
+//   - coverage: map (optional, immutable)
+//   - published_at: string | timestamp | null (optional, immutable)
+//   - publisher: map (optional, immutable)
+//   - verification: map (optional, immutable)
+//   - changelog: string | list (optional, immutable, string <= 10000 chars or list <= 200 items)
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Core Helper Functions
+    // ===============================================================
+
+    // Check if the request is from an authenticated user
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Restrict write permissions to authorized administrative or CI publisher identities
+    function isPublisher() {
+      return isAuthenticated() && (
+        (('role' in request.auth.token) && (
+          request.auth.token.role in ['publisher', 'ci_publisher', 'administrator']
+        )) ||
+        (('admin' in request.auth.token) && request.auth.token.admin == true)
+      );
+    }
+
+    // Validate that environment is strictly one of the allowed segregated deployment tiers
+    function isValidEnvironment(env) {
+      return env in ['development', 'staging', 'production'];
+    }
+
+    // Validate BCP 47 locale language tag
+    function isValidLocaleCode(loc) {
+      return loc is string &&
+        loc.size() >= 2 &&
+        loc.size() <= 16 &&
+        loc.matches('^[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?$');
+    }
+
+    // Validate semantic version string (e.g. '1.0.0')
+    function isValidSemver(ver) {
+      return ver is string &&
+        ver.size() >= 5 &&
+        ver.size() <= 32 &&
+        ver.matches('^[0-9]+[.][0-9]+[.][0-9]+$');
+    }
+
+    // Validate 64-character lowercase or uppercase hexadecimal SHA-256 digest
+    function isValidSha256(hash) {
+      return hash is string &&
+        hash.size() == 64 &&
+        hash.matches('^[0-9a-fA-F]{64}$');
+    }
+
+    // Validate that a field is either a Firestore timestamp or an ISO 8601 date string
+    function isValidTimestampOrIso(val) {
+      return val is timestamp ||
+        (val is string &&
+         val.size() >= 10 &&
+         val.size() <= 50 &&
+         val.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}(T.*)?$'));
+    }
+
+    // ===============================================================
+    // Domain Validator Functions (Validator Function Pattern)
+    // ===============================================================
+
+    // Enforce strict schema and bounds for manifest documents
+    function isValidManifestDoc(data) {
+      let requiredFields = [
+        'schema_version',
+        'environment',
+        'default_locale',
+        'updated_at',
+        'source_catalog_sha256'
+      ];
+      let allowedFields = [
+        'schema_version',
+        'environment',
+        'default_locale',
+        'updated_at',
+        'source_catalog_sha256',
+        'source_catalog_version',
+        'locales',
+        'manifest_type',
+        'manifest_purpose',
+        'master_catalog',
+        'distribution_delivery',
+        'summary',
+        'created_at',
+        'generated_at'
+      ];
+      return data.keys().hasAll(requiredFields) &&
+             data.keys().hasOnly(allowedFields) &&
+             isValidSemver(data.schema_version) &&
+             isValidEnvironment(data.environment) &&
+             isValidLocaleCode(data.default_locale) &&
+             isValidSha256(data.source_catalog_sha256) &&
+             isValidTimestampOrIso(data.updated_at) &&
+             (!('source_catalog_version' in data) || (data.source_catalog_version is string && data.source_catalog_version.size() >= 1 && data.source_catalog_version.size() <= 32)) &&
+             (!('locales' in data) || (data.locales is map)) &&
+             (!('manifest_type' in data) || (data.manifest_type is string && data.manifest_type.size() <= 50)) &&
+             (!('manifest_purpose' in data) || (data.manifest_purpose is string && data.manifest_purpose.size() <= 200)) &&
+             (!('master_catalog' in data) || (data.master_catalog is map)) &&
+             (!('distribution_delivery' in data) || (data.distribution_delivery is map)) &&
+             (!('summary' in data) || (data.summary is map)) &&
+             (!('created_at' in data) || isValidTimestampOrIso(data.created_at)) &&
+             (!('generated_at' in data) || isValidTimestampOrIso(data.generated_at));
+    }
+
+    // Verify immutable manifest document fields on update
+    function areManifestImmutableFieldsUnchanged() {
+      return (!('environment' in resource.data) ||
+              request.resource.data.environment == resource.data.environment) &&
+             (!('created_at' in resource.data) ||
+              !('created_at' in request.resource.data) ||
+              request.resource.data.created_at == resource.data.created_at);
+    }
+
+    // Enforce strict schema and bounds for locale distribution documents
+    function isValidLocaleDoc(data, loc) {
+      let requiredFields = [
+        'locale',
+        'version',
+        'path',
+        'checksum',
+        'status'
+      ];
+      let allowedFields = [
+        'locale',
+        'version',
+        'path',
+        'checksum',
+        'status',
+        'payload_hash',
+        'coverage_percent',
+        'approved_keys_count',
+        'total_catalog_keys',
+        'published_at',
+        'publisher_id',
+        'min_client_version',
+        'previous_version',
+        'rollback_metadata',
+        'bundle_file',
+        'bundle_version',
+        'revision',
+        'storage_path',
+        'bundle_sha256',
+        'total_keys'
+      ];
+      return data.keys().hasAll(requiredFields) &&
+             data.keys().hasOnly(allowedFields) &&
+             data.locale == loc &&
+             isValidLocaleCode(data.locale) &&
+             isValidSemver(data.version) &&
+             (data.path is string && data.path.size() >= 5 && data.path.size() <= 500) &&
+             isValidSha256(data.checksum) &&
+             (data.status in ['ACTIVE', 'ROLLED_BACK', 'DEPRECATED', 'PENDING']) &&
+             (!('payload_hash' in data) || isValidSha256(data.payload_hash)) &&
+             (!('coverage_percent' in data) || (data.coverage_percent is number && data.coverage_percent >= 0 && data.coverage_percent <= 100)) &&
+             (!('approved_keys_count' in data) || (data.approved_keys_count is number && data.approved_keys_count >= 0 && data.approved_keys_count <= 100000)) &&
+             (!('total_catalog_keys' in data) || (data.total_catalog_keys is number && data.total_catalog_keys >= 0 && data.total_catalog_keys <= 100000)) &&
+             (!('published_at' in data) || isValidTimestampOrIso(data.published_at)) &&
+             (!('publisher_id' in data) || (data.publisher_id is string && data.publisher_id.size() >= 1 && data.publisher_id.size() <= 128)) &&
+             (!('min_client_version' in data) || data.min_client_version == null || (data.min_client_version is string && data.min_client_version.size() <= 32)) &&
+             (!('previous_version' in data) || data.previous_version == null || (data.previous_version is string && data.previous_version.size() <= 32)) &&
+             (!('rollback_metadata' in data) || (data.rollback_metadata is map)) &&
+             (!('bundle_file' in data) || (data.bundle_file is string && data.bundle_file.size() <= 256)) &&
+             (!('bundle_version' in data) || (data.bundle_version is string && data.bundle_version.size() <= 32)) &&
+             (!('revision' in data) || (data.revision is number && data.revision >= 0)) &&
+             (!('storage_path' in data) || (data.storage_path is string && data.storage_path.size() <= 256)) &&
+             (!('bundle_sha256' in data) || isValidSha256(data.bundle_sha256)) &&
+             (!('total_keys' in data) || (data.total_keys is number && data.total_keys >= 0 && data.total_keys <= 100000));
+    }
+
+    // Ensure locale identifier remains strictly immutable on update
+    function areLocaleImmutableFieldsUnchanged() {
+      return request.resource.data.locale == resource.data.locale;
+    }
+
+    // Enforce strict schema and bounds for immutable release documents
+    function isValidReleaseDoc(data, relId) {
+      let requiredFields = [
+        'release_id',
+        'environment',
+        'locale',
+        'version',
+        'bundle_path',
+        'bundle_checksum',
+        'status',
+        'created_at'
+      ];
+      let allowedFields = [
+        'schema_version',
+        'release_id',
+        'environment',
+        'locale',
+        'version',
+        'bundle_path',
+        'bundle_checksum',
+        'payload_hash',
+        'source_catalog_version',
+        'source_catalog_sha256',
+        'status',
+        'coverage',
+        'created_at',
+        'published_at',
+        'publisher',
+        'verification',
+        'changelog'
+      ];
+      return data.keys().hasAll(requiredFields) &&
+             data.keys().hasOnly(allowedFields) &&
+             data.release_id == relId &&
+             relId.size() >= 5 &&
+             relId.size() <= 128 &&
+             isValidEnvironment(data.environment) &&
+             isValidLocaleCode(data.locale) &&
+             isValidSemver(data.version) &&
+             (data.bundle_path is string && data.bundle_path.size() >= 5 && data.bundle_path.size() <= 500) &&
+             isValidSha256(data.bundle_checksum) &&
+             (data.status in ['STAGED', 'VERIFIED', 'PUBLISHED', 'ROLLED_BACK', 'ABORTED', 'ACTIVE', 'PENDING']) &&
+             isValidTimestampOrIso(data.created_at) &&
+             (!('schema_version' in data) || (data.schema_version is string && data.schema_version.size() <= 32)) &&
+             (!('payload_hash' in data) || isValidSha256(data.payload_hash)) &&
+             (!('source_catalog_version' in data) || (data.source_catalog_version is string && data.source_catalog_version.size() <= 32)) &&
+             (!('source_catalog_sha256' in data) || isValidSha256(data.source_catalog_sha256)) &&
+             (!('coverage' in data) || (data.coverage is map)) &&
+             (!('published_at' in data) || data.published_at == null || isValidTimestampOrIso(data.published_at)) &&
+             (!('publisher' in data) || (data.publisher is map)) &&
+             (!('verification' in data) || (data.verification is map)) &&
+             (!('changelog' in data) ||
+               (data.changelog is string && data.changelog.size() <= 10000) ||
+               (data.changelog is list && data.changelog.size() <= 200));
+    }
+
+    // ===============================================================
+    // Localization Manifest & Subcollection Rules
+    // ===============================================================
+
+    // Root Manifest Document: /localization/manifest
+    match /localization/{manifestDoc} {
+      // Authenticated clients may read the manifest document
+      allow read: if isAuthenticated() && manifestDoc == 'manifest';
+
+      // Writes restricted to authorized administrative / CI publisher identities
+      allow create: if isPublisher() &&
+                       manifestDoc == 'manifest' &&
+                       isValidManifestDoc(request.resource.data);
+
+      allow update: if isPublisher() &&
+                       manifestDoc == 'manifest' &&
+                       isValidManifestDoc(request.resource.data) &&
+                       areManifestImmutableFieldsUnchanged();
+
+      allow delete: if isPublisher() && manifestDoc == 'manifest';
+
+      // Subcollection: /localization/manifest/locales/{locale}
+      match /locales/{locale} {
+        // Authenticated clients may read active locale manifest records
+        allow read: if isAuthenticated() &&
+                       manifestDoc == 'manifest' &&
+                       isValidLocaleCode(locale);
+
+        // Publishers may create or update locale entries with full schema validation
+        allow create: if isPublisher() &&
+                         manifestDoc == 'manifest' &&
+                         isValidLocaleCode(locale) &&
+                         isValidLocaleDoc(request.resource.data, locale);
+
+        allow update: if isPublisher() &&
+                         manifestDoc == 'manifest' &&
+                         isValidLocaleCode(locale) &&
+                         isValidLocaleDoc(request.resource.data, locale) &&
+                         areLocaleImmutableFieldsUnchanged();
+
+        allow delete: if isPublisher() &&
+                         manifestDoc == 'manifest' &&
+                         isValidLocaleCode(locale);
+      }
+
+      // Subcollection: /localization/manifest/releases/{releaseId}
+      match /releases/{releaseId} {
+        // Authenticated clients may read release history records
+        allow read: if isAuthenticated() &&
+                       manifestDoc == 'manifest';
+
+        // Immutable audit trail: publishers may create release records, but NEVER update or delete
+        allow create: if isPublisher() &&
+                         manifestDoc == 'manifest' &&
+                         isValidReleaseDoc(request.resource.data, releaseId);
+
+        allow update: if false;
+        allow delete: if false;
+      }
+    }
+
+    // ===============================================================
+    // Direct Collection Rules (Top-level /locales and /releases)
+    // ===============================================================
+
+    // Direct Locales collection: /locales/{locale}
+    match /locales/{locale} {
+      allow read: if isAuthenticated() &&
+                     isValidLocaleCode(locale);
+
+      allow create: if isPublisher() &&
+                       isValidLocaleCode(locale) &&
+                       isValidLocaleDoc(request.resource.data, locale);
+
+      allow update: if isPublisher() &&
+                       isValidLocaleCode(locale) &&
+                       isValidLocaleDoc(request.resource.data, locale) &&
+                       areLocaleImmutableFieldsUnchanged();
+
+      allow delete: if isPublisher() &&
+                       isValidLocaleCode(locale);
+    }
+
+    // Direct Releases collection: /releases/{releaseId}
+    match /releases/{releaseId} {
+      allow read: if isAuthenticated();
+
+      // Immutable audit trail: publishers may create release records, but NEVER update or delete
+      allow create: if isPublisher() &&
+                       isValidReleaseDoc(request.resource.data, releaseId);
+
+      allow update: if false;
+      allow delete: if false;
+    }
+
+    // ===============================================================
+    // Default Deny Rule
+    // ===============================================================
+    // Strict default-deny policy closing all other collections and wildcard access
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,143 +1,116 @@
-# EthOS Sample Localization Manager
+# EthOS Central Localization Repository (`ethos-localization`)
 
-This repository serves as the central authoring, review, governance, and publishing authority for dynamic localization in the EthOS application ecosystem.
-
----
-
-## 1. Architecture Overview
-
-- **Catalog (`catalog/master-catalog.json`)**: Master catalog of semantic keys (e.g. `ethos.sample.title`, `ethos.sample.btn.submit`).
-- **Translation Store (`translation-store/locales/`)**: Stores source English text and target language translations (`en`, `es`, `th`, `fr`, etc.).
-- **Schemas (`schemas/`)**: JSON schemas enforcing Draft-07 validation for published bundles, database manifests, and release metadata.
-- **Web Dashboard (`docs/index.html`)**: Interactive review UI with 1-click OpenAI auto-translation, CSV Google Sheets exchange, and Firebase deployment.
-- **Publishing & Governance Engine (`scripts/`)**:
-  - `ai/openai_translator.py`: Generates mobile-optimized translations via OpenAI (GPT-4o-mini) while preserving ICU tokens and brand proper nouns (with `ai/gemini_translator.py` compatibility wrapper).
-  - `exchange/csv_exchange.py`: Exports and imports CSV for external linguists (Google Sheets round-trip) with breaking-change detection.
-  - `linter/check_key_drift.py`: Cross-project PR governance sentinel that blocks unregistered keys with an emergency override escape hatch.
-  - `compiler.py`: Compiles translation store records into client-optimized bundles with placeholder validation.
-  - `publisher.py`: Atomic 10-step publisher that stages bundles and updates the Realtime Database manifest.
-  - `rollback.py`: Safe pointer rollback to previous release versions.
-  - `export_fallbacks.py`: Generates native compile-time fallback strings for iOS (`Localizable.strings`) and Android (`strings.xml`).
+Centralized single-source-of-truth workspace for localization assets, semantic keys, translation pipelines, validation schemas, and distribution artifacts across all EthOS mobile applications.
 
 ---
 
-## 2. AI Translation Setup with OpenAI
+## 1. Overview & Objectives
 
-The translation engine integrates **OpenAI GPT-4o-mini** for rapid, culturally authentic, and mobile-concise translations while strictly safeguarding ICU placeholders (e.g., `{completed}`, `{total}`) and the protected proper noun `EthOS`.
+EthOS operates dual native mobile applications:
+- **iOS (`iosv2`)**: Swift / Objective-C native application (`EthOSApp.xcodeproj`)
+- **Android (`androidv2`)**: Kotlin / Java native application (`Ethos_Android`)
 
-### Step 1: Obtain an OpenAI API Key
-1. Visit [OpenAI API Keys](https://platform.openai.com/api-keys).
-2. Sign in with your OpenAI account and click **"Create new secret key"**.
-3. Create an API key and copy it (starts with `sk-...`).
-
-### Step 2: Configure Environment Variable
-In your terminal, export the key (or add it to your shell profile / `.env` file):
-```bash
-export OPENAI_API_KEY="your-openai-api-key-here"
-```
-
-### Step 3: Run AI Translation
-To translate a new language or auto-translate missing strings:
-```bash
-# Translate French (fr)
-python3 scripts/ai/openai_translator.py --locale fr --name French
-
-# Auto-translate missing strings in Spanish (es)
-python3 scripts/ai/openai_translator.py --locale es --name Spanish
-```
-> *Note:* If `OPENAI_API_KEY` is omitted, the engine automatically falls back to an offline deterministic mock translator for development and test suites.
+Historically, string resources and localized keys evolved independently in each mobile repository. The `ethos-localization` repository establishes a unified, cross-platform localization framework that:
+1. **Unifies Semantic Keys**: Maps divergent platform strings to unified, canonical semantic keys (e.g., `auth.login.button_submit`).
+2. **Maintains Platform Source References**: Tracks exactly where and how strings are referenced in both iOS and Android codebases.
+3. **Automates Translation & QA**: Validates string formatting, plural rules, placeholders, and terminology consistency across target languages.
+4. **Enables Dual-Mode Delivery**: Prepares translation bundles for both dynamic over-the-air updates (via Firebase Remote Config / CDN) and static compiled native fallbacks (`.strings` / `strings.xml`).
 
 ---
 
-## 3. Google Sheets CSV Round-Trip Translation
+## 2. Target Locales
 
-For teams collaborating with human linguists or reviewing translations in spreadsheets:
+The localization system supports the following initial tier of locales:
 
-### Step 1: Export Strings to CSV
-```bash
-python3 scripts/exchange/csv_exchange.py --export --locale es
-```
-This generates an RFC 4180 CSV file: `translation-store/exchange/es_translations_<timestamp>.csv` with headers:
-`key, source_english, translation_es, description, category, status`
+| Locale Code | Language | Role | Status |
+| :---: | :--- | :--- | :--- |
+| **`en`** | English | Base / Reference Locale | Primary canonical source |
+| **`id`** | Indonesian (Bahasa Indonesia) | Target Locale | Tier 1 Rollout |
+| **`vi`** | Vietnamese (Tiếng Việt) | Target Locale | Tier 1 Rollout |
+| **`th`** | Thai (ภาษาไทย) | Target Locale | Tier 1 Rollout |
+| **`pl`** | Polish (Polski) | Target Locale | Tier 1 Rollout |
 
-### Step 2: Translate in Google Sheets
-1. Open [Google Sheets](https://sheets.new) and import the exported CSV.
-2. Edit or add translations in the `translation_es` column.
-3. Download as **Comma Separated Values (.csv)**.
-
-### Step 3: Import and Validate Parity
-```bash
-python3 scripts/exchange/csv_exchange.py --import-file path/to/translated.csv --locale es
-```
-**Breaking-Change Protection:**
-- If any existing catalog keys are missing from the uploaded CSV, the import is **automatically blocked** to prevent string loss in production:
-  ```
-  ⚠️ BREAKING CHANGE DETECTED: MISSING CATALOG KEYS
-  The imported CSV is missing 2 keys present in the master catalog:
-    - ethos.sample.btn.exit_study (English: 'Exit Study')
-    - ethos.sample.btn.refresh (English: 'Check for Updates')
-  ```
-- **User Override:** If you intentionally want to proceed and allow missing strings to fall back to English, re-run with:
-  ```bash
-  python3 scripts/exchange/csv_exchange.py --import-file path/to/translated.csv --locale es --allow-deletions
-  ```
+*(Additional legacy target locales discovered during Android audit—de, es, fr, hi, it, ja, ko, nl, pt, zh—can be incrementally reconciled into this framework).*
 
 ---
 
-## 4. Web Review Dashboard (GitHub Pages / Local)
+## 3. Directory Structure
 
-The repository includes a responsive web application in `docs/index.html` that can be hosted via **GitHub Pages** or served locally:
-
-```bash
-# Serve dashboard locally
-python3 -m http.server 8080 --directory docs/
-# Open in browser: http://localhost:8080
+```text
+ethos-localization/
+├── README.md                           # Central repository overview and guide
+├── catalog/                            # Canonical cross-platform semantic string catalog
+├── source/                             # Ingested raw source inventories and extractions
+│   ├── ios/                            # iOS string inventories, native keys, and code references
+│   └── android/                        # Android string inventories, XML resources, and usages
+├── translations/                       # Master translation records by target locale
+│   ├── en/                             # Base English master records and descriptions
+│   ├── id/                             # Indonesian translations and verification state
+│   ├── vi/                             # Vietnamese translations and verification state
+│   ├── th/                             # Thai translations and verification state
+│   └── pl/                             # Polish translations and verification state
+├── glossary/                           # Brand glossary, reserved terms, and style rules
+├── schemas/                            # JSON schemas for catalog, bundles, and translation records
+├── scripts/                            # Operational automation tooling
+│   ├── extract/                        # Scripts to scan and ingest from mobile repositories
+│   ├── reconcile/                      # Scripts to match iOS/Android strings to semantic keys
+│   ├── translate/                      # Translation generation and MT/LLM automation hooks
+│   ├── validate/                       # Schema, placeholder (%@, %s), and completeness checks
+│   └── publish/                        # Compilation to platform bundles and remote distributions
+├── workflows/                          # CI/CD automation pipeline definitions (GitHub Actions)
+├── docs/                               # Architecture, boundary definitions, and roadmaps
+│   ├── workspace-architecture.md       # Multi-repo architecture and data flows
+│   ├── repository-boundaries.md        # Governance and strict ownership boundaries
+│   └── implementation-roadmap.md       # Phased delivery plan
+└── reports/                            # Parity audits, coverage analysis, and drift reports
 ```
-
-### Dashboard Capabilities:
-- **Locale Switcher**: Switch between active languages or add a new locale.
-- **Add New String**: Modal to introduce a new semantic key and English text with instant multi-language translation.
-- **Auto-Translate with OpenAI**: 1-click batch translation of all pending keys.
-- **Export / Import CSV**: Direct file download and drag-and-drop upload with breaking-change warning dialogs.
-- **Review Table**: In-line text editing, single-key `[Approve]` / `[Reject]`, and `[Approve All Visible]`.
-- **1-Click Deploy to Firebase**: Bumps the semantic version (`1.0.0` -> `1.1.0`), runs dual-gate verification, and deploys to Firebase Storage and Realtime Database.
 
 ---
 
-## 5. Cross-Project PR Governance Sentinel
+## 4. Operational Lifecycle
 
-When iOS or Android developers create a Pull Request that introduces or modifies localization keys:
+```
+[iosv2 Codebase]       [androidv2 Codebase]
+       │                       │
+       ▼ (extract)             ▼ (extract)
+[source/ios/]           [source/android/]
+       │                       │
+       └───────────┬───────────┘
+                   ▼ (reconcile)
+          [catalog/master.json]  ◄─── [glossary/]
+                   │
+                   ▼ (translate)
+         [translations/{locale}/]
+                   │
+                   ▼ (validate)
+               [schemas/]
+                   │
+                   ▼ (publish)
+        ┌─────────────────────┐
+        ▼                     ▼
+[Dynamic Remote Config]   [Native Fallbacks]
+(Firebase / Storage CDN)  (iosv2 & androidv2)
+```
 
-1. **Automated CI Check**:
-   - The workflow `.github/workflows/pr-localization-sentinel.yml` runs in `sample-localization-ios` and `sample-localization-android`.
-   - It compares `git diff origin/main...HEAD` against `master-catalog.json`.
-2. **PR Blocking Behavior**:
-   - If an unregistered key is detected, the check **fails and blocks the PR from merging**.
-   - A sticky bot comment is posted with closest matching keys (e.g. `auth_login` -> `ethos.sample.actions.login`).
-3. **Emergency Override Escape Hatch**:
-   - For urgent hotfixes, an engineer can add the PR label `localization-override` (or write `[override-localization]` in the PR body).
-   - The check passes to allow the merge, but automatically dispatches an event to this manager repo to create a **tracked technical debt GitHub Issue**.
+1. **Extract**: Scans mobile codebases to capture newly added native string resources, code-level localization invocations, and hardcoded candidate strings.
+2. **Reconcile**: Matches extracted strings across iOS and Android against existing semantic keys in `catalog/`, flagging new keys or semantic duplications.
+3. **Translate**: Populates `translations/{locale}/` records adhering to terminology constraints defined in `glossary/`.
+4. **Validate**: Enforces schema compliance, detects missing keys, and prevents variable placeholder mismatches (e.g., verifying `%1$s` matches `%1$@`).
+5. **Publish**: Generates runtime JSON payloads for dynamic cloud distribution (e.g., Firebase Remote Config) and platform-specific fallback resources for local packaging.
 
 ---
 
-## 6. CLI Operational Reference
+## 5. Repository Safety Invariants
 
-```bash
-# 1. Compile bundle
-python3 scripts/compiler.py --locale es --version 1.0.0
+- **Independent Repositories**: This repository is an independent Git repository operating alongside `iosv2` and `androidv2` under the common parent workspace root.
+- **No Git Submodules / Nesting**: Neither application repository is a submodule or parent of this repository.
+- **Read-Only Inspection**: Ingestion workflows inspect mobile repositories non-destructively. Application source code is never altered by localization tooling without explicit approval.
+- **Zero Accidental Commits**: No commits or pushes are made automatically.
 
-# 2. Publish locale release to Firebase
-python3 scripts/publisher.py --locale es --version 1.0.0 --env development
+---
 
-# 3. Emergency rollback
-python3 scripts/rollback.py --locale es --target-version 1.0.0 --env development
+## 6. Documentation References
 
-# 4. Export native fallbacks to mobile projects
-python3 scripts/export_fallbacks.py --platform all
-
-# 5. Run test suites
-python3 tests/test_ai_translation.py
-python3 tests/test_csv_exchange.py
-python3 tests/test_key_drift_linter.py
-python3 tests/test_sample_pipeline.py
-```
+- [Workspace Architecture](docs/workspace-architecture.md)
+- [Repository Ownership Boundaries](docs/repository-boundaries.md)
+- [Implementation Roadmap](docs/implementation-roadmap.md)

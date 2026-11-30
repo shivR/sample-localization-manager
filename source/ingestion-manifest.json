@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "ingested_at": "2026-11-06T17:25:49.711106+00:00",
+  "manifest_purpose": "Audit artifact ingestion manifest for EthOS Central Localization Workspace",
+  "sources": {
+    "ios": {
+      "repository_name": "ethos-ios",
+      "repository_git_origin": "git@github-ethos.com:ethoslabs/iosv2.git",
+      "commit_sha": "4befed0373354b07ee77da921e27fa3ca78d320b",
+      "branch": "feature/dynamic-string-translations",
+      "extraction_tool": "EthOS iOS Localization Audit Tool",
+      "extraction_version": "1.0",
+      "source_language": "en",
+      "total_inventory_records": 1017,
+      "total_files_scanned": 1375,
+      "total_artifacts": 10,
+      "artifacts": [
+        {
+          "filename": "ios-duplicate-candidates.json",
+          "source_path": "iosv2/ethos-localization-audit/ios-duplicate-candidates.json",
+          "destination_path": "ethos-localization/source/ios/ios-duplicate-candidates.json",
+          "size_bytes": 520421,
+          "sha256": "efefb248f78e455aa390efec47640ac7d374cf33af72098f71a07afe4a5c7c7b",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "ios-extraction-errors.json",
+          "source_path": "iosv2/ethos-localization-audit/ios-extraction-errors.json",
+          "destination_path": "ethos-localization/source/ios/ios-extraction-errors.json",
+          "size_bytes": 1769,
+          "sha256": "4fd9e50c581bc48529af0b23156a860f3b84e4ba7b9c2e1e2c5221e6a7c1198d",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "ios-hardcoded-strings.json",
+          "source_path": "iosv2/ethos-localization-audit/ios-hardcoded-strings.json",
+          "destination_path": "ethos-localization/source/ios/ios-hardcoded-strings.json",
+          "size_bytes": 67560,
+          "sha256": "c60be78ac96c6de0f999e8adcdc513ba20d2c33dd27b08a367a0317b49f074dc",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "ios-localization-summary-final.md",
+          "source_path": "iosv2/ethos-localization-audit/ios-localization-summary-final.md",
+          "destination_path": "ethos-localization/source/ios/ios-localization-summary-final.md",
+          "size_bytes": 12994,
+          "sha256": "922b0823c333068d8a381660016c348b38ce6b57db9eb78bd085d5b675b56ff1",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "ios-localization-summary.md",
+          "source_path": "iosv2/ethos-localization-audit/ios-localization-summary.md",
+          "destination_path": "ethos-localization/source/ios/ios-localization-summary.md",
+          "size_bytes": 25471,
+          "sha256": "107a4df3bd290ebba59d10d78ae3c6d33c3e8d5b65089f24c537034e37450000",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "ios-localization-target-coverage.md",
+          "source_path": "iosv2/ethos-localization-audit/ios-localization-target-coverage.md",
+          "destination_path": "ethos-localization/source/ios/ios-localization-target-coverage.md",
+          "size_bytes": 13000,
+          "sha256": "195688b2cb15abed2584195bae6b23cd705540382c55b8dda9603d9d9f156141",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "ios-localization-validation-findings.md",
+          "source_path": "iosv2/ethos-localization-audit/ios-localization-validation-findings.md",
+          "destination_path": "ethos-localization/source/ios/ios-localization-validation-findings.md",
+          "size_bytes": 16193,
+          "sha256": "fa419d9444e019cb812ad8983c8d180987e9c0ce9e6227444b2d63429a0c92e5",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "ios-module-coverage.json",
+          "source_path": "iosv2/ethos-localization-audit/ios-module-coverage.json",
+          "destination_path": "ethos-localization/source/ios/ios-module-coverage.json",
+          "size_bytes": 9541,
+          "sha256": "efc973e8dc5fc2358763363d30e2c83e0084e5d4357ec3eaf2db515aba6f223f",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "ios-string-inventory.csv",
+          "source_path": "iosv2/ethos-localization-audit/ios-string-inventory.csv",
+          "destination_path": "ethos-localization/source/ios/ios-string-inventory.csv",
+          "size_bytes": 350821,
+          "sha256": "27237e28e7bffae5d3d3b0edbf0ac05a669d441dc9e69a4d25d20178c7877e34",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "ios-string-inventory.json",
+          "source_path": "iosv2/ethos-localization-audit/ios-string-inventory.json",
+          "destination_path": "ethos-localization/source/ios/ios-string-inventory.json",
+          "size_bytes": 885899,
+          "sha256": "f8b0b8c794f209b671cce23d4ce6af1a90a5b3005267acc2a89c74121aa5a658",
+          "checksum_verified": true,
+          "overwritten": false
+        }
+      ]
+    },
+    "android": {
+      "repository_name": "ethos-android",
+      "repository_git_origin": "git@github-ethos.com:ethoslabs/androidv2.git",
+      "commit_sha": "4cb968a41f2d8175e2623cc4d15ec1544c791b9d",
+      "branch": "feature/dynamic-translations-support",
+      "extraction_tool": "EthOS Android Localization Audit Tool",
+      "extraction_version": "1.0",
+      "source_language": "en",
+      "total_inventory_records": 1260,
+      "total_files_scanned": 1486,
+      "total_artifacts": 7,
+      "artifacts": [
+        {
+          "filename": "android-duplicate-candidates.json",
+          "source_path": "androidv2/ethos-localization-audit/android-duplicate-candidates.json",
+          "destination_path": "ethos-localization/source/android/android-duplicate-candidates.json",
+          "size_bytes": 662249,
+          "sha256": "461c8f8c4ffa95ee150398756c1b0b0c95262b642ef7087138af1ef24fc7a254",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "android-extraction-errors.json",
+          "source_path": "androidv2/ethos-localization-audit/android-extraction-errors.json",
+          "destination_path": "ethos-localization/source/android/android-extraction-errors.json",
+          "size_bytes": 5579,
+          "sha256": "3b85cfe0d8842cc20d35a44d092f5a11b7909b3f7a730678bf8f89784f8a2d8d",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "android-hardcoded-strings.json",
+          "source_path": "androidv2/ethos-localization-audit/android-hardcoded-strings.json",
+          "destination_path": "ethos-localization/source/android/android-hardcoded-strings.json",
+          "size_bytes": 76020,
+          "sha256": "2e1a418acd4d07475ec6a0609e7548475c74bb2b0db8600d880be46a187776d6",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "android-localization-summary.md",
+          "source_path": "androidv2/ethos-localization-audit/android-localization-summary.md",
+          "destination_path": "ethos-localization/source/android/android-localization-summary.md",
+          "size_bytes": 33098,
+          "sha256": "de718a7fe3a525ce3957bd51179b18aa282e33f1b3f4234fa6aea9f5c5ffb968",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "android-module-coverage.json",
+          "source_path": "androidv2/ethos-localization-audit/android-module-coverage.json",
+          "destination_path": "ethos-localization/source/android/android-module-coverage.json",
+          "size_bytes": 16996,
+          "sha256": "ae1a02304f653357550d8b2d71a9da4bdbc88f05ed2a758cfa0623ad1340bc91",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "android-string-inventory.csv",
+          "source_path": "androidv2/ethos-localization-audit/android-string-inventory.csv",
+          "destination_path": "ethos-localization/source/android/android-string-inventory.csv",
+          "size_bytes": 482861,
+          "sha256": "41ebccba71344d73b0da077579159106fb44cffd334ded51e72a55326e4cd03e",
+          "checksum_verified": true,
+          "overwritten": false
+        },
+        {
+          "filename": "android-string-inventory.json",
+          "source_path": "androidv2/ethos-localization-audit/android-string-inventory.json",
+          "destination_path": "ethos-localization/source/android/android-string-inventory.json",
+          "size_bytes": 1150018,
+          "sha256": "9806d5229831f6ae4aed002413960abe591450925112be8db1f4a4396266a120",
+          "checksum_verified": true,
+          "overwritten": false
+        }
+      ]
+    }
+  },
+  "summary": {
+    "total_artifacts_ingested": 17,
+    "checksum_mismatches": 0,
+    "unverified_artifacts": 0,
+    "overwritten_existing_artifacts": 0,
+    "inventory_validation_status": "UNVALIDATED_RAW_INGESTION"
+  },
+  "manifest_type": "ingestion",
+  "generated_at": "2026-11-06T17:25:49.711106+00:00"
+}

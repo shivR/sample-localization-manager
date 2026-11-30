@@ -166,14 +166,14 @@ firebase deploy --only storage --project <FIREBASE_PROJECT_ID>
 ```
 
 ### 2.6 AI Translation Setup with OpenAI
-The manager integrates **OpenAI GPT-4o-mini** for rapid, culturally authentic, and mobile-concise translations while strictly safeguarding ICU placeholders (e.g. `{completed}`, `{total}`) and the protected proper noun `EthOS`.
+The manager integrates **OpenAI (`gpt-4o-mini` / `gpt-4o`)** for rapid, culturally authentic, and mobile-concise translations while strictly safeguarding ICU placeholders (e.g. `{completed}`, `{total}`) and the protected proper noun `EthOS`.
 
 #### Step 1: Obtain API Key
-1. Visit [OpenAI API Keys](https://platform.openai.com/api-keys).
-2. Click **"Create new secret key"** and create an API key.
+1. Visit [OpenAI Platform](https://platform.openai.com/api-keys).
+2. Click **"Create new secret key"**.
 3. Export the key in your terminal or `.env`:
    ```bash
-   export OPENAI_API_KEY="your-openai-api-key-here"
+   export OPENAI_API_KEY="sk-..."
    ```
 
 #### Step 2: Auto-Translate a New or Existing Locale
@@ -185,7 +185,7 @@ python3 scripts/ai/openai_translator.py --locale fr --name French
 python3 scripts/ai/openai_translator.py --locale es --name Spanish
 ```
 > [!NOTE]
-> All AI-generated strings receive the status `AI_GENERATED`. In accordance with our governance invariants, `compiler.py` will not package `AI_GENERATED` strings into production bundles until they have been reviewed and approved.
+> All AI-generated strings receive the status `AI_GENERATED`. In accordance with our governance invariants, `compiler.py` will not package `AI_GENERATED` strings into production bundles until they have been reviewed and approved. Legacy `python3 scripts/ai/gemini_translator.py` continues to work as a backwards-compatibility alias.
 
 ### 2.7 Google Sheets CSV Round-Trip Translation
 For workflows involving external human linguists or spreadsheet reviews:

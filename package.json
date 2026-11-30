@@ -5,9 +5,10 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "test": "node --test tests/*.mjs",
-    "build": "echo 'Build output directory is docs/'",
-    "deploy": "wrangler pages project create ethos-localization-manager --production-branch=main || true && wrangler pages deploy docs --project-name=ethos-localization-manager"
+    "build": "node scripts/build_portal_data.mjs",
+    "predeploy": "npm run build",
+    "deploy": "wrangler pages project create ethos-localization-manager --production-branch=main || true && wrangler pages deploy docs --project-name=ethos-localization-manager",
+    "test": "node --test tests/*.mjs"
   },
   "devDependencies": {
     "wrangler": "^3.100.0"

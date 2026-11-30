@@ -2,7 +2,7 @@
  * Cloudflare Pages Function: POST /api/deploy
  * Executes the atomic localization bundle publishing workflow using Option B:
  * Pure Firebase Authentication (Zero Service Account).
- * 1. Validates bundle parameters and approved translations
+ * 1. Validates bundle parameters and approved GLOBAL_UI translations
  * 2. Compiles bundle and calculates SHA-256 checksums
  * 3. Authenticates via Firebase Auth REST API (Identity Toolkit) for an ID token
  * 4. Uploads immutable bundle to Firebase Cloud Storage via REST API with ID token
@@ -11,18 +11,13 @@
  */
 
 import { getFirebaseIdToken } from "./utils/firebase-auth.js";
-
-async function sha256Hex(bufferOrString) {
-  let data;
-  if (typeof bufferOrString === "string") {
-    data = new TextEncoder().encode(bufferOrString);
-  } else {
-    data = bufferOrString;
-  }
-  const hashBuffer = await crypto.subtle.digest("SHA-256", data);
-  const hashArray = Array.from(new Uint8Array(hashBuffer));
-  return hashArray.map(b => b.toString(16).padStart(2, "0")).join("");
-}
+import {
+  LOCALE_REGEX,
+  VALID_ENVIRONMENTS,
+  jsonResponse,
+  requireFirebaseConfig,
+  sha256Hex
+} from "./utils/firebase-config.js";
 
 /**
  * Updates the Realtime Database manifest for a single locale via REST API using a Firebase ID token.
@@ -34,13 +29,13 @@ async function sha256Hex(bufferOrString) {
  * @returns {Promise<Object>} Response JSON from RTDB
  */
 export async function updateManifest(env, locale, manifest) {
-  if (!locale || !/^[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?$/.test(locale)) {
+  if (!locale || !LOCALE_REGEX.test(locale)) {
     throw new Error(`Invalid locale format: '${locale}'`);
   }
 
+  const { databaseUrl } = requireFirebaseConfig(env);
   const token = await getFirebaseIdToken(env);
-  const base = (env.FIREBASE_DATABASE_URL || "https://sample-localization-management-default-rtdb.firebaseio.com").replace(/\/+$/, "");
-  const url = new URL(`${base}/localization/locales/${locale}.json`);
+  const url = new URL(`${databaseUrl}/localization/locales/${locale}.json`);
   url.searchParams.set("auth", token);
 
   const response = await fetch(url.toString(), {
@@ -57,7 +52,6 @@ export async function updateManifest(env, locale, manifest) {
     } catch {
       errDetail = await response.text();
     }
-    // Mask URL in error to prevent ID token leakage
     throw new Error(`Manifest write failed for locale '${locale}' (HTTP ${response.status}): ${errDetail}`);
   }
 
@@ -66,17 +60,19 @@ export async function updateManifest(env, locale, manifest) {
 
 export async function onRequestPost(context) {
   const env = context.env || {};
-  const databaseUrl = (env.FIREBASE_DATABASE_URL || "https://sample-localization-management-default-rtdb.firebaseio.com").replace(/\/+$/, "");
-  const storageBucket = env.FIREBASE_STORAGE_BUCKET || "sample-localization-management.firebasestorage.app";
+
+  let config;
+  try {
+    config = requireFirebaseConfig(env, { requireBucket: true });
+  } catch (err) {
+    return jsonResponse({ success: false, error: err.message }, 500);
+  }
 
   let body;
   try {
     body = await context.request.json();
-  } catch (e) {
-    return new Response(JSON.stringify({ success: false, error: "Invalid JSON request body" }), {
-      status: 400,
-      headers: { "Content-Type": "application/json" }
-    });
+  } catch {
+    return jsonResponse({ success: false, error: "Invalid JSON request body" }, 400);
   }
 
   const {
@@ -85,73 +81,82 @@ export async function onRequestPost(context) {
     environment = "production",
     actor = "cloudflare_dashboard",
     translations = {},
-    catalog = {}
+    catalog = {},
+    catalog_sha256: clientCatalogSha256 = null
   } = body;
 
   // 1. Validation
-  if (!locale || !locale.match(/^[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?$/)) {
-    return new Response(JSON.stringify({ success: false, error: `Invalid locale format: '${locale}'` }), {
-      status: 400,
-      headers: { "Content-Type": "application/json" }
-    });
+  if (!locale || !LOCALE_REGEX.test(locale)) {
+    return jsonResponse({ success: false, error: `Invalid locale format: '${locale}'` }, 400);
   }
 
-  if (!version || !version.match(/^[0-9]+\.[0-9]+\.[0-9]+$/)) {
-    return new Response(JSON.stringify({ success: false, error: `Invalid semantic version: '${version}'. Must be format X.Y.Z` }), {
-      status: 400,
-      headers: { "Content-Type": "application/json" }
-    });
+  if (!version || !/^[0-9]+\.[0-9]+\.[0-9]+$/.test(version)) {
+    return jsonResponse({
+      success: false,
+      error: `Invalid semantic version: '${version}'. Must be format X.Y.Z`
+    }, 400);
   }
 
-  const validEnvs = ["development", "staging", "production"];
-  if (!validEnvs.includes(environment)) {
-    return new Response(JSON.stringify({ success: false, error: `Invalid environment: '${environment}'` }), {
-      status: 400,
-      headers: { "Content-Type": "application/json" }
-    });
+  if (!VALID_ENVIRONMENTS.includes(environment)) {
+    return jsonResponse({ success: false, error: `Invalid environment: '${environment}'` }, 400);
   }
 
   try {
-    // 2. Extract approved translations and compute coverage
-    const catalogKeys = Object.keys(catalog.keys || catalog || {});
-    const totalCatalogKeys = catalogKeys.length > 0 ? catalogKeys.length : Object.keys(translations).length;
+    // 2. Filter to eligible GLOBAL_UI keys & strictly APPROVED/PUBLISHED translations
+    const catalogMap = catalog.keys || catalog || {};
+    const eligibleKeys = Object.keys(catalogMap).filter((k) => {
+      const entry = catalogMap[k];
+      return !entry?.cat || entry.cat === "GLOBAL_UI";
+    });
+    const eligibleKeySet = new Set(eligibleKeys);
+    const totalCatalogKeys = eligibleKeys.length > 0 ? eligibleKeys.length : Object.keys(translations).length;
 
     const stringsMap = {};
     let approvedCount = 0;
 
     for (const [k, v] of Object.entries(translations)) {
+      if (eligibleKeySet.size > 0 && !eligibleKeySet.has(k)) continue;
+
       const text = typeof v === "object" ? (v.text || v.translated_text || "") : String(v);
-      const status = typeof v === "object" ? (v.status || v.translation_status || "APPROVED") : "APPROVED";
-      if (status === "APPROVED" && text !== "") {
+      const status = typeof v === "object" ? (v.status || v.translation_status || "") : "APPROVED";
+      if ((status === "APPROVED" || status === "PUBLISHED") && text.trim() !== "") {
         stringsMap[k] = text;
         approvedCount++;
-      } else if (text !== "") {
-        stringsMap[k] = text;
       }
+    }
+
+    if (approvedCount === 0) {
+      return jsonResponse({
+        success: false,
+        error: `No APPROVED GLOBAL_UI translations found for locale '${locale}'. Approve at least one string before deploying.`
+      }, 400);
     }
 
     const coveragePercent = totalCatalogKeys > 0 ? Math.round((approvedCount / totalCatalogKeys) * 1000) / 10 : 100.0;
     const isComplete = approvedCount >= totalCatalogKeys;
-    const statusStr = isComplete ? "COMPLETE" : (approvedCount > 0 ? "PARTIAL" : "PENDING_TRANSLATION");
+    const statusStr = isComplete ? "COMPLETE" : "PARTIAL";
 
-    // 3. Compute payload_hash
+    // 3. Compute payload_hash & catalog SHA-256
     const sortedKeys = Object.keys(stringsMap).sort();
     const sortedPayload = {};
     for (const k of sortedKeys) {
       sortedPayload[k] = stringsMap[k];
     }
     const payloadHash = await sha256Hex(JSON.stringify(sortedPayload));
+    const sourceCatalogSha256 = (clientCatalogSha256 && /^[0-9a-fA-F]{64}$/.test(clientCatalogSha256))
+      ? clientCatalogSha256
+      : await sha256Hex(JSON.stringify(catalog));
 
     // 4. Build Bundle
     const nowIso = new Date().toISOString();
     const bundleSkeleton = {
       schema_version: "1.0.0",
       bundle_id: `bundle-${locale}-v${version}`,
-      locale: locale,
-      version: version,
-      environment: environment,
+      locale,
+      version,
+      environment,
       source_catalog_version: catalog.schema_version || "1.0.0",
-      source_catalog_sha256: await sha256Hex(JSON.stringify(catalog)),
+      source_catalog_sha256: sourceCatalogSha256,
       generated_at: nowIso,
       target_platform: "all",
       fallback_locale: "en",
@@ -173,25 +178,23 @@ export async function onRequestPost(context) {
       plurals: {}
     };
 
-    // Calculate actual checksum over serialized JSON
     const serializedBundle = JSON.stringify(bundleSkeleton, null, 2);
-    const finalChecksum = await sha256Hex(serializedBundle);
-    bundleSkeleton.bundle_checksum = finalChecksum;
+    bundleSkeleton.bundle_checksum = await sha256Hex(serializedBundle);
 
     const finalBundleBytes = new TextEncoder().encode(JSON.stringify(bundleSkeleton, null, 2));
     const storageFileChecksum = await sha256Hex(finalBundleBytes);
 
-    // 5. Authenticate via Firebase Auth REST API for ID token (Pure Firebase Auth - Zero Service Account)
+    // 5. Authenticate via Firebase Auth REST API for ID token
     const idToken = await getFirebaseIdToken(env);
 
     // 6. Upload immutable bundle to Firebase Cloud Storage CDN via REST API
     const storageRelPath = `localization/locales/${locale}/${version}/bundle.json`;
-    const firebaseStorageUploadUrl = `https://firebasestorage.googleapis.com/v0/b/${storageBucket}/o?uploadType=media&name=${encodeURIComponent(storageRelPath)}`;
+    const firebaseStorageUploadUrl = `https://firebasestorage.googleapis.com/v0/b/${config.storageBucket}/o?uploadType=media&name=${encodeURIComponent(storageRelPath)}`;
 
     const uploadResp = await fetch(firebaseStorageUploadUrl, {
       method: "POST",
       headers: {
-        "Authorization": `Firebase ${idToken}`,
+        Authorization: `Firebase ${idToken}`,
         "Content-Type": "application/json"
       },
       body: finalBundleBytes
@@ -209,10 +212,9 @@ export async function onRequestPost(context) {
     }
 
     // 7. Read-back verification from Cloud Storage
-    const fbReadBackUrl = `https://firebasestorage.googleapis.com/v0/b/${storageBucket}/o/${encodeURIComponent(storageRelPath)}?alt=media`;
-
+    const fbReadBackUrl = `https://firebasestorage.googleapis.com/v0/b/${config.storageBucket}/o/${encodeURIComponent(storageRelPath)}?alt=media`;
     const readBackResp = await fetch(fbReadBackUrl, {
-      headers: { "Authorization": `Firebase ${idToken}` }
+      headers: { Authorization: `Firebase ${idToken}` }
     });
 
     if (!readBackResp.ok) {
@@ -228,11 +230,11 @@ export async function onRequestPost(context) {
       );
     }
 
-    // 8. Atomically update Firebase Realtime Database manifest using Firebase ID token
+    // 8. Atomically update Firebase Realtime Database manifest
     const releaseId = `rel-${environment}-${locale}-${version}-${Date.now()}`;
     const manifestEntry = {
-      locale: locale,
-      version: version,
+      locale,
+      version,
       path: storageRelPath,
       checksum: storageFileChecksum,
       payload_hash: payloadHash,
@@ -253,51 +255,94 @@ export async function onRequestPost(context) {
       }
     };
 
-    // Update root mobile client listener node: /localization/locales/{locale}.json
-    await updateManifest(env, locale, manifestEntry);
+    // Ensure root /localization has required fields per database.rules.json before child updates
+    const rootCheckUrl = new URL(`${config.databaseUrl}/localization/schema_version.json`);
+    rootCheckUrl.searchParams.set("auth", idToken);
+    const rootCheckResp = await fetch(rootCheckUrl.toString());
+    const existingSchemaVersion = rootCheckResp.ok ? await rootCheckResp.json() : null;
 
-    // Update parent updated_at timestamp
-    const rtdbTimeUrl = new URL(`${databaseUrl}/localization/updated_at.json`);
-    rtdbTimeUrl.searchParams.set("auth", idToken);
-    await fetch(rtdbTimeUrl.toString(), {
-      method: "PUT",
+    if (!existingSchemaVersion) {
+      const initRootUrl = new URL(`${config.databaseUrl}/localization.json`);
+      initRootUrl.searchParams.set("auth", idToken);
+      const initResp = await fetch(initRootUrl.toString(), {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          schema_version: "1.0.0",
+          environment,
+          default_locale: "en",
+          updated_at: nowIso,
+          source_catalog_version: catalog.schema_version || "1.0.0",
+          source_catalog_sha256: sourceCatalogSha256,
+          locales: {
+            [locale]: manifestEntry
+          }
+        })
+      });
+      if (!initResp.ok) {
+        throw new Error(`Failed to initialize /localization RTDB root (HTTP ${initResp.status})`);
+      }
+    } else {
+      await updateManifest(env, locale, manifestEntry);
+
+      const rtdbMetaUrl = new URL(`${config.databaseUrl}/localization.json`);
+      rtdbMetaUrl.searchParams.set("auth", idToken);
+      await fetch(rtdbMetaUrl.toString(), {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          updated_at: nowIso,
+          source_catalog_sha256: sourceCatalogSha256
+        })
+      });
+    }
+
+    // Update environment-scoped release manifest pointer & history ledger
+    const envManifestMetaUrl = new URL(`${config.databaseUrl}/localization/releases/${environment}/manifest.json`);
+    envManifestMetaUrl.searchParams.set("auth", idToken);
+    await fetch(envManifestMetaUrl.toString(), {
+      method: "PATCH",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(nowIso)
-    });
+      body: JSON.stringify({
+        schema_version: "1.0.0",
+        environment,
+        default_locale: "en",
+        updated_at: nowIso,
+        source_catalog_sha256: sourceCatalogSha256
+      })
+    }).catch((e) => console.warn("Environment manifest metadata write omitted:", e.message));
 
-    // Optionally update environment release manifest pointer
-    const envManifestUrl = new URL(`${databaseUrl}/localization/releases/${environment}/manifest/locales/${locale}.json`);
-    envManifestUrl.searchParams.set("auth", idToken);
-    await fetch(envManifestUrl.toString(), {
+    const envLocaleUrl = new URL(`${config.databaseUrl}/localization/releases/${environment}/manifest/locales/${locale}.json`);
+    envLocaleUrl.searchParams.set("auth", idToken);
+    await fetch(envLocaleUrl.toString(), {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(manifestEntry)
-    }).catch(e => console.warn("Optional environment release pointer write omitted:", e.message));
+    }).catch((e) => console.warn("Environment locale pointer write omitted:", e.message));
 
-    // Optionally record release history ledger
-    const historyUrl = new URL(`${databaseUrl}/localization/releases/${environment}/history/${releaseId}.json`);
+    const historyUrl = new URL(`${config.databaseUrl}/localization/releases/${environment}/history/${releaseId}.json`);
     historyUrl.searchParams.set("auth", idToken);
     await fetch(historyUrl.toString(), {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         release_id: releaseId,
-        locale: locale,
-        version: version,
+        locale,
+        version,
         bundle_path: storageRelPath,
         checksum: storageFileChecksum,
         published_at: nowIso,
         publisher: actor,
         coverage_percent: coveragePercent
       })
-    }).catch(e => console.warn("Optional history ledger write omitted:", e.message));
+    }).catch((e) => console.warn("Optional history ledger write omitted:", e.message));
 
-    return new Response(JSON.stringify({
+    return jsonResponse({
       success: true,
       bundle_id: bundleSkeleton.bundle_id,
-      locale: locale,
-      version: version,
-      environment: environment,
+      locale,
+      version,
+      environment,
       checksum: storageFileChecksum,
       storage_path: storageRelPath,
       coverage_percent: coveragePercent,
@@ -305,18 +350,9 @@ export async function onRequestPost(context) {
       total_keys: totalCatalogKeys,
       published_at: nowIso,
       status: "ACTIVE"
-    }, null, 2), {
-      headers: { "Content-Type": "application/json" }
     });
-
   } catch (err) {
     console.error("Deploy failed:", err.message);
-    return new Response(JSON.stringify({
-      success: false,
-      error: err.message
-    }), {
-      status: 500,
-      headers: { "Content-Type": "application/json" }
-    });
+    return jsonResponse({ success: false, error: err.message }, 500);
   }
 }

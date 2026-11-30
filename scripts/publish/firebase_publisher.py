@@ -44,9 +44,9 @@ DATABASE_MANIFEST_SCHEMA = os.path.join(SCHEMAS_DIR, "database-manifest.schema.j
 RELEASE_METADATA_SCHEMA = os.path.join(SCHEMAS_DIR, "release-metadata.schema.json")
 
 FIREBASE_PROJECTS = {
-    "development": "sample-localization-management",
-    "staging": "sample-localization-management",
-    "production": "sample-localization-management"
+    "development": "ethos-dev-cb87f",
+    "staging": "ethos-chat",
+    "production": "ethosapp-11363"
 }
 
 def get_storage_staging_dir(environment: str) -> str:

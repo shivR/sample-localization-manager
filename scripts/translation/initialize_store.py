@@ -422,10 +422,10 @@ def main():
         },
         "distribution_delivery": {
             "storage_provider": "Firebase Storage",
-            "storage_bucket": "sample-localization-management.firebasestorage.app",
-            "base_url": "https://firebasestorage.googleapis.com/v0/b/sample-localization-management.firebasestorage.app/o/",
+            "storage_bucket": "ethos-localization-dev.appspot.com",
+            "base_url": "https://firebasestorage.googleapis.com/v0/b/ethos-localization-dev.appspot.com/o/",
             "database_manifest_provider": "Firebase Realtime Database",
-            "manifest_database_path": "/localization",
+            "manifest_database_path": "/localization/environments/development/manifest",
             "auth_model": "Firebase App Check + Authenticated Participant Token (read-only)",
             "credentials_security": "Zero service-account credentials embedded in client applications; strict App Check enforcement prevents unauthorized scraping",
             "update_protocol": "Atomic two-phase deployment: (1) Immutable bundle uploaded to Storage; (2) Manifest in Database atomically updated with new checksum and bundle URI"

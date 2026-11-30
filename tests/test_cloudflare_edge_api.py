@@ -23,11 +23,14 @@ class TestCloudflareEdgeAPI(unittest.TestCase):
     def test_01_js_syntax_validation(self):
         js_files = [
             os.path.join(FUNCTIONS_DIR, "utils", "firebase-auth.js"),
+            os.path.join(FUNCTIONS_DIR, "utils", "firebase-config.js"),
             os.path.join(FUNCTIONS_DIR, "health.js"),
             os.path.join(FUNCTIONS_DIR, "manifest.js"),
+            os.path.join(FUNCTIONS_DIR, "bundle.js"),
             os.path.join(FUNCTIONS_DIR, "deploy.js"),
             os.path.join(FUNCTIONS_DIR, "translate.js"),
-            os.path.join(DOCS_DIR, "app.js")
+            os.path.join(DOCS_DIR, "app.js"),
+            os.path.join(WORKSPACE_DIR, "scripts", "build_portal_data.mjs")
         ]
         for f in js_files:
             self.assertTrue(os.path.exists(f), f"File missing: {f}")
@@ -70,6 +73,52 @@ class TestCloudflareEdgeAPI(unittest.TestCase):
         self.assertTrue(os.path.exists(test_script))
         res = subprocess.run(["node", "--test", test_script], capture_output=True, text=True)
         self.assertEqual(res.returncode, 0, f"Node unit tests failed:\n{res.stdout}\n{res.stderr}")
+
+    def test_05_no_hardcoded_catalog_or_fallbacks(self):
+        forbidden_tokens = [
+            "INITIAL_CATALOG",
+            "INITIAL_TRANSLATIONS",
+            "DEFAULT_LANGUAGE_NAMES",
+            "mockGeminiTranslate",
+            "OFFLINE_FALLBACK",
+            "Local Mock",
+        ]
+        target_files = [
+            os.path.join(DOCS_DIR, "app.js"),
+            os.path.join(DOCS_DIR, "index.html"),
+            os.path.join(FUNCTIONS_DIR, "translate.js"),
+            os.path.join(FUNCTIONS_DIR, "manifest.js"),
+            os.path.join(FUNCTIONS_DIR, "bundle.js"),
+            os.path.join(FUNCTIONS_DIR, "deploy.js"),
+            os.path.join(FUNCTIONS_DIR, "health.js"),
+        ]
+        for file_path in target_files:
+            with open(file_path, "r", encoding="utf-8") as f:
+                content = f.read()
+            for token in forbidden_tokens:
+                self.assertNotIn(token, content, f"Forbidden fallback token '{token}' found in {file_path}")
+
+    def test_06_portal_data_build_outputs(self):
+        build_script = os.path.join(WORKSPACE_DIR, "scripts", "build_portal_data.mjs")
+        res = subprocess.run(["node", build_script], capture_output=True, text=True)
+        self.assertEqual(res.returncode, 0, f"Portal data build failed:\n{res.stdout}\n{res.stderr}")
+
+        catalog_path = os.path.join(DOCS_DIR, "data", "catalog.json")
+        self.assertTrue(os.path.exists(catalog_path))
+        with open(catalog_path, "r", encoding="utf-8") as f:
+            catalog_data = json.load(f)
+
+        self.assertEqual(catalog_data["total_keys"], 606)
+        self.assertEqual(catalog_data["eligible_global_ui_keys"], 511)
+        self.assertEqual(len(catalog_data["keys"]), 606)
+        self.assertEqual(len(catalog_data["locales"]), 21)
+
+        es_path = os.path.join(DOCS_DIR, "data", "locales", "es.json")
+        self.assertTrue(os.path.exists(es_path))
+        with open(es_path, "r", encoding="utf-8") as f:
+            es_data = json.load(f)
+        self.assertEqual(es_data["locale"], "es")
+        self.assertIn("chat.media_type.audio", es_data["translations"])
 
 if __name__ == "__main__":
     unittest.main()

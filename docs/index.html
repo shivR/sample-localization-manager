@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     .badge-approved { background-color: #DEF7EC; color: #03543F; border: 1px solid #31C48D; }
+    .badge-existing { background-color: #E0F2FE; color: #075985; border: 1px solid #38BDF8; }
+    .badge-review { background-color: #FEF3C7; color: #92400E; border: 1px solid #F59E0B; }
     .badge-ai { background-color: #FEF08A; color: #854D0E; border: 1px solid #EAB308; }
     .badge-imported { background-color: #E0E7FF; color: #3730A3; border: 1px solid #818CF8; }
     .badge-rejected { background-color: #FDE8E8; color: #9B1C1C; border: 1px solid #F98080; }
@@ -24,31 +26,38 @@
           <i class="fa-solid fa-language text-white"></i>
         </div>
         <div>
-          <h1 class="font-bold text-lg leading-tight flex items-center gap-2">
+          <h1 class="font-bold text-lg leading-tight flex items-center flex-wrap gap-2">
             EthOS Localization Manager
-            <span class="text-xs bg-indigo-500/30 text-indigo-300 font-medium px-2 py-0.5 rounded-full border border-indigo-400/30">Dynamic CDN</span>
-            <span id="firebaseStatusPill" onclick="refreshLiveManifest()" class="text-xs bg-slate-800 text-slate-300 font-medium px-2 py-0.5 rounded-full border border-slate-700 flex items-center gap-1 cursor-pointer hover:bg-slate-700 transition" title="Click to refresh status from Firebase">
+            <span class="text-xs bg-indigo-500/30 text-indigo-300 font-medium px-2 py-0.5 rounded-full border border-indigo-400/30">Master Catalog</span>
+            <span id="firebaseStatusPill" onclick="syncWithFirebase(true)" class="text-xs bg-slate-800 text-slate-300 font-medium px-2 py-0.5 rounded-full border border-slate-700 flex items-center gap-1.5 cursor-pointer hover:bg-slate-700 transition" title="Click to sync manifest & active bundle from Firebase">
               <i id="firebaseStatusDot" class="fa-solid fa-circle text-[8px] text-amber-400"></i>
-              <span id="firebaseStatusText">Checking RTDB...</span>
+              <span id="firebaseStatusText">Connecting...</span>
             </span>
             <span id="geminiStatusPill" onclick="openGeminiKeyModal()" class="text-xs bg-slate-800 text-slate-300 font-medium px-2 py-0.5 rounded-full border border-slate-700 flex items-center gap-1 cursor-pointer hover:bg-slate-700 transition" title="Click to configure OpenAI Key">
               <i id="geminiStatusDot" class="fa-solid fa-sparkles text-[9px] text-amber-400"></i>
               <span id="geminiStatusText">OpenAI</span>
             </span>
           </h1>
-          <p class="text-xs text-slate-400">Master Catalog & Multi-Language Release Governor • Cloudflare Pages</p>
+          <p class="text-xs text-slate-400">Master Catalog &amp; Multi-Language Release Governor • Cloudflare Pages + Firebase</p>
         </div>
       </div>
 
       <div class="flex items-center flex-wrap gap-2 sm:gap-3">
-        <!-- Locale Selector -->
+        <!-- Environment Selector -->
         <div class="flex items-center space-x-2 bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-700">
-          <label class="text-xs text-slate-400 font-medium">Locale:</label>
+          <label for="envSelect" class="text-xs text-slate-400 font-medium">Env:</label>
+          <select id="envSelect" onchange="switchEnvironment(this.value)" class="bg-transparent text-xs font-semibold text-white focus:outline-none cursor-pointer">
+            <option value="production" class="bg-slate-900" selected>production</option>
+            <option value="staging" class="bg-slate-900">staging</option>
+            <option value="development" class="bg-slate-900">development</option>
+          </select>
+        </div>
+
+        <!-- Locale Selector (Populated Dynamically from Catalog & Firebase) -->
+        <div class="flex items-center space-x-2 bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-700">
+          <label for="localeSelect" class="text-xs text-slate-400 font-medium">Locale:</label>
           <select id="localeSelect" onchange="switchLocale(this.value)" class="bg-transparent text-sm font-semibold text-white focus:outline-none cursor-pointer">
-            <option value="en" class="bg-slate-900">English (en) [Source]</option>
-            <option value="es" class="bg-slate-900" selected>Spanish (es)</option>
-            <option value="th" class="bg-slate-900">Thai (th)</option>
-            <option value="fr" class="bg-slate-900">French (fr)</option>
+            <option value="" class="bg-slate-900" disabled selected>Loading...</option>
           </select>
           <button onclick="openNewLanguageModal()" title="Add New Language" class="text-xs text-indigo-400 hover:text-indigo-300 pl-1 font-bold">
             <i class="fa-solid fa-plus"></i> New
@@ -71,13 +80,27 @@
   <!-- Main Container -->
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
 
+    <!-- Error / Sync Alert Banner -->
+    <div id="syncErrorBanner" class="hidden bg-rose-50 border border-rose-200 text-rose-800 px-4 py-3 rounded-xl text-xs flex items-center justify-between gap-4 shadow-sm">
+      <div class="flex items-center gap-2.5">
+        <i class="fa-solid fa-triangle-exclamation text-rose-600 text-base"></i>
+        <div>
+          <p id="syncErrorTitle" class="font-bold">Synchronization Error</p>
+          <p id="syncErrorDetail" class="text-rose-700 mt-0.5"></p>
+        </div>
+      </div>
+      <button onclick="syncWithFirebase(true)" class="px-3 py-1.5 bg-rose-600 hover:bg-rose-700 text-white font-semibold rounded-lg shrink-0 transition">
+        Retry Sync
+      </button>
+    </div>
+
     <!-- KPI & Action Card -->
     <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
       <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center justify-between">
         <div>
-          <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Catalog Keys</p>
-          <p id="totalKeysCount" class="text-2xl font-bold text-slate-800 mt-1">19</p>
-          <p class="text-xs text-slate-400 mt-0.5">Master Key Registry</p>
+          <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Master Catalog Keys</p>
+          <p id="totalKeysCount" class="text-2xl font-bold text-slate-800 mt-1">—</p>
+          <p id="totalKeysSubtext" class="text-xs text-slate-400 mt-0.5">Loading catalog...</p>
         </div>
         <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600">
           <i class="fa-solid fa-database"></i>
@@ -87,8 +110,8 @@
       <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center justify-between">
         <div>
           <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Approved Keys</p>
-          <p id="approvedKeysCount" class="text-2xl font-bold text-emerald-600 mt-1">18</p>
-          <p id="approvedPercent" class="text-xs text-emerald-600 mt-0.5">94.7% Coverage</p>
+          <p id="approvedKeysCount" class="text-2xl font-bold text-emerald-600 mt-1">—</p>
+          <p id="approvedPercent" class="text-xs text-emerald-600 mt-0.5">—</p>
         </div>
         <div class="w-10 h-10 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-600">
           <i class="fa-solid fa-check-double"></i>
@@ -97,9 +120,9 @@
 
       <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center justify-between">
         <div>
-          <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Pending / AI Drafts</p>
-          <p id="pendingKeysCount" class="text-2xl font-bold text-amber-500 mt-1">1</p>
-          <p class="text-xs text-amber-600 mt-0.5">Needs Review</p>
+          <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Pending / Review</p>
+          <p id="pendingKeysCount" class="text-2xl font-bold text-amber-500 mt-1">—</p>
+          <p id="pendingSubtext" class="text-xs text-amber-600 mt-0.5">Awaiting Approval</p>
         </div>
         <div class="w-10 h-10 rounded-full bg-amber-50 flex items-center justify-center text-amber-600">
           <i class="fa-solid fa-wand-magic-sparkles"></i>
@@ -108,9 +131,9 @@
 
       <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center justify-between">
         <div>
-          <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Active Version</p>
-          <p id="activeVersionTag" class="text-2xl font-bold text-indigo-600 mt-1">v1.0.0</p>
-          <p class="text-xs text-indigo-500 mt-0.5">CDN Synced</p>
+          <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Firebase Live Version</p>
+          <p id="activeVersionTag" class="text-2xl font-bold text-indigo-600 mt-1">—</p>
+          <p id="activeVersionSubtext" class="text-xs text-indigo-500 mt-0.5">Checking RTDB...</p>
         </div>
         <div class="w-10 h-10 rounded-full bg-indigo-50 flex items-center justify-center text-indigo-600">
           <i class="fa-solid fa-cloud-arrow-up"></i>
@@ -137,40 +160,53 @@
           <input type="file" id="csvFileInput" accept=".csv" class="hidden" onchange="handleCSVUpload(event)">
         </label>
 
-        <!-- Sync Live RTDB Button -->
-        <button onclick="refreshLiveManifest(true)" title="Force refresh live manifest from Firebase Realtime Database" class="px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 border border-slate-300">
-          <i class="fa-solid fa-arrows-rotate text-indigo-600"></i> Sync RTDB
+        <!-- Sync Live Firebase Button -->
+        <button onclick="syncWithFirebase(true)" title="Sync live manifest and active bundle from Firebase DB & Storage" class="px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 border border-slate-300">
+          <i class="fa-solid fa-arrows-rotate text-indigo-600"></i> Sync Firebase
         </button>
 
-        <!-- Reset Defaults Button -->
-        <button onclick="resetToInitialState()" title="Reset local edits to default master catalog" class="px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 border border-slate-300">
-          <i class="fa-solid fa-rotate-left text-slate-500"></i> Reset
+        <!-- Discard Local Edits & Reload -->
+        <button onclick="reloadFromMasterAndFirebase()" title="Discard unsaved local browser edits and reload from Master Catalog & Firebase DB" class="px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 border border-slate-300">
+          <i class="fa-solid fa-rotate-left text-slate-500"></i> Discard Local Edits
         </button>
       </div>
 
       <div class="flex items-center gap-3">
+        <span id="localEditsBadge" class="hidden text-[11px] font-semibold bg-amber-100 text-amber-800 px-2.5 py-1 rounded-full border border-amber-300">
+          Unsaved Local Edits
+        </span>
         <!-- Approve All Visible -->
         <button onclick="approveAllVisible()" class="px-3.5 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-lg shadow-sm transition flex items-center gap-2">
-          <i class="fa-solid fa-check"></i> Approve All
+          <i class="fa-solid fa-check"></i> Approve Visible
         </button>
       </div>
     </div>
 
-    <!-- Search & Filter Bar -->
-    <div class="flex flex-wrap items-center justify-between gap-4">
-      <div class="flex items-center space-x-2">
-        <button onclick="setFilter('ALL')" id="filterBtnALL" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-600 text-white shadow-sm">All (19)</button>
-        <button onclick="setFilter('NEEDS_REVIEW')" id="filterBtnNEEDS_REVIEW" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200">Needs Review (1)</button>
-        <button onclick="setFilter('APPROVED')" id="filterBtnAPPROVED" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200">Approved (18)</button>
-        <button onclick="setFilter('REJECTED')" id="filterBtnREJECTED" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200">Rejected (0)</button>
+    <!-- Search, Classification, Module & Status Filter Bar -->
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center flex-wrap gap-2">
+        <button onclick="setFilter('ALL')" id="filterBtnALL" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-600 text-white shadow-sm">All (—)</button>
+        <button onclick="setFilter('NEEDS_REVIEW')" id="filterBtnNEEDS_REVIEW" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200">Needs Review (—)</button>
+        <button onclick="setFilter('APPROVED')" id="filterBtnAPPROVED" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200">Approved (—)</button>
+        <button onclick="setFilter('REJECTED')" id="filterBtnREJECTED" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200">Rejected (—)</button>
       </div>
 
-      <div class="w-full sm:w-72 relative">
-        <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-400 text-xs"></i>
-        <input type="text" id="searchInput" oninput="filterTable()" placeholder="Search key, source, or translation..." class="w-full pl-8 pr-8 py-1.5 bg-white border border-slate-300 rounded-lg text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none">
-        <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-2.5 top-2 text-slate-400 hover:text-slate-600 text-xs">
-          <i class="fa-solid fa-circle-xmark"></i>
-        </button>
+      <div class="flex items-center flex-wrap gap-2 w-full lg:w-auto">
+        <select id="classificationFilter" onchange="setClassificationFilter(this.value)" class="px-2.5 py-1.5 bg-white border border-slate-300 rounded-lg text-xs font-semibold text-slate-700 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+          <option value="ALL">All Classifications (606)</option>
+        </select>
+
+        <select id="moduleFilter" onchange="setModuleFilter(this.value)" class="px-2.5 py-1.5 bg-white border border-slate-300 rounded-lg text-xs font-semibold text-slate-700 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+          <option value="ALL">All Modules</option>
+        </select>
+
+        <div class="w-full sm:w-64 relative">
+          <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-400 text-xs"></i>
+          <input type="text" id="searchInput" oninput="filterTable()" placeholder="Search key, source, or translation..." class="w-full pl-8 pr-8 py-1.5 bg-white border border-slate-300 rounded-lg text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+          <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-2.5 top-2 text-slate-400 hover:text-slate-600 text-xs">
+            <i class="fa-solid fa-circle-xmark"></i>
+          </button>
+        </div>
       </div>
     </div>
 
@@ -180,15 +216,20 @@
         <table class="w-full text-left border-collapse text-xs">
           <thead>
             <tr class="bg-slate-100 text-slate-600 border-b border-slate-200 font-semibold uppercase tracking-wider text-[11px]">
-              <th class="py-3 px-4 w-1/4">Key Name & Context</th>
+              <th class="py-3 px-4 w-1/4">Key Name &amp; Context</th>
               <th class="py-3 px-4 w-1/4">English Source Text</th>
-              <th class="py-3 px-4 w-1/3">Target Translation (<span id="tableLangHeader">es</span>)</th>
-              <th class="py-3 px-3 text-center w-28">Status</th>
+              <th class="py-3 px-4 w-1/3">Target Translation (<span id="tableLangHeader">—</span>)</th>
+              <th class="py-3 px-3 text-center w-32">Status</th>
               <th class="py-3 px-4 text-right w-28">Actions</th>
             </tr>
           </thead>
           <tbody id="translationsTableBody" class="divide-y divide-slate-100">
-            <!-- Dynamic rows will render here -->
+            <tr>
+              <td colspan="5" class="py-10 text-center text-slate-400">
+                <i class="fa-solid fa-circle-notch fa-spin text-2xl mb-2 text-indigo-500"></i>
+                <p class="text-xs font-semibold">Loading Master Catalog &amp; Syncing with Firebase...</p>
+              </td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -211,12 +252,10 @@
       <p class="text-xs text-slate-600 mb-3">
         The uploaded CSV is missing <span id="missingKeysCount" class="font-bold text-rose-600">0</span> existing keys defined in the master catalog. If you proceed, these strings will be omitted and mobile apps will fall back to English:
       </p>
-      <div id="missingKeysList" class="bg-slate-50 border border-slate-200 rounded-lg p-3 max-h-40 overflow-y-auto text-xs font-mono text-slate-700 space-y-1 mb-4">
-        <!-- Missing keys inserted here -->
-      </div>
+      <div id="missingKeysList" class="bg-slate-50 border border-slate-200 rounded-lg p-3 max-h-40 overflow-y-auto text-xs font-mono text-slate-700 space-y-1 mb-4"></div>
       <div class="flex items-center justify-end space-x-2 pt-2 border-t border-slate-100">
         <button onclick="cancelCSVImport()" class="px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold rounded-lg transition">
-          Cancel & Fix CSV
+          Cancel &amp; Fix CSV
         </button>
         <button onclick="confirmCSVImportOverride()" class="px-3.5 py-2 bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold rounded-lg shadow-sm transition">
           Proceed Anyway (User Override)
@@ -237,19 +276,19 @@
       <form onsubmit="handleCreateNewLanguage(event)" class="space-y-3.5">
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">Language Name</label>
-          <input type="text" id="newLangName" required placeholder="e.g. German, Japanese, Portuguese, Italian" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+          <input type="text" id="newLangName" required placeholder="e.g. Turkish, Greek, Ukrainian" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none">
         </div>
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">Locale Code (ISO 639-1)</label>
-          <input type="text" id="newLangCode" required placeholder="e.g. de, ja, pt, it, ar, hi" pattern="^[a-zA-Z]{2,5}(-[a-zA-Z0-9]+)?$" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-xs font-mono uppercase focus:ring-2 focus:ring-indigo-500 focus:outline-none">
-          <p class="text-[10px] text-slate-400 mt-0.5">Two-letter code (e.g. de for German, ja for Japanese)</p>
+          <input type="text" id="newLangCode" required placeholder="e.g. tr, el, uk" pattern="^[a-zA-Z]{2,5}(-[a-zA-Z0-9]+)?$" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-xs font-mono focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+          <p class="text-[10px] text-slate-400 mt-0.5">Two-letter code or region tag (e.g. tr or pt-BR)</p>
         </div>
         <div class="bg-slate-50 p-3 rounded-lg border border-slate-200 space-y-2">
           <label class="flex items-start space-x-2 cursor-pointer">
-            <input type="checkbox" id="autoTranslateNewLang" checked class="mt-0.5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500">
+            <input type="checkbox" id="autoTranslateNewLang" class="mt-0.5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500">
             <div>
               <span class="text-xs font-bold text-slate-800">Auto-translate with OpenAI</span>
-              <p class="text-[11px] text-slate-500">Instantly drafts translations for all catalog strings with status AI DRAFT.</p>
+              <p class="text-[11px] text-slate-500">Drafts translations for eligible GLOBAL_UI strings via /api/translate (requires configured OpenAI key).</p>
             </div>
           </label>
         </div>
@@ -275,8 +314,23 @@
       <form onsubmit="handleAddNewKey(event)" class="space-y-3.5">
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">Semantic Key Name</label>
-          <input type="text" id="newKeyName" required placeholder="e.g. ethos.sample.auth.forgot_password" pattern="^[a-z0-9_.-]+$" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-xs font-mono focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+          <input type="text" id="newKeyName" required placeholder="e.g. auth.forgot_password.cta" pattern="^[a-z0-9_.-]+$" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-xs font-mono focus:ring-2 focus:ring-indigo-500 focus:outline-none">
           <p class="text-[10px] text-slate-400 mt-0.5">Lowercase dot-separated key (must be unique)</p>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Module</label>
+            <input type="text" id="newKeyModule" value="Common" required class="w-full px-3 py-2 border border-slate-300 rounded-lg text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Classification</label>
+            <select id="newKeyClassification" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+              <option value="GLOBAL_UI" selected>GLOBAL_UI</option>
+              <option value="RESEARCHER_CONTENT">RESEARCHER_CONTENT</option>
+              <option value="RUNTIME_PARAMETER">RUNTIME_PARAMETER</option>
+              <option value="TECHNICAL">TECHNICAL</option>
+            </select>
+          </div>
         </div>
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">English Source Text</label>
@@ -289,7 +343,7 @@
         <div class="pt-2 flex items-center justify-end space-x-2 border-t border-slate-100">
           <button type="button" onclick="closeAddKeyModal()" class="px-3 py-1.5 bg-slate-100 text-slate-600 text-xs font-semibold rounded-lg hover:bg-slate-200">Cancel</button>
           <button type="submit" class="px-4 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-lg shadow-sm">
-            Save & Auto-Translate
+            Add Key
           </button>
         </div>
       </form>
@@ -305,37 +359,33 @@
         </div>
         <div>
           <h3 class="font-bold text-base text-slate-900">Publish Release to Firebase</h3>
-          <p class="text-xs text-indigo-600 font-semibold">Dual-Gate Verified CDN Deployment</p>
+          <p class="text-xs text-indigo-600 font-semibold">Dual-Gate Verified CDN Deployment (GLOBAL_UI Approved Strings Only)</p>
         </div>
       </div>
       <div class="space-y-3 text-xs mb-4">
         <div class="flex justify-between py-1.5 border-b border-slate-100">
           <span class="text-slate-500">Target Locale:</span>
-          <span id="deployLocaleTag" class="font-bold text-slate-800">Spanish (es)</span>
+          <span id="deployLocaleTag" class="font-bold text-slate-800">—</span>
         </div>
         <div class="flex justify-between py-1.5 border-b border-slate-100">
           <span class="text-slate-500">Current Live Version:</span>
-          <span id="deployCurrentVersionTag" class="font-mono text-slate-600">v1.0.0</span>
+          <span id="deployCurrentVersionTag" class="font-mono text-slate-600">—</span>
         </div>
         <div class="flex justify-between py-1.5 border-b border-slate-100">
           <span class="text-slate-500">New Release Version:</span>
-          <select id="deployVersionSelect" class="font-mono font-bold text-indigo-600 bg-slate-50 px-2 py-0.5 rounded border border-slate-300">
-            <option value="1.0.1">v1.0.1 (Patch - Text Revision)</option>
-            <option value="1.1.0" selected>v1.1.0 (Minor - New Strings Added)</option>
-            <option value="2.0.0">v2.0.0 (Major - Catalog Restructure)</option>
-          </select>
+          <select id="deployVersionSelect" class="font-mono font-bold text-indigo-600 bg-slate-50 px-2 py-0.5 rounded border border-slate-300"></select>
         </div>
         <div class="flex justify-between py-1.5 border-b border-slate-100">
           <span class="text-slate-500">Target Environment:</span>
-          <select id="deployEnvSelect" class="font-bold text-slate-800 bg-slate-50 px-2 py-0.5 rounded border border-slate-300">
+          <select id="deployEnvSelect" onchange="switchEnvironment(this.value)" class="font-bold text-slate-800 bg-slate-50 px-2 py-0.5 rounded border border-slate-300">
             <option value="production" selected>production</option>
             <option value="staging">staging</option>
             <option value="development">development</option>
           </select>
         </div>
         <div class="flex justify-between py-1.5 border-b border-slate-100">
-          <span class="text-slate-500">Approved Translation Coverage:</span>
-          <span id="deployCoverageTag" class="font-bold text-emerald-600">18 / 19 (94.7%)</span>
+          <span class="text-slate-500">Approved GLOBAL_UI Coverage:</span>
+          <span id="deployCoverageTag" class="font-bold text-emerald-600">—</span>
         </div>
       </div>
 
@@ -350,7 +400,7 @@
 
       <div class="bg-indigo-50/70 p-3 rounded-lg border border-indigo-100 text-[11px] text-indigo-900 space-y-1 mb-4">
         <p class="font-bold"><i class="fa-solid fa-shield-halved text-indigo-600"></i> Edge Deployment Verification Pipeline:</p>
-        <p>1. Schema & ICU placeholder verification</p>
+        <p>1. Filter to eligible GLOBAL_UI keys with APPROVED status</p>
         <p>2. Byte-level SHA-256 hash calculation (Gate 1 match guarantee)</p>
         <p>3. Immutable upload to Firebase Cloud Storage CDN</p>
         <p>4. Atomic manifest pointer switch in Realtime Database</p>

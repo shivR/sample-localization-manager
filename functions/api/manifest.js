@@ -1,90 +1,97 @@
 /**
  * Cloudflare Pages Function: GET /api/manifest
- * Fetches the live localization release manifest from Firebase Realtime Database
- * using Option B: Pure Firebase Auth (or public read).
+ * Fetches the live localization release manifest from Firebase Realtime Database.
  */
 
 import { getFirebaseIdToken } from "./utils/firebase-auth.js";
+import {
+  VALID_ENVIRONMENTS,
+  jsonResponse,
+  requireFirebaseConfig
+} from "./utils/firebase-config.js";
 
 export async function onRequestGet(context) {
   const env = context.env || {};
   const url = new URL(context.request.url);
-  const targetEnv = url.searchParams.get("env") || "production";
+  const targetEnv = (url.searchParams.get("env") || "production").trim();
 
-  const databaseUrl = (env.FIREBASE_DATABASE_URL || "https://sample-localization-management-default-rtdb.firebaseio.com").replace(/\/+$/, "");
+  if (!VALID_ENVIRONMENTS.includes(targetEnv)) {
+    return jsonResponse({ success: false, error: `Invalid environment: '${targetEnv}'` }, 400);
+  }
+
+  let config;
+  try {
+    config = requireFirebaseConfig(env);
+  } catch (err) {
+    return jsonResponse({ success: false, error: err.message }, 500);
+  }
 
   let token = null;
   if (env.FIREBASE_API_KEY && env.FIREBASE_PUBLISHER_EMAIL && env.FIREBASE_PUBLISHER_PASSWORD) {
     try {
       token = await getFirebaseIdToken(env);
     } catch (e) {
-      // Manifest reading is public by default (.read: true); fallback gracefully
       console.warn("Could not acquire Firebase ID token for read; falling back to unauthenticated read:", e.message);
     }
   }
 
-  // Primary path: /localization/releases/{env}/manifest.json
-  // Fallback path: /localization.json / /localization/locales.json
-  const manifestUrl = token
-    ? `${databaseUrl}/localization/releases/${targetEnv}/manifest.json?auth=${token}`
-    : `${databaseUrl}/localization/releases/${targetEnv}/manifest.json`;
+  const manifestUrl = new URL(`${config.databaseUrl}/localization/releases/${targetEnv}/manifest.json`);
+  if (token) manifestUrl.searchParams.set("auth", token);
 
   try {
-    let resp = await fetch(manifestUrl, {
-      headers: { "Accept": "application/json" }
+    const resp = await fetch(manifestUrl.toString(), {
+      headers: { Accept: "application/json" }
     });
 
-    let manifest = null;
-    if (resp.ok) {
-      manifest = await resp.json();
+    if (!resp.ok && resp.status !== 404) {
+      throw new Error(`Firebase RTDB returned HTTP ${resp.status}`);
     }
 
-    // If environment manifest is null or empty, check root /localization/locales.json
-    if (!manifest || Object.keys(manifest).length === 0) {
-      const rootUrl = token
-        ? `${databaseUrl}/localization/locales.json?auth=${token}`
-        : `${databaseUrl}/localization/locales.json`;
-      const rootResp = await fetch(rootUrl);
-      if (rootResp.ok) {
-        const localesData = await rootResp.json();
-        if (localesData) {
-          manifest = {
-            environment: targetEnv,
-            schema_version: "1.0.0",
-            locales: localesData,
-            updated_at: new Date().toISOString()
-          };
-        }
+    let manifest = resp.ok ? await resp.json() : null;
+    let manifestSource = manifest && manifest.locales && Object.keys(manifest.locales).length > 0
+      ? "environment_release"
+      : null;
+
+    if (!manifestSource) {
+      const rootUrl = new URL(`${config.databaseUrl}/localization.json`);
+      if (token) rootUrl.searchParams.set("auth", token);
+
+      const rootResp = await fetch(rootUrl.toString(), {
+        headers: { Accept: "application/json" }
+      });
+
+      if (!rootResp.ok && rootResp.status !== 404) {
+        throw new Error(`Firebase RTDB root read returned HTTP ${rootResp.status}`);
+      }
+
+      const rootData = rootResp.ok ? await rootResp.json() : null;
+      if (rootData && rootData.locales && Object.keys(rootData.locales).length > 0) {
+        manifest = {
+          environment: rootData.environment || targetEnv,
+          schema_version: rootData.schema_version || "1.0.0",
+          source_catalog_sha256: rootData.source_catalog_sha256 || null,
+          locales: rootData.locales,
+          updated_at: rootData.updated_at || null
+        };
+        manifestSource = "root_localization";
       }
     }
 
-    return new Response(JSON.stringify({
+    return jsonResponse({
       success: true,
+      deployed: Boolean(manifestSource),
+      manifest_source: manifestSource || "empty",
       environment: targetEnv,
-      database_url: databaseUrl,
-      manifest: manifest || {
-        environment: targetEnv,
-        schema_version: "1.0.0",
-        locales: {},
-        updated_at: null
-      },
+      database_url: config.databaseUrl,
+      manifest: manifestSource ? manifest : null,
       fetched_at: new Date().toISOString()
-    }), {
-      headers: {
-        "Content-Type": "application/json",
-        "Cache-Control": "no-store, no-cache, must-revalidate"
-      }
     });
-
   } catch (err) {
-    return new Response(JSON.stringify({
+    return jsonResponse({
       success: false,
       error: `Failed to fetch manifest from Firebase: ${err.message}`,
       environment: targetEnv,
-      database_url: databaseUrl
-    }), {
-      status: 502,
-      headers: { "Content-Type": "application/json" }
-    });
+      database_url: config.databaseUrl
+    }, 502);
   }
 }

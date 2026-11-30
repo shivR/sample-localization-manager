@@ -1,140 +1,161 @@
 /**
  * EthOS Dynamic Localization Dashboard Application Script
- * Provides:
- * - Master catalog & multi-locale translation state
- * - Real-time statistics, counts, and coverage tracking
- * - Gemini AI translation generation via Edge API
- * - CSV export & import (Google Sheets round-trip) with breaking-change guard
- * - In-place editing, approve, reject, approve all
- * - Atomic Firebase deployment trigger
- * - Non-blocking Toast notification system
+ * Loads the real Master Catalog (docs/data/catalog.json) and locale bundles (docs/data/locales/*.json),
+ * synchronizes live manifest & Cloud Storage bundles with Firebase RTDB/Storage (/api/manifest, /api/bundle),
+ * stores unsaved local browser edits in localStorage until deployed, and publishes via /api/deploy.
  */
 
-// Initial Catalog State
-const INITIAL_CATALOG = {
-  "ethos.sample.title": { source: "EthOS Dynamic Localization", cat: "GLOBAL_UI", desc: "App bar title" },
-  "ethos.sample.welcome": { source: "Welcome to EthOS Research Study", cat: "GLOBAL_UI", desc: "Main welcome banner" },
-  "ethos.sample.instructions": { source: "Observe real-time dynamic string updates without app restart.", cat: "GLOBAL_UI", desc: "Exploratory instructions" },
-  "ethos.sample.status.active": { source: "Active", cat: "GLOBAL_UI", desc: "Indicator label when bundle is active" },
-  "ethos.sample.status.syncing": { source: "Syncing with Firebase...", cat: "GLOBAL_UI", desc: "Sync indicator" },
-  "ethos.sample.status.synced": { source: "Synchronized with CDN", cat: "GLOBAL_UI", desc: "CDN sync indicator" },
-  "ethos.sample.status.offline": { source: "Offline Mode (Using Cache)", cat: "GLOBAL_UI", desc: "Offline indicator" },
-  "ethos.sample.btn.submit": { source: "Submit Response", cat: "GLOBAL_UI", desc: "Action button to submit response" },
-  "ethos.sample.btn.refresh": { source: "Check for Updates", cat: "GLOBAL_UI", desc: "Action button to re-check manifest" },
-  "ethos.sample.btn.reset": { source: "Reset to Defaults", cat: "GLOBAL_UI", desc: "Button to clear cache" },
-  "ethos.sample.btn.exit_study": { source: "Exit Study", cat: "GLOBAL_UI", desc: "Button to return to device language" },
-  "ethos.sample.counter.completed_tasks": { source: "{completed} of {total} activities completed", cat: "GLOBAL_UI", desc: "Activity progress counter" },
-  "ethos.sample.sync.last_updated": { source: "Last updated: {timestamp}", cat: "GLOBAL_UI", desc: "Last updated timestamp label" },
-  "ethos.sample.sync.bundle_version": { source: "Active Bundle Version: {version}", cat: "GLOBAL_UI", desc: "Bundle version label" },
-  "ethos.sample.study.selector_title": { source: "Simulate Study Context", cat: "GLOBAL_UI", desc: "Study switcher header" },
-  "ethos.sample.study.none": { source: "No Study Selected (System Language)", cat: "GLOBAL_UI", desc: "Option for device default" },
-  "ethos.sample.study.es_name": { source: "Study 101 - Latin America (Spanish)", cat: "GLOBAL_UI", desc: "Spanish test study" },
-  "ethos.sample.study.th_name": { source: "Study 202 - Asia Pacific (Thai)", cat: "GLOBAL_UI", desc: "Thai test study" },
-  "ethos.sample.fallback_test": { source: "This text verifies fallback when untranslated in target locale.", cat: "GLOBAL_UI", desc: "Tier 2 fallback verification" }
-};
+const LOCAL_EDITS_STORAGE_KEY = "ethos_portal_edits_v2";
+const TRANSLATE_BATCH_SIZE = 40;
 
-// Initial Translations Store
-const INITIAL_TRANSLATIONS = {
-  es: {
-    "ethos.sample.title": { text: "Localización Dinámica EthOS", status: "APPROVED" },
-    "ethos.sample.welcome": { text: "Bienvenido al Estudio de Investigación EthOS", status: "APPROVED" },
-    "ethos.sample.instructions": { text: "Observe actualizaciones de cadenas en tiempo real sin reiniciar la aplicación.", status: "APPROVED" },
-    "ethos.sample.status.active": { text: "Activo", status: "APPROVED" },
-    "ethos.sample.status.syncing": { text: "Sincronizando con Firebase...", status: "APPROVED" },
-    "ethos.sample.status.synced": { text: "Sincronizado con CDN", status: "APPROVED" },
-    "ethos.sample.status.offline": { text: "Modo sin conexión (Usando caché)", status: "APPROVED" },
-    "ethos.sample.btn.submit": { text: "Enviar Respuesta", status: "APPROVED" },
-    "ethos.sample.btn.refresh": { text: "Buscar Actualizaciones", status: "APPROVED" },
-    "ethos.sample.btn.reset": { text: "Restablecer Valores", status: "APPROVED" },
-    "ethos.sample.btn.exit_study": { text: "Salir del Estudio", status: "APPROVED" },
-    "ethos.sample.counter.completed_tasks": { text: "{completed} de {total} actividades completadas", status: "APPROVED" },
-    "ethos.sample.sync.last_updated": { text: "Última actualización: {timestamp}", status: "APPROVED" },
-    "ethos.sample.sync.bundle_version": { text: "Versión de paquete activa: {version}", status: "APPROVED" },
-    "ethos.sample.study.selector_title": { text: "Simular Contexto del Estudio", status: "APPROVED" },
-    "ethos.sample.study.none": { text: "Sin estudio seleccionado (Idioma del sistema)", status: "APPROVED" },
-    "ethos.sample.study.es_name": { text: "Estudio 101 - América Latina (Español)", status: "APPROVED" },
-    "ethos.sample.study.th_name": { text: "Estudio 202 - Asia Pacífico (Tailandés)", status: "APPROVED" },
-    "ethos.sample.fallback_test": { text: "", status: "NOT_TRANSLATED" }
-  },
-  th: {
-    "ethos.sample.title": { text: "การแปลภาษาแบบไดนามิกของ EthOS", status: "APPROVED" },
-    "ethos.sample.welcome": { text: "ยินดีต้อนรับสู่การศึกษาวิจัย EthOS", status: "APPROVED" },
-    "ethos.sample.instructions": { text: "สังเกตการอัปเดตข้อความแบบเรียลไทม์โดยไม่ต้องรีสตาร์ทแอป", status: "APPROVED" },
-    "ethos.sample.status.active": { text: "เปิดใช้งาน", status: "APPROVED" },
-    "ethos.sample.status.syncing": { text: "กำลังซิงค์กับ Firebase...", status: "APPROVED" },
-    "ethos.sample.status.synced": { text: "ซิงค์กับ CDN เรียบร้อยแล้ว", status: "APPROVED" },
-    "ethos.sample.status.offline": { text: "โหมดออฟไลน์ (ใช้แคชในเครื่อง)", status: "APPROVED" },
-    "ethos.sample.btn.submit": { text: "ส่งคำตอบ", status: "APPROVED" },
-    "ethos.sample.btn.refresh": { text: "ตรวจสอบการอัปเดต", status: "APPROVED" },
-    "ethos.sample.btn.reset": { text: "รีเซ็ตเป็นค่าเริ่มต้น", status: "APPROVED" },
-    "ethos.sample.btn.exit_study": { text: "ออกจากการศึกษา", status: "APPROVED" },
-    "ethos.sample.counter.completed_tasks": { text: "เสร็จสิ้น {completed} จาก {total} กิจกรรม", status: "APPROVED" },
-    "ethos.sample.sync.last_updated": { text: "อัปเดตล่าสุด: {timestamp}", status: "APPROVED" },
-    "ethos.sample.sync.bundle_version": { text: "เวอร์ชันแพ็กเกจที่ใช้งาน: {version}", status: "APPROVED" },
-    "ethos.sample.study.selector_title": { text: "จำลองบริบทการศึกษา", status: "APPROVED" },
-    "ethos.sample.study.none": { text: "ไม่ได้เลือกการศึกษา (ภาษาของระบบ)", status: "APPROVED" },
-    "ethos.sample.study.es_name": { text: "การศึกษา 101 - ละตินอเมริกา (สเปน)", status: "APPROVED" },
-    "ethos.sample.study.th_name": { text: "การศึกษา 202 - เอเชียแปซิฟิก (ไทย)", status: "APPROVED" },
-    "ethos.sample.fallback_test": { text: "", status: "NOT_TRANSLATED" }
-  },
-  fr: {
-    "ethos.sample.title": { text: "Localisation Dynamique EthOS", status: "APPROVED" },
-    "ethos.sample.welcome": { text: "Bienvenue dans l'étude de recherche EthOS", status: "APPROVED" },
-    "ethos.sample.instructions": { text: "Observez les mises à jour dynamiques sans redémarrer l'application.", status: "APPROVED" },
-    "ethos.sample.status.active": { text: "Actif", status: "APPROVED" },
-    "ethos.sample.status.syncing": { text: "Synchronisation avec Firebase...", status: "APPROVED" },
-    "ethos.sample.status.synced": { text: "Synchronisé avec le CDN", status: "APPROVED" },
-    "ethos.sample.status.offline": { text: "Mode hors ligne (Cache local)", status: "APPROVED" },
-    "ethos.sample.btn.submit": { text: "Soumettre la réponse", status: "APPROVED" },
-    "ethos.sample.btn.refresh": { text: "Vérifier les mises à jour", status: "APPROVED" },
-    "ethos.sample.btn.reset": { text: "Réinitialiser les valeurs", status: "APPROVED" },
-    "ethos.sample.btn.exit_study": { text: "Quitter l'étude", status: "APPROVED" },
-    "ethos.sample.counter.completed_tasks": { text: "{completed} sur {total} activités terminées", status: "APPROVED" },
-    "ethos.sample.sync.last_updated": { text: "Dernière mise à jour : {timestamp}", status: "APPROVED" },
-    "ethos.sample.sync.bundle_version": { text: "Version du bundle actif : {version}", status: "APPROVED" },
-    "ethos.sample.study.selector_title": { text: "Simuler le contexte de l'étude", status: "APPROVED" },
-    "ethos.sample.study.none": { text: "Aucune étude sélectionnée (Langue système)", status: "APPROVED" },
-    "ethos.sample.study.es_name": { text: "Étude 101 - Amérique Latine (Espagnol)", status: "APPROVED" },
-    "ethos.sample.study.th_name": { text: "Étude 202 - Asie Pacifique (Thaï)", status: "APPROVED" },
-    "ethos.sample.fallback_test": { text: "", status: "NOT_TRANSLATED" }
-  }
-};
+let catalogMeta = null;
+let catalog = {};
+let repoTranslationsByLocale = {};
+let firebaseBundlesByLocale = {};
+let localEdits = loadLocalEdits();
 
-// Default Language Names
-const DEFAULT_LANGUAGE_NAMES = {
-  en: "English",
-  es: "Spanish",
-  th: "Thai",
-  fr: "French",
-  de: "German",
-  id: "Indonesian",
-  vi: "Vietnamese",
-  pl: "Polish",
-  ja: "Japanese",
-  it: "Italian",
-  pt: "Portuguese",
-  hi: "Hindi",
-  ar: "Arabic"
-};
-
+let currentEnv = "production";
 let currentLocale = "es";
 let currentFilter = "ALL";
+let currentClassification = "ALL";
+let currentModule = "ALL";
 let stagingCSVRows = null;
 
-// Initialize app from localStorage or default
-let catalog = JSON.parse(localStorage.getItem("ethos_catalog") || "null") || INITIAL_CATALOG;
-let translations = JSON.parse(localStorage.getItem("ethos_translations") || "null") || INITIAL_TRANSLATIONS;
-let languageNames = JSON.parse(localStorage.getItem("ethos_language_names") || "null") || DEFAULT_LANGUAGE_NAMES;
+function loadLocalEdits() {
+  try {
+    const raw = localStorage.getItem(LOCAL_EDITS_STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      return {
+        translations: parsed.translations || {},
+        addedKeys: parsed.addedKeys || {},
+        addedLocales: parsed.addedLocales || {}
+      };
+    }
+  } catch (e) {
+    console.warn("Failed to parse local edits from localStorage:", e);
+  }
+  return { translations: {}, addedKeys: {}, addedLocales: {} };
+}
 
-function saveState() {
-  localStorage.setItem("ethos_catalog", JSON.stringify(catalog));
-  localStorage.setItem("ethos_translations", JSON.stringify(translations));
-  localStorage.setItem("ethos_language_names", JSON.stringify(languageNames));
+function saveLocalEdits() {
+  localStorage.setItem(LOCAL_EDITS_STORAGE_KEY, JSON.stringify(localEdits));
+  updateLocalEditsBadge();
   updateStats();
 }
 
+function getEnvLocaleKey(env = currentEnv, loc = currentLocale) {
+  return `${env}::${loc}`;
+}
+
+function getLocalLocaleTranslations(loc = currentLocale, env = currentEnv) {
+  return localEdits.translations[getEnvLocaleKey(env, loc)] || {};
+}
+
+function setLocalTranslation(key, entry, loc = currentLocale, env = currentEnv) {
+  const bucket = getEnvLocaleKey(env, loc);
+  if (!localEdits.translations[bucket]) {
+    localEdits.translations[bucket] = {};
+  }
+  localEdits.translations[bucket][key] = entry;
+  saveLocalEdits();
+}
+
+function hasAnyLocalEditsForCurrentLocale() {
+  const bucket = getEnvLocaleKey(currentEnv, currentLocale);
+  const transEdits = localEdits.translations[bucket];
+  const hasTrans = transEdits && Object.keys(transEdits).length > 0;
+  const hasKeys = Object.keys(localEdits.addedKeys).length > 0;
+  const hasLocales = Object.keys(localEdits.addedLocales).length > 0;
+  return Boolean(hasTrans || hasKeys || hasLocales);
+}
+
+function updateLocalEditsBadge() {
+  const badge = document.getElementById("localEditsBadge");
+  if (!badge) return;
+  if (hasAnyLocalEditsForCurrentLocale()) {
+    badge.classList.remove("hidden");
+  } else {
+    badge.classList.add("hidden");
+  }
+}
+
 function getLanguageName(loc) {
-  return languageNames[loc] || loc.toUpperCase();
+  if (localEdits.addedLocales[loc]?.name) {
+    return localEdits.addedLocales[loc].name;
+  }
+  const metaMatch = catalogMeta?.locales?.find((l) => l.code === loc);
+  if (metaMatch?.name) {
+    return metaMatch.name;
+  }
+  const repoBundle = repoTranslationsByLocale[loc];
+  if (repoBundle?.language_name) {
+    return repoBundle.language_name;
+  }
+  try {
+    const displayNames = new Intl.DisplayNames(["en"], { type: "language" });
+    return displayNames.of(loc) || loc.toUpperCase();
+  } catch {
+    return loc.toUpperCase();
+  }
+}
+
+function getEffectiveTranslation(key, loc = currentLocale, env = currentEnv) {
+  const localBucket = getLocalLocaleTranslations(loc, env);
+  if (localBucket[key]) {
+    return {
+      ...localBucket[key],
+      sourceLayer: "LOCAL_EDIT"
+    };
+  }
+
+  const fbEntry = firebaseBundlesByLocale[`${env}::${loc}`];
+  const fbStrings = fbEntry?.bundle?.strings;
+  if (fbStrings && Object.prototype.hasOwnProperty.call(fbStrings, key)) {
+    return {
+      text: fbStrings[key],
+      status: "APPROVED",
+      sourceLayer: "FIREBASE_LIVE"
+    };
+  }
+
+  const repoTrans = repoTranslationsByLocale[loc]?.translations;
+  if (repoTrans && repoTrans[key]) {
+    return {
+      text: repoTrans[key].text || "",
+      status: repoTrans[key].status || "NOT_TRANSLATED",
+      translator_type: repoTrans[key].translator_type || null,
+      sourceLayer: "REPO_STORE"
+    };
+  }
+
+  return {
+    text: "",
+    status: "NOT_TRANSLATED",
+    sourceLayer: "MASTER_CATALOG"
+  };
+}
+
+function buildEffectiveTranslationsMap(loc = currentLocale, env = currentEnv) {
+  const result = {};
+  for (const key of Object.keys(catalog)) {
+    result[key] = getEffectiveTranslation(key, loc, env);
+  }
+  return result;
+}
+
+function showSyncError(title, detail) {
+  const banner = document.getElementById("syncErrorBanner");
+  const titleEl = document.getElementById("syncErrorTitle");
+  const detailEl = document.getElementById("syncErrorDetail");
+  if (titleEl) titleEl.textContent = title;
+  if (detailEl) detailEl.textContent = detail;
+  if (banner) banner.classList.remove("hidden");
+}
+
+function clearSyncError() {
+  const banner = document.getElementById("syncErrorBanner");
+  if (banner) banner.classList.add("hidden");
 }
 
 // Non-blocking Toast Notification
@@ -157,7 +178,6 @@ function showToast(message, type = "info", duration = 3000) {
     icon = "fa-circle-xmark";
   } else {
     toast.classList.add("bg-slate-800");
-    icon = "fa-circle-info";
   }
 
   toast.innerHTML = `<i class="fa-solid ${icon}"></i> <span>${escapeHtml(message)}</span>`;
@@ -173,45 +193,75 @@ function showToast(message, type = "info", duration = 3000) {
   }, duration);
 }
 
+function isApprovedStatus(item) {
+  return Boolean(
+    item &&
+    (item.status === "APPROVED" || item.status === "PUBLISHED") &&
+    item.text &&
+    item.text.trim().length > 0
+  );
+}
+
+function getScopedCatalogKeys() {
+  return Object.keys(catalog).filter((key) => {
+    const item = catalog[key];
+    if (currentClassification !== "ALL" && item.cat !== currentClassification) return false;
+    if (currentModule !== "ALL" && item.module !== currentModule) return false;
+    return true;
+  });
+}
+
 // Live Statistics Calculator & UI Updater
 function updateStats() {
-  const transMap = translations[currentLocale] || {};
-  const allKeys = Object.keys(catalog);
-  const total = allKeys.length;
+  const allMasterKeys = Object.keys(catalog);
+  const globalUiKeys = allMasterKeys.filter((k) => catalog[k].cat === "GLOBAL_UI");
+  const scopedKeys = getScopedCatalogKeys();
 
   let approved = 0;
   let needsReview = 0;
   let rejected = 0;
 
-  allKeys.forEach(k => {
-    const item = transMap[k];
-    if (item && item.status === "APPROVED" && item.text && item.text.trim().length > 0) {
+  scopedKeys.forEach((k) => {
+    const item = getEffectiveTranslation(k);
+    if (isApprovedStatus(item)) {
       approved++;
-    } else if (item && item.status === "REJECTED") {
+    } else if (item.status === "REJECTED") {
       rejected++;
     } else {
       needsReview++;
     }
   });
 
-  const percent = total > 0 ? ((approved / total) * 100).toFixed(1) : 0;
+  const totalScoped = scopedKeys.length;
+  const percent = totalScoped > 0 ? ((approved / totalScoped) * 100).toFixed(1) : "0.0";
 
-  // KPI Cards
+  // Deploy modal coverage is always computed over eligible GLOBAL_UI keys
+  let globalApproved = 0;
+  globalUiKeys.forEach((k) => {
+    if (isApprovedStatus(getEffectiveTranslation(k))) {
+      globalApproved++;
+    }
+  });
+  const globalTotal = globalUiKeys.length;
+  const globalPercent = globalTotal > 0 ? ((globalApproved / globalTotal) * 100).toFixed(1) : "0.0";
+
   const totalEl = document.getElementById("totalKeysCount");
-  if (totalEl) totalEl.textContent = total;
+  if (totalEl) totalEl.textContent = allMasterKeys.length;
+
+  const totalSubEl = document.getElementById("totalKeysSubtext");
+  if (totalSubEl) totalSubEl.textContent = `${globalTotal} GLOBAL_UI • ${totalScoped} Shown`;
 
   const approvedEl = document.getElementById("approvedKeysCount");
   if (approvedEl) approvedEl.textContent = approved;
 
   const approvedPctEl = document.getElementById("approvedPercent");
-  if (approvedPctEl) approvedPctEl.textContent = `${percent}% Coverage`;
+  if (approvedPctEl) approvedPctEl.textContent = `${percent}% of ${totalScoped}`;
 
   const pendingEl = document.getElementById("pendingKeysCount");
   if (pendingEl) pendingEl.textContent = needsReview;
 
-  // Filter Button Badges
   const btnAll = document.getElementById("filterBtnALL");
-  if (btnAll) btnAll.textContent = `All (${total})`;
+  if (btnAll) btnAll.textContent = `All (${totalScoped})`;
 
   const btnReview = document.getElementById("filterBtnNEEDS_REVIEW");
   if (btnReview) btnReview.textContent = `Needs Review (${needsReview})`;
@@ -222,7 +272,6 @@ function updateStats() {
   const btnRejected = document.getElementById("filterBtnREJECTED");
   if (btnRejected) btnRejected.textContent = `Rejected (${rejected})`;
 
-  // Language Headers
   const tableLangHeader = document.getElementById("tableLangHeader");
   if (tableLangHeader) tableLangHeader.textContent = currentLocale;
 
@@ -230,35 +279,136 @@ function updateStats() {
   if (deployLocaleTag) deployLocaleTag.textContent = `${getLanguageName(currentLocale)} (${currentLocale})`;
 
   const deployCoverageTag = document.getElementById("deployCoverageTag");
-  if (deployCoverageTag) deployCoverageTag.textContent = `${approved} / ${total} (${percent}%)`;
+  if (deployCoverageTag) deployCoverageTag.textContent = `${globalApproved} / ${globalTotal} (${globalPercent}%)`;
+}
+
+function syncFilterDropdowns() {
+  const clsSelect = document.getElementById("classificationFilter");
+  if (clsSelect && catalogMeta) {
+    const counts = catalogMeta.classification_counts || {};
+    const total = Object.keys(catalog).length;
+    clsSelect.innerHTML = `<option value="ALL">All Classifications (${total})</option>`;
+    for (const [clsName, count] of Object.entries(counts)) {
+      const opt = document.createElement("option");
+      opt.value = clsName;
+      opt.textContent = `${clsName} (${count})`;
+      if (clsName === currentClassification) opt.selected = true;
+      clsSelect.appendChild(opt);
+    }
+  }
+
+  const modSelect = document.getElementById("moduleFilter");
+  if (modSelect) {
+    const modules = new Set(catalogMeta?.modules || []);
+    for (const item of Object.values(catalog)) {
+      if (item.module) modules.add(item.module);
+    }
+    modSelect.innerHTML = `<option value="ALL">All Modules (${modules.size})</option>`;
+    Array.from(modules)
+      .sort()
+      .forEach((mod) => {
+        const opt = document.createElement("option");
+        opt.value = mod;
+        opt.textContent = mod;
+        if (mod === currentModule) opt.selected = true;
+        modSelect.appendChild(opt);
+      });
+  }
 }
 
 function syncLocaleDropdown() {
   const select = document.getElementById("localeSelect");
   if (!select) return;
 
-  const existingLocales = Object.keys(translations);
-  ["en", "es", "th", "fr"].forEach(l => {
-    if (!existingLocales.includes(l)) existingLocales.push(l);
+  const localeSet = new Set();
+  if (Array.isArray(catalogMeta?.locales)) {
+    catalogMeta.locales.forEach((l) => localeSet.add(l.code));
+  }
+  if (window.liveManifest?.locales) {
+    Object.keys(window.liveManifest.locales).forEach((l) => localeSet.add(l));
+  }
+  Object.keys(localEdits.addedLocales).forEach((l) => localeSet.add(l));
+
+  const sortedLocales = Array.from(localeSet).sort((a, b) => {
+    if (a === "en") return -1;
+    if (b === "en") return 1;
+    return a.localeCompare(b);
   });
 
+  if (sortedLocales.length > 0 && !localeSet.has(currentLocale)) {
+    currentLocale = sortedLocales.includes("es") ? "es" : sortedLocales[0];
+  }
+
   select.innerHTML = "";
-  existingLocales.forEach(loc => {
+  sortedLocales.forEach((loc) => {
     const opt = document.createElement("option");
     opt.value = loc;
     opt.className = "bg-slate-900";
     const name = getLanguageName(loc);
-    opt.textContent = loc === "en" ? `${name} (en) [Source]` : `${name} (${loc})`;
+    const liveEntry = window.liveManifest?.locales?.[loc];
+    const verSuffix = liveEntry?.version ? ` • v${liveEntry.version}` : "";
+    opt.textContent = loc === "en" ? `${name} (en) [Source]${verSuffix}` : `${name} (${loc})${verSuffix}`;
     if (loc === currentLocale) opt.selected = true;
     select.appendChild(opt);
   });
 }
 
-function switchLocale(loc) {
-  currentLocale = loc;
-  if (!translations[currentLocale]) {
-    translations[currentLocale] = {};
+async function ensureRepoLocaleLoaded(loc) {
+  if (repoTranslationsByLocale[loc]) return;
+  const knownInCatalog = catalogMeta?.locales?.some((l) => l.code === loc);
+  if (!knownInCatalog) {
+    repoTranslationsByLocale[loc] = { locale: loc, translations: {} };
+    return;
   }
+
+  const resp = await fetch(`data/locales/${encodeURIComponent(loc)}.json`, { cache: "no-store" });
+  if (!resp.ok) {
+    throw new Error(`Failed to load locale data for '${loc}' (HTTP ${resp.status})`);
+  }
+  repoTranslationsByLocale[loc] = await resp.json();
+}
+
+async function fetchFirebaseBundleForLocale(loc, env = currentEnv) {
+  const cacheKey = `${env}::${loc}`;
+  const resp = await fetch(`/api/bundle?locale=${encodeURIComponent(loc)}&env=${encodeURIComponent(env)}`, {
+    cache: "no-store"
+  });
+  const data = await resp.json();
+  if (!resp.ok || !data.success) {
+    throw new Error(data.error || `HTTP ${resp.status} fetching Firebase bundle for '${loc}'`);
+  }
+  firebaseBundlesByLocale[cacheKey] = data;
+  return data;
+}
+
+async function switchEnvironment(env) {
+  currentEnv = env;
+  const headerSel = document.getElementById("envSelect");
+  if (headerSel && headerSel.value !== env) headerSel.value = env;
+  const modalSel = document.getElementById("deployEnvSelect");
+  if (modalSel && modalSel.value !== env) modalSel.value = env;
+
+  await syncWithFirebase(true);
+}
+
+async function switchLocale(loc) {
+  if (!loc) return;
+  currentLocale = loc;
+
+  try {
+    await ensureRepoLocaleLoaded(loc);
+  } catch (err) {
+    showSyncError(`Failed to load locale '${loc}'`, err.message);
+    showToast(err.message, "error");
+  }
+
+  try {
+    await fetchFirebaseBundleForLocale(loc, currentEnv);
+  } catch (err) {
+    showToast(`Firebase bundle sync warning: ${err.message}`, "warning");
+  }
+
+  updateLocalEditsBadge();
   updateStats();
   renderTable();
   updateLiveVersionBadge();
@@ -267,97 +417,130 @@ function switchLocale(loc) {
 
 function setFilter(filter) {
   currentFilter = filter;
-  ["ALL", "NEEDS_REVIEW", "APPROVED", "REJECTED"].forEach(f => {
+  ["ALL", "NEEDS_REVIEW", "APPROVED", "REJECTED"].forEach((f) => {
     const btn = document.getElementById(`filterBtn${f}`);
-    if (btn) {
-      if (f === filter) {
-        btn.className = "px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-600 text-white shadow-sm";
-      } else {
-        btn.className = "px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200";
-      }
-    }
+    if (!btn) return;
+    btn.className = f === filter
+      ? "px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-600 text-white shadow-sm"
+      : "px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200";
   });
   renderTable();
+}
+
+function setClassificationFilter(cls) {
+  currentClassification = cls;
+  updateStats();
+  renderTable();
+}
+
+function setModuleFilter(mod) {
+  currentModule = mod;
+  updateStats();
+  renderTable();
+}
+
+function getBadgeStyle(status, hasText) {
+  if ((status === "APPROVED" || status === "PUBLISHED") && hasText) {
+    return { badgeClass: "badge-approved", badgeLabel: "APPROVED" };
+  }
+  if (status === "EXISTING_TRANSLATION") {
+    return { badgeClass: "badge-existing", badgeLabel: "EXISTING" };
+  }
+  if (status === "NEEDS_REVIEW") {
+    return { badgeClass: "badge-review", badgeLabel: "NEEDS REVIEW" };
+  }
+  if (status === "AI_GENERATED") {
+    return { badgeClass: "badge-ai", badgeLabel: "AI DRAFT" };
+  }
+  if (status === "IMPORTED_DRAFT") {
+    return { badgeClass: "badge-imported", badgeLabel: "MODIFIED" };
+  }
+  if (status === "REJECTED") {
+    return { badgeClass: "badge-rejected", badgeLabel: "REJECTED" };
+  }
+  return { badgeClass: "badge-pending", badgeLabel: "NOT TRANSLATED" };
 }
 
 function renderTable() {
   const tbody = document.getElementById("translationsTableBody");
   if (!tbody) return;
   tbody.innerHTML = "";
-  const query = (document.getElementById("searchInput")?.value || "").toLowerCase().trim();
 
-  const keys = Object.keys(catalog);
-  const transMap = translations[currentLocale] || {};
+  if (!catalogMeta && Object.keys(catalog).length === 0) {
+    return;
+  }
+
+  const query = (document.getElementById("searchInput")?.value || "").toLowerCase().trim();
+  const keys = getScopedCatalogKeys();
+  const fragment = document.createDocumentFragment();
   let renderedCount = 0;
 
-  keys.forEach(key => {
+  keys.forEach((key) => {
     const catItem = catalog[key];
-    const transItem = transMap[key] || { text: "", status: "NOT_TRANSLATED" };
+    const transItem = getEffectiveTranslation(key);
+    const hasText = Boolean(transItem.text && transItem.text.trim().length > 0);
 
     // Apply Filter
-    if (currentFilter === "APPROVED" && (transItem.status !== "APPROVED" || !transItem.text)) return;
+    if (currentFilter === "APPROVED" && !isApprovedStatus(transItem)) return;
     if (currentFilter === "REJECTED" && transItem.status !== "REJECTED") return;
-    if (currentFilter === "NEEDS_REVIEW" && (transItem.status === "APPROVED" && transItem.text)) return;
+    if (currentFilter === "NEEDS_REVIEW" && (isApprovedStatus(transItem) || transItem.status === "REJECTED")) return;
 
     // Apply Search
     if (query) {
-      const match = key.toLowerCase().includes(query) ||
-                    catItem.source.toLowerCase().includes(query) ||
-                    (transItem.text && transItem.text.toLowerCase().includes(query));
+      const match =
+        key.toLowerCase().includes(query) ||
+        (catItem.source || "").toLowerCase().includes(query) ||
+        (catItem.module || "").toLowerCase().includes(query) ||
+        (transItem.text && transItem.text.toLowerCase().includes(query));
       if (!match) return;
     }
 
     renderedCount++;
     const tr = document.createElement("tr");
-    tr.id = `row-${key.replace(/[^a-zA-Z0-9_-]/g, "_")}`;
+    tr.id = `row-${escapeBadgeId(key)}`;
     tr.className = "hover:bg-slate-50 transition border-b border-slate-100";
 
-    // Status Badge
-    let badgeClass = "badge-pending";
-    let badgeLabel = transItem.status;
-    if (transItem.status === "APPROVED" && transItem.text) {
-      badgeClass = "badge-approved";
-      badgeLabel = "APPROVED";
-    } else if (transItem.status === "AI_GENERATED") {
-      badgeClass = "badge-ai";
-      badgeLabel = "AI DRAFT";
-    } else if (transItem.status === "IMPORTED_DRAFT") {
-      badgeClass = "badge-imported";
-      badgeLabel = "MODIFIED";
-    } else if (transItem.status === "REJECTED") {
-      badgeClass = "badge-rejected";
-      badgeLabel = "REJECTED";
-    } else {
-      badgeClass = "badge-pending";
-      badgeLabel = "EMPTY";
-    }
+    const { badgeClass, badgeLabel } = getBadgeStyle(transItem.status, hasText);
+    const sourceBadge = transItem.sourceLayer === "FIREBASE_LIVE"
+      ? `<span class="block mt-1 text-[9px] font-bold text-indigo-600">LIVE IN FIREBASE</span>`
+      : (transItem.sourceLayer === "LOCAL_EDIT"
+        ? `<span class="block mt-1 text-[9px] font-bold text-amber-600">LOCAL EDIT</span>`
+        : "");
+
+    const clsBadgeColor = catItem.cat === "GLOBAL_UI"
+      ? "bg-slate-100 text-slate-600 border-slate-200"
+      : "bg-amber-50 text-amber-700 border-amber-200";
 
     tr.innerHTML = `
       <td class="py-3 px-4 align-top">
-        <p class="font-mono font-bold text-slate-800">${escapeHtml(key)}</p>
-        <span class="inline-block mt-0.5 text-[10px] text-slate-400 font-semibold bg-slate-100 px-1.5 py-0.5 rounded border border-slate-200">${escapeHtml(catItem.cat || 'GLOBAL_UI')}</span>
-        <p class="text-[11px] text-slate-500 mt-1">${escapeHtml(catItem.desc || '')}</p>
+        <p class="font-mono font-bold text-slate-800 break-all">${escapeHtml(key)}</p>
+        <div class="flex flex-wrap gap-1 mt-1">
+          <span class="inline-block text-[10px] font-semibold px-1.5 py-0.5 rounded border ${clsBadgeColor}">${escapeHtml(catItem.cat)}</span>
+          <span class="inline-block text-[10px] text-indigo-700 font-semibold bg-indigo-50 px-1.5 py-0.5 rounded border border-indigo-200">${escapeHtml(catItem.module || "Common")}</span>
+        </div>
+        <p class="text-[11px] text-slate-500 mt-1">${escapeHtml(catItem.desc || "")}</p>
       </td>
       <td class="py-3 px-4 align-top text-slate-700 font-medium">
         ${escapeHtml(catItem.source)}
       </td>
       <td class="py-3 px-4 align-top">
-        <textarea oninput="handleTextChange('${escapeJsString(key)}', this.value)" rows="2" class="w-full px-2.5 py-1.5 border border-slate-300 rounded-lg text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none transition">${escapeHtml(transItem.text || "")}</textarea>
+        <textarea data-key="${escapeHtml(key)}" oninput="handleTextChange(this.dataset.key, this.value)" rows="2" class="w-full px-2.5 py-1.5 border border-slate-300 rounded-lg text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none transition">${escapeHtml(transItem.text || "")}</textarea>
       </td>
       <td class="py-3 px-3 align-top text-center">
         <span id="badge-${escapeBadgeId(key)}" class="inline-block text-[10px] font-bold px-2 py-0.5 rounded-full ${badgeClass}">${badgeLabel}</span>
+        <div id="source-${escapeBadgeId(key)}">${sourceBadge}</div>
       </td>
       <td class="py-3 px-4 align-top text-right space-x-1 whitespace-nowrap">
-        <button onclick="approveKey('${escapeJsString(key)}')" title="Approve" class="p-1.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-600 rounded border border-emerald-200 transition">
+        <button data-key="${escapeHtml(key)}" onclick="approveKey(this.dataset.key)" title="Approve" class="p-1.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-600 rounded border border-emerald-200 transition">
           <i class="fa-solid fa-check"></i>
         </button>
-        <button onclick="rejectKey('${escapeJsString(key)}')" title="Reject" class="p-1.5 bg-rose-50 hover:bg-rose-100 text-rose-600 rounded border border-rose-200 transition">
+        <button data-key="${escapeHtml(key)}" onclick="rejectKey(this.dataset.key)" title="Reject" class="p-1.5 bg-rose-50 hover:bg-rose-100 text-rose-600 rounded border border-rose-200 transition">
           <i class="fa-solid fa-xmark"></i>
         </button>
       </td>
     `;
 
-    tbody.appendChild(tr);
+    fragment.appendChild(tr);
   });
 
   if (renderedCount === 0) {
@@ -368,17 +551,19 @@ function renderTable() {
         <p class="text-xs font-semibold">No strings matching current filter or search query</p>
       </td>
     `;
-    tbody.appendChild(tr);
+    fragment.appendChild(tr);
   }
+
+  tbody.appendChild(fragment);
 }
 
 function escapeHtml(text) {
-  if (!text) return "";
-  return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-}
-
-function escapeJsString(str) {
-  return String(str).replace(/'/g, "\\'");
+  if (text === null || text === undefined) return "";
+  return String(text)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
 }
 
 function escapeBadgeId(key) {
@@ -389,11 +574,7 @@ function filterTable() {
   const input = document.getElementById("searchInput");
   const clearBtn = document.getElementById("clearSearchBtn");
   if (clearBtn) {
-    if (input && input.value.trim().length > 0) {
-      clearBtn.classList.remove("hidden");
-    } else {
-      clearBtn.classList.add("hidden");
-    }
+    clearBtn.classList.toggle("hidden", !(input && input.value.trim().length > 0));
   }
   renderTable();
 }
@@ -406,160 +587,184 @@ function clearSearch() {
   renderTable();
 }
 
-function updateRowBadge(key, status) {
+function updateRowBadge(key, status, hasText = true, sourceLayer = "LOCAL_EDIT") {
   const badge = document.getElementById(`badge-${escapeBadgeId(key)}`);
   if (badge) {
-    let badgeClass = "badge-pending";
-    if (status === "APPROVED") badgeClass = "badge-approved";
-    else if (status === "AI_GENERATED") badgeClass = "badge-ai";
-    else if (status === "IMPORTED_DRAFT") badgeClass = "badge-imported";
-    else if (status === "REJECTED") badgeClass = "badge-rejected";
-
+    const { badgeClass, badgeLabel } = getBadgeStyle(status, hasText);
     badge.className = `inline-block text-[10px] font-bold px-2 py-0.5 rounded-full ${badgeClass}`;
-    badge.textContent = status === "AI_GENERATED" ? "AI DRAFT" : (status === "IMPORTED_DRAFT" ? "MODIFIED" : status);
+    badge.textContent = badgeLabel;
+  }
+  const sourceEl = document.getElementById(`source-${escapeBadgeId(key)}`);
+  if (sourceEl) {
+    sourceEl.innerHTML = sourceLayer === "LOCAL_EDIT"
+      ? `<span class="block mt-1 text-[9px] font-bold text-amber-600">LOCAL EDIT</span>`
+      : "";
   }
 }
 
 function handleTextChange(key, newText) {
-  if (!translations[currentLocale]) translations[currentLocale] = {};
-  const current = translations[currentLocale][key] || {};
-  current.text = newText;
-  current.status = "IMPORTED_DRAFT";
-  translations[currentLocale][key] = current;
-  saveState();
-  updateRowBadge(key, "IMPORTED_DRAFT");
+  setLocalTranslation(key, {
+    text: newText,
+    status: "IMPORTED_DRAFT"
+  });
+  updateRowBadge(key, "IMPORTED_DRAFT", newText.trim().length > 0, "LOCAL_EDIT");
 }
 
-// Single-Click Instant Approve (No Page Reload / No Table Re-render flicker)
 function approveKey(key) {
-  if (!translations[currentLocale]) translations[currentLocale] = {};
-  const current = translations[currentLocale][key] || { text: "" };
+  const current = getEffectiveTranslation(key);
   if (!current.text || !current.text.trim()) {
     showToast("Cannot approve an empty translation!", "warning");
     return;
   }
-  current.status = "APPROVED";
-  translations[currentLocale][key] = current;
-  saveState();
-  updateRowBadge(key, "APPROVED");
-  updateStats();
+  setLocalTranslation(key, {
+    text: current.text,
+    status: "APPROVED"
+  });
+  updateRowBadge(key, "APPROVED", true, "LOCAL_EDIT");
   showToast(`Approved '${key}'`, "success", 1800);
 }
 
-// Single-Click Instant Reject
 function rejectKey(key) {
-  if (!translations[currentLocale]) translations[currentLocale] = {};
-  const current = translations[currentLocale][key] || { text: "" };
-  current.status = "REJECTED";
-  translations[currentLocale][key] = current;
-  saveState();
-  updateRowBadge(key, "REJECTED");
-  updateStats();
+  const current = getEffectiveTranslation(key);
+  setLocalTranslation(key, {
+    text: current.text || "",
+    status: "REJECTED"
+  });
+  updateRowBadge(key, "REJECTED", Boolean(current.text), "LOCAL_EDIT");
   showToast(`Rejected '${key}'`, "info", 1800);
 }
 
 function approveAllVisible() {
-  if (!translations[currentLocale]) translations[currentLocale] = {};
+  const keys = getScopedCatalogKeys();
+  const query = (document.getElementById("searchInput")?.value || "").toLowerCase().trim();
   let count = 0;
-  for (const k of Object.keys(catalog)) {
-    const item = translations[currentLocale][k];
-    if (item && item.text && item.text.trim().length > 0) {
-      item.status = "APPROVED";
+
+  keys.forEach((k) => {
+    const catItem = catalog[k];
+    const item = getEffectiveTranslation(k);
+    if (currentFilter === "APPROVED" && !isApprovedStatus(item)) return;
+    if (currentFilter === "REJECTED" && item.status !== "REJECTED") return;
+    if (currentFilter === "NEEDS_REVIEW" && (isApprovedStatus(item) || item.status === "REJECTED")) return;
+    if (query) {
+      const match =
+        k.toLowerCase().includes(query) ||
+        (catItem.source || "").toLowerCase().includes(query) ||
+        (catItem.module || "").toLowerCase().includes(query) ||
+        (item.text && item.text.toLowerCase().includes(query));
+      if (!match) return;
+    }
+
+    if (item.text && item.text.trim().length > 0 && !isApprovedStatus(item)) {
+      setLocalTranslation(k, { text: item.text, status: "APPROVED" });
       count++;
     }
-  }
-  saveState();
+  });
+
   renderTable();
   updateStats();
-  showToast(`Approved ${count} translations for ${getLanguageName(currentLocale)}!`, "success");
+  showToast(`Approved ${count} visible translations for ${getLanguageName(currentLocale)}!`, "success");
 }
 
-// AI Translation with Gemini Edge Function
+async function translateBatchWithOpenAI(textsBatch, locale, langName, localKey) {
+  const resp = await fetch("/api/translate", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      texts: textsBatch,
+      target_locale: locale,
+      language_name: langName,
+      api_key: localKey || undefined
+    })
+  });
+
+  const data = await resp.json();
+  if (!resp.ok || !data.success) {
+    throw new Error(data.error || `Translation failed with HTTP ${resp.status}`);
+  }
+  return data;
+}
+
+// AI Translation via Edge Function (Strict — no offline mock fallback)
 async function triggerGeminiTranslation() {
-  const currentTrans = translations[currentLocale] || {};
   const stringsToTranslate = {};
   const langName = getLanguageName(currentLocale);
+  const scopedKeys = getScopedCatalogKeys();
 
-  // Collect untranslated or unapproved strings
-  for (const [key, item] of Object.entries(catalog)) {
-    const trans = currentTrans[key];
-    if (!trans || trans.status !== "APPROVED" || !trans.text || !trans.text.trim()) {
+  for (const key of scopedKeys) {
+    const item = catalog[key];
+    if (item.cat !== "GLOBAL_UI") continue;
+    const trans = getEffectiveTranslation(key);
+    if (!isApprovedStatus(trans)) {
       stringsToTranslate[key] = item.source;
     }
   }
 
-  const keysCount = Object.keys(stringsToTranslate).length;
-  if (keysCount === 0) {
-    const retranslate = confirm(
-      `All ${Object.keys(catalog).length} strings in ${langName} (${currentLocale}) are already approved.\n\nDo you want to re-translate all strings with Gemini AI?`
-    );
-    if (!retranslate) return;
-    for (const [key, item] of Object.entries(catalog)) {
-      stringsToTranslate[key] = item.source;
-    }
-  }
-
-  const totalToTranslate = Object.keys(stringsToTranslate).length;
-
-  let localKey = localStorage.getItem("ethos_openai_api_key") || localStorage.getItem("ethos_gemini_api_key") || "";
-  if (!localKey && !window.serverHasOpenAIKey && !window.serverHasGeminiKey) {
-    const wantsKey = confirm(
-      `🤖 OpenAI Translation Engine\n\nNo OpenAI API Key is currently set.\nWould you like to enter your OpenAI API Key for real-time AI translation?\n\n(Click Cancel to proceed with offline fallback translations)`
-    );
-    if (wantsKey) {
-      openGeminiKeyModal();
+  let keysToTranslate = Object.keys(stringsToTranslate);
+  if (keysToTranslate.length === 0) {
+    const eligibleScoped = scopedKeys.filter((k) => catalog[k].cat === "GLOBAL_UI");
+    if (eligibleScoped.length === 0) {
+      showToast("No GLOBAL_UI strings in current filter to translate.", "warning");
       return;
     }
+    const retranslate = confirm(
+      `All ${eligibleScoped.length} GLOBAL_UI strings in ${langName} (${currentLocale}) are already approved.\n\nDo you want to re-translate them with OpenAI?`
+    );
+    if (!retranslate) return;
+    for (const key of eligibleScoped) {
+      stringsToTranslate[key] = catalog[key].source;
+    }
+    keysToTranslate = Object.keys(stringsToTranslate);
   }
 
-  // Update button state to loading spinner
+  const localKey = localStorage.getItem("ethos_openai_api_key") || localStorage.getItem("ethos_gemini_api_key") || "";
+  if (!localKey && !window.serverHasOpenAIKey && !window.serverHasGeminiKey) {
+    showToast("Configure an OpenAI API key to run translation.", "warning");
+    openGeminiKeyModal();
+    return;
+  }
+
   const aiBtn = document.getElementById("aiTranslateBtn");
   const originalHtml = aiBtn ? aiBtn.innerHTML : "";
   if (aiBtn) {
     aiBtn.disabled = true;
-    aiBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Translating ${totalToTranslate} strings...`;
     aiBtn.classList.add("opacity-75");
   }
 
+  let appliedCount = 0;
+  let lastEngine = "OPENAI";
+
   try {
-    const resp = await fetch("/api/translate", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        texts: stringsToTranslate,
-        target_locale: currentLocale,
-        language_name: langName,
-        api_key: localKey || undefined
-      })
-    });
+    for (let i = 0; i < keysToTranslate.length; i += TRANSLATE_BATCH_SIZE) {
+      const batchKeys = keysToTranslate.slice(i, i + TRANSLATE_BATCH_SIZE);
+      const batchPayload = {};
+      batchKeys.forEach((k) => {
+        batchPayload[k] = stringsToTranslate[k];
+      });
 
-    const data = await resp.json();
-    if (!resp.ok && (!data.translations || Object.keys(data.translations).length === 0)) {
-      throw new Error(data.error || `HTTP ${resp.status}`);
+      if (aiBtn) {
+        const end = Math.min(i + TRANSLATE_BATCH_SIZE, keysToTranslate.length);
+        aiBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Translating ${i + 1}-${end} of ${keysToTranslate.length}...`;
+      }
+
+      const data = await translateBatchWithOpenAI(batchPayload, currentLocale, langName, localKey);
+      lastEngine = data.engine ? data.engine.replace(/_/g, " ").toUpperCase() : "OPENAI";
+
+      for (const [key, res] of Object.entries(data.translations || {})) {
+        setLocalTranslation(key, {
+          text: res.text,
+          status: "AI_GENERATED",
+          type: res.type || lastEngine
+        });
+        appliedCount++;
+      }
     }
 
-    const translationsMap = data.translations || {};
-    let appliedCount = 0;
-
-    for (const [key, res] of Object.entries(translationsMap)) {
-      currentTrans[key] = {
-        text: res.text,
-        status: "AI_GENERATED",
-        type: res.type || (data.engine ? data.engine.toUpperCase() : "AI_DRAFT")
-      };
-      appliedCount++;
-    }
-
-    translations[currentLocale] = currentTrans;
-    saveState();
     renderTable();
     updateStats();
-
-    const engineDisplay = data.engine ? data.engine.replace(/_/g, " ").toUpperCase() : "OPENAI";
-    showToast(`🎉 Translated ${appliedCount} strings using ${engineDisplay}!`, "success");
+    showToast(`Translated ${appliedCount} strings using ${lastEngine}!`, "success");
   } catch (err) {
-    console.error("Gemini translation error:", err);
-    showToast(`Translation error: ${err.message}`, "error");
+    console.error("Translation error:", err);
+    showToast(`Translation error: ${err.message}`, "error", 5000);
   } finally {
     if (aiBtn) {
       aiBtn.disabled = false;
@@ -569,36 +774,17 @@ async function triggerGeminiTranslation() {
   }
 }
 
-// Fallback generator for brand & placeholder consistency
-function mockGeminiTranslate(source, loc) {
-  if (loc === "es") {
-    if (source.includes("activities completed")) return "{completed} de {total} actividades completadas";
-    if (source.includes("Welcome")) return "Bienvenido al Estudio de Investigación EthOS";
-    if (source.includes("Dynamic Localization")) return "Localización Dinámica EthOS";
-    return `[ES] ${source}`;
-  } else if (loc === "th") {
-    if (source.includes("activities completed")) return "เสร็จสิ้น {completed} จาก {total} กิจกรรม";
-    if (source.includes("Welcome")) return "ยินดีต้อนรับสู่การศึกษาวิจัย EthOS";
-    return `[TH] ${source}`;
-  } else if (loc === "fr") {
-    if (source.includes("activities completed")) return "{completed} sur {total} activités terminées";
-    if (source.includes("Welcome")) return "Bienvenue dans l'étude de recherche EthOS";
-    return `[FR] ${source}`;
-  }
-  return `[${loc.toUpperCase()}] ${source}`;
-}
-
 // CSV Export
 function exportCSV() {
-  const transMap = translations[currentLocale] || {};
-  let csvContent = `key,source_english,translation_${currentLocale},description,category,status\n`;
+  const transMap = buildEffectiveTranslationsMap();
+  let csvContent = `key,source_english,translation_${currentLocale},description,classification,module,status\n`;
 
   for (const [k, item] of Object.entries(catalog)) {
     const tr = transMap[k] || { text: "", status: "NOT_TRANSLATED" };
-    const safeSource = `"${item.source.replace(/"/g, '""')}"`;
-    const safeTrans = `"${(tr.text || '').replace(/"/g, '""')}"`;
-    const safeDesc = `"${(item.desc || '').replace(/"/g, '""')}"`;
-    csvContent += `${k},${safeSource},${safeTrans},${safeDesc},${item.cat || 'GLOBAL_UI'},${tr.status}\n`;
+    const safeSource = `"${(item.source || "").replace(/"/g, '""')}"`;
+    const safeTrans = `"${(tr.text || "").replace(/"/g, '""')}"`;
+    const safeDesc = `"${(item.desc || "").replace(/"/g, '""')}"`;
+    csvContent += `${k},${safeSource},${safeTrans},${safeDesc},${item.cat || "GLOBAL_UI"},${item.module || "Common"},${tr.status}\n`;
   }
 
   const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
@@ -608,7 +794,7 @@ function exportCSV() {
   a.download = `${currentLocale}_translations_${Date.now()}.csv`;
   a.click();
   URL.revokeObjectURL(url);
-  showToast(`Exported ${currentLocale} translations to CSV`, "info");
+  showToast(`Exported ${currentLocale} (${Object.keys(catalog).length} keys) to CSV`, "info");
 }
 
 // CSV Import with Breaking-Change Detection
@@ -617,23 +803,23 @@ function handleCSVUpload(event) {
   if (!file) return;
 
   const reader = new FileReader();
-  reader.onload = function(e) {
-    const text = e.target.result;
-    parseAndValidateCSV(text);
+  reader.onload = function (e) {
+    parseAndValidateCSV(e.target.result);
   };
   reader.readAsText(file);
 }
 
 function parseAndValidateCSV(csvText) {
-  const lines = csvText.split(/\r?\n/).filter(l => l.trim().length > 0);
+  const lines = csvText.split(/\r?\n/).filter((l) => l.trim().length > 0);
   if (lines.length < 2) {
     showToast("CSV file is empty or missing headers!", "error");
     return;
   }
 
-  const headers = lines[0].split(",").map(h => h.trim().toLowerCase());
-  let transIndex = headers.findIndex(h => h.startsWith("translation") || h === "target");
+  const headers = parseCSVRow(lines[0]).map((h) => h.trim().toLowerCase());
+  let transIndex = headers.findIndex((h) => h.startsWith("translation") || h === "target");
   if (transIndex === -1) transIndex = 2;
+  const statusIndex = headers.indexOf("status");
 
   const importedMap = {};
   for (let i = 1; i < lines.length; i++) {
@@ -642,13 +828,13 @@ function parseAndValidateCSV(csvText) {
     if (key) {
       importedMap[key] = {
         text: (row[transIndex] || "").trim(),
-        status: (row[5] || "IMPORTED_DRAFT").trim()
+        status: ((statusIndex !== -1 ? row[statusIndex] : row[5]) || "IMPORTED_DRAFT").trim()
       };
     }
   }
 
   const catalogKeys = Object.keys(catalog);
-  const missingKeys = catalogKeys.filter(k => !(k in importedMap));
+  const missingKeys = catalogKeys.filter((k) => !(k in importedMap));
 
   if (missingKeys.length > 0) {
     stagingCSVRows = importedMap;
@@ -657,15 +843,20 @@ function parseAndValidateCSV(csvText) {
     const listEl = document.getElementById("missingKeysList");
     if (listEl) {
       listEl.innerHTML = "";
-      missingKeys.forEach(k => {
+      missingKeys.slice(0, 100).forEach((k) => {
         const p = document.createElement("div");
         p.className = "text-rose-700 flex items-center gap-1.5";
         p.innerHTML = `<i class="fa-solid fa-circle-xmark text-rose-500"></i> ${escapeHtml(k)}`;
         listEl.appendChild(p);
       });
+      if (missingKeys.length > 100) {
+        const more = document.createElement("div");
+        more.className = "text-slate-500 italic";
+        more.textContent = `...and ${missingKeys.length - 100} more keys.`;
+        listEl.appendChild(more);
+      }
     }
-    const modal = document.getElementById("missingKeysModal");
-    if (modal) modal.classList.remove("hidden");
+    document.getElementById("missingKeysModal")?.classList.remove("hidden");
   } else {
     applyImportedTranslations(importedMap);
   }
@@ -678,22 +869,26 @@ function parseCSVRow(rowText) {
   for (let i = 0; i < rowText.length; i++) {
     const char = rowText[i];
     if (char === '"') {
-      inQuotes = !inQuotes;
-    } else if (char === ',' && !inQuotes) {
-      result.push(current.replace(/^"|"$/g, '').replace(/""/g, '"'));
+      if (inQuotes && rowText[i + 1] === '"') {
+        current += '"';
+        i++;
+      } else {
+        inQuotes = !inQuotes;
+      }
+    } else if (char === "," && !inQuotes) {
+      result.push(current);
       current = "";
     } else {
       current += char;
     }
   }
-  result.push(current.replace(/^"|"$/g, '').replace(/""/g, '"'));
+  result.push(current);
   return result;
 }
 
 function cancelCSVImport() {
   stagingCSVRows = null;
-  const modal = document.getElementById("missingKeysModal");
-  if (modal) modal.classList.add("hidden");
+  document.getElementById("missingKeysModal")?.classList.add("hidden");
   const fileInput = document.getElementById("csvFileInput");
   if (fileInput) fileInput.value = "";
 }
@@ -702,28 +897,24 @@ function confirmCSVImportOverride() {
   if (stagingCSVRows) {
     applyImportedTranslations(stagingCSVRows);
   }
-  const modal = document.getElementById("missingKeysModal");
-  if (modal) modal.classList.add("hidden");
+  document.getElementById("missingKeysModal")?.classList.add("hidden");
 }
 
 function applyImportedTranslations(importedMap) {
-  if (!translations[currentLocale]) translations[currentLocale] = {};
   let count = 0;
-
   for (const [k, val] of Object.entries(importedMap)) {
-    if (val.text) {
-      translations[currentLocale][k] = {
+    if (val.text && catalog[k]) {
+      setLocalTranslation(k, {
         text: val.text,
         status: val.status === "APPROVED" ? "APPROVED" : "IMPORTED_DRAFT"
-      };
+      });
       count++;
     }
   }
 
-  saveState();
   renderTable();
   updateStats();
-  showToast(`Successfully imported ${count} translations from CSV!`, "success");
+  showToast(`Imported ${count} translations from CSV into local workspace!`, "success");
 }
 
 // Add New Language
@@ -733,70 +924,59 @@ function openNewLanguageModal() {
   if (nameEl) nameEl.value = "";
   if (codeEl) codeEl.value = "";
   const chk = document.getElementById("autoTranslateNewLang");
-  if (chk) chk.checked = true;
-  const modal = document.getElementById("newLanguageModal");
-  if (modal) modal.classList.remove("hidden");
+  if (chk) chk.checked = false;
+  document.getElementById("newLanguageModal")?.classList.remove("hidden");
   if (nameEl) nameEl.focus();
 }
 
 function closeNewLanguageModal() {
-  const modal = document.getElementById("newLanguageModal");
-  if (modal) modal.classList.add("hidden");
+  document.getElementById("newLanguageModal")?.classList.add("hidden");
 }
 
-function handleCreateNewLanguage(event) {
+async function handleCreateNewLanguage(event) {
   event.preventDefault();
   const name = document.getElementById("newLangName")?.value.trim();
-  const code = document.getElementById("newLangCode")?.value.toLowerCase().trim();
+  const code = document.getElementById("newLangCode")?.value.trim();
   const autoTranslate = document.getElementById("autoTranslateNewLang")?.checked;
 
   if (!code || !name) return;
 
-  if (translations[code] && Object.keys(translations[code]).length > 0) {
+  const existing =
+    catalogMeta?.locales?.some((l) => l.code === code) ||
+    Boolean(window.liveManifest?.locales?.[code]) ||
+    Boolean(localEdits.addedLocales[code]);
+
+  if (existing) {
     showToast(`Locale '${code}' (${name}) already exists!`, "warning");
     return;
   }
 
-  languageNames[code] = name;
-  translations[code] = {};
-
-  const keys = Object.keys(catalog);
-  for (const k of keys) {
-    const item = catalog[k];
-    if (autoTranslate) {
-      translations[code][k] = {
-        text: mockGeminiTranslate(item.source, code),
-        status: "AI_GENERATED",
-        type: "AI_DRAFT"
-      };
-    } else {
-      translations[code][k] = {
-        text: "",
-        status: "NOT_TRANSLATED"
-      };
-    }
-  }
+  localEdits.addedLocales[code] = { code, name };
+  saveLocalEdits();
 
   currentLocale = code;
-  saveState();
+  repoTranslationsByLocale[code] = { locale: code, language_name: name, translations: {} };
+
   syncLocaleDropdown();
   closeNewLanguageModal();
   updateStats();
   renderTable();
+  updateLiveVersionBadge();
 
-  showToast(`🎉 Created language '${name} (${code})' with ${keys.length} strings!`, "success");
+  showToast(`Created language '${name} (${code})'`, "success");
+  if (autoTranslate) {
+    await triggerGeminiTranslation();
+  }
 }
 
 // Add New String
 function openAddKeyModal() {
-  const modal = document.getElementById("addKeyModal");
-  if (modal) modal.classList.remove("hidden");
+  document.getElementById("addKeyModal")?.classList.remove("hidden");
   document.getElementById("newKeyName")?.focus();
 }
 
 function closeAddKeyModal() {
-  const modal = document.getElementById("addKeyModal");
-  if (modal) modal.classList.add("hidden");
+  document.getElementById("addKeyModal")?.classList.add("hidden");
 }
 
 function handleAddNewKey(event) {
@@ -804,6 +984,8 @@ function handleAddNewKey(event) {
   const key = document.getElementById("newKeyName")?.value.trim();
   const english = document.getElementById("newKeyEnglish")?.value.trim();
   const desc = document.getElementById("newKeyDesc")?.value.trim();
+  const mod = document.getElementById("newKeyModule")?.value.trim() || "Common";
+  const cls = document.getElementById("newKeyClassification")?.value || "GLOBAL_UI";
 
   if (!key || !english) return;
 
@@ -812,74 +994,72 @@ function handleAddNewKey(event) {
     return;
   }
 
-  catalog[key] = { source: english, cat: "GLOBAL_UI", desc: desc || "" };
+  const newEntry = {
+    source: english,
+    cat: cls,
+    module: mod,
+    desc: desc || ""
+  };
 
-  Object.keys(translations).forEach(loc => {
-    if (loc === "en") {
-      translations[loc][key] = { text: english, status: "APPROVED" };
-    } else {
-      translations[loc][key] = {
-        text: mockGeminiTranslate(english, loc),
-        status: "AI_GENERATED",
-        type: "AI_DRAFT"
-      };
-    }
-  });
+  localEdits.addedKeys[key] = newEntry;
+  catalog[key] = newEntry;
+  setLocalTranslation(key, { text: english, status: "APPROVED" }, "en", currentEnv);
 
-  saveState();
+  saveLocalEdits();
+  syncFilterDropdowns();
   closeAddKeyModal();
   renderTable();
   updateStats();
-  showToast(`Added key '${key}' and drafted translations!`, "success");
+  showToast(`Added key '${key}' to local workspace`, "success");
 }
 
-// Reset Dashboard to Master Catalog
-function resetToInitialState() {
+// Discard browser edits & reload from Master Catalog + Firebase DB
+async function reloadFromMasterAndFirebase() {
   const confirmed = confirm(
-    "Are you sure you want to reset the dashboard to the initial master catalog and default translations?\n\nThis will clear any local edits stored in your browser."
+    "Discard all unsaved local browser edits and reload directly from the Master Catalog & Firebase DB?"
   );
   if (!confirmed) return;
 
-  localStorage.removeItem("ethos_catalog");
-  localStorage.removeItem("ethos_translations");
-  localStorage.removeItem("ethos_language_names");
+  localStorage.removeItem(LOCAL_EDITS_STORAGE_KEY);
+  localEdits = { translations: {}, addedKeys: {}, addedLocales: {} };
+  repoTranslationsByLocale = {};
+  firebaseBundlesByLocale = {};
 
-  catalog = JSON.parse(JSON.stringify(INITIAL_CATALOG));
-  translations = JSON.parse(JSON.stringify(INITIAL_TRANSLATIONS));
-  languageNames = JSON.parse(JSON.stringify(DEFAULT_LANGUAGE_NAMES));
-
-  currentLocale = "es";
-  currentFilter = "ALL";
-
-  syncLocaleDropdown();
-  updateStats();
-  renderTable();
-  refreshLiveManifest(true);
-  showToast("Reset to master catalog defaults", "info");
+  await initializePortal(true);
+  showToast("Reloaded directly from Master Catalog & Firebase DB", "info");
 }
 
 // Deploy to Firebase
 function openDeployModal() {
-  const currentVer = (window.liveManifest && window.liveManifest.locales && window.liveManifest.locales[currentLocale])
-    ? window.liveManifest.locales[currentLocale].version
-    : "1.0.0";
+  const currentVer = window.liveManifest?.locales?.[currentLocale]?.version || null;
 
   const currentVerEl = document.getElementById("deployCurrentVersionTag");
-  if (currentVerEl) currentVerEl.textContent = `v${currentVer}`;
+  if (currentVerEl) currentVerEl.textContent = currentVer ? `v${currentVer}` : "Not Deployed";
 
-  const parts = currentVer.split('.').map(n => parseInt(n) || 0);
+  const baseVer = currentVer || "0.0.0";
+  const parts = baseVer.split(".").map((n) => parseInt(n, 10) || 0);
   const patchVer = `${parts[0]}.${parts[1]}.${parts[2] + 1}`;
   const minorVer = `${parts[0]}.${parts[1] + 1}.0`;
   const majorVer = `${parts[0] + 1}.0.0`;
 
   const verSelect = document.getElementById("deployVersionSelect");
   if (verSelect) {
-    verSelect.innerHTML = `
-      <option value="${patchVer}">v${patchVer} (Patch - Text Revision)</option>
-      <option value="${minorVer}" selected>v${minorVer} (Minor - New Strings Added)</option>
-      <option value="${majorVer}">v${majorVer} (Major - Catalog Restructure)</option>
-    `;
+    if (!currentVer) {
+      verSelect.innerHTML = `
+        <option value="1.0.0" selected>v1.0.0 (Initial Release)</option>
+        <option value="1.1.0">v1.1.0 (Minor)</option>
+      `;
+    } else {
+      verSelect.innerHTML = `
+        <option value="${patchVer}">v${patchVer} (Patch - Text Revision)</option>
+        <option value="${minorVer}" selected>v${minorVer} (Minor - New Strings Added)</option>
+        <option value="${majorVer}">v${majorVer} (Major - Catalog Restructure)</option>
+      `;
+    }
   }
+
+  const deployEnvSel = document.getElementById("deployEnvSelect");
+  if (deployEnvSel) deployEnvSel.value = currentEnv;
 
   const progressBox = document.getElementById("deployProgressBox");
   if (progressBox) progressBox.classList.add("hidden");
@@ -904,8 +1084,8 @@ function closeDeployModal() {
 }
 
 async function executeDeploy() {
-  const env = document.getElementById("deployEnvSelect")?.value || "production";
-  const version = document.getElementById("deployVersionSelect")?.value || "1.1.0";
+  const env = document.getElementById("deployEnvSelect")?.value || currentEnv;
+  const version = document.getElementById("deployVersionSelect")?.value || "1.0.0";
 
   const progressBox = document.getElementById("deployProgressBox");
   const statusTitle = document.getElementById("deployStatusTitle");
@@ -919,18 +1099,21 @@ async function executeDeploy() {
     progressBox.className = "mb-4 p-3 rounded-lg border border-indigo-200 bg-indigo-50/50 text-xs space-y-2";
   }
   if (statusTitle) statusTitle.textContent = `Publishing ${currentLocale.toUpperCase()} v${version} to Firebase...`;
-  if (statusDetails) statusDetails.textContent = "Compiling bundle & calculating SHA-256 checksum...";
+  if (statusDetails) statusDetails.textContent = "Compiling GLOBAL_UI bundle & calculating SHA-256 checksum...";
   if (spinner) spinner.className = "fa-solid fa-circle-notch fa-spin text-indigo-600";
   if (executeBtn) executeBtn.disabled = true;
   if (cancelBtn) cancelBtn.disabled = true;
 
+  const effectiveTranslations = buildEffectiveTranslationsMap(currentLocale, env);
+
   const payload = {
     locale: currentLocale,
-    version: version,
+    version,
     environment: env,
     actor: "cloudflare_dashboard",
-    translations: translations[currentLocale] || {},
-    catalog: catalog
+    translations: effectiveTranslations,
+    catalog,
+    catalog_sha256: catalogMeta?.catalog_sha256 || null
   };
 
   try {
@@ -945,8 +1128,12 @@ async function executeDeploy() {
       throw new Error(data.error || `Deployment failed with HTTP ${resp.status}`);
     }
 
+    // Clear deployed local translation edits for this env/locale now that Firebase is updated
+    delete localEdits.translations[getEnvLocaleKey(env, currentLocale)];
+    saveLocalEdits();
+
     if (progressBox) progressBox.className = "mb-4 p-3 rounded-lg border border-emerald-300 bg-emerald-50 text-xs space-y-2";
-    if (statusTitle) statusTitle.innerHTML = `<span class="text-emerald-700 font-bold">✅ Successfully Deployed v${data.version}!</span>`;
+    if (statusTitle) statusTitle.innerHTML = `<span class="text-emerald-700 font-bold">Successfully Deployed v${escapeHtml(data.version)}!</span>`;
     if (spinner) spinner.className = "fa-solid fa-check text-emerald-600 text-base";
     if (statusDetails) {
       statusDetails.innerHTML = `
@@ -954,31 +1141,23 @@ async function executeDeploy() {
           <p><strong>Cloud Storage:</strong> <code class="bg-white/90 px-1 py-0.5 rounded border border-emerald-200 font-mono">${escapeHtml(data.storage_path)}</code></p>
           <p><strong>Gate 1 Checksum:</strong> <code class="bg-white/90 px-1 py-0.5 rounded border border-emerald-200 font-mono">${escapeHtml(data.checksum.substring(0, 16))}...</code></p>
           <p><strong>Realtime Database:</strong> Updated manifest pointer at <code class="bg-white/90 px-1 py-0.5 rounded border border-emerald-200 font-mono">/localization/locales/${escapeHtml(data.locale)}</code></p>
-          <p class="text-emerald-700 text-[10px] pt-1">🎉 Mobile clients will pick up this release immediately without app restart!</p>
         </div>
       `;
     }
-
-    const activeTag = document.getElementById("activeVersionTag");
-    if (activeTag) activeTag.textContent = `v${data.version}`;
 
     if (cancelBtn) {
       cancelBtn.disabled = false;
       cancelBtn.textContent = "Done";
     }
 
-    showToast(`🚀 Deployed ${getLanguageName(currentLocale)} v${data.version} to Firebase!`, "success", 4000);
-    setTimeout(() => refreshLiveManifest(false), 800);
-
+    showToast(`Deployed ${getLanguageName(currentLocale)} v${data.version} to Firebase!`, "success", 4000);
+    setTimeout(() => syncWithFirebase(false), 600);
   } catch (err) {
     if (progressBox) progressBox.className = "mb-4 p-3 rounded-lg border border-rose-300 bg-rose-50 text-xs space-y-2";
-    if (statusTitle) statusTitle.innerHTML = `<span class="text-rose-700 font-bold">❌ Deployment Error</span>`;
+    if (statusTitle) statusTitle.innerHTML = `<span class="text-rose-700 font-bold">Deployment Error</span>`;
     if (spinner) spinner.className = "fa-solid fa-triangle-exclamation text-rose-600 text-base";
     if (statusDetails) {
-      statusDetails.innerHTML = `
-        <p class="text-rose-800 font-medium">${escapeHtml(err.message)}</p>
-        <p class="text-slate-500 text-[10px] mt-1.5">Note: Ensure <code>FIREBASE_API_KEY</code>, <code>FIREBASE_PUBLISHER_EMAIL</code>, and <code>FIREBASE_PUBLISHER_PASSWORD</code> are configured in Cloudflare Pages Settings -&gt; Environment Variables.</p>
-      `;
+      statusDetails.innerHTML = `<p class="text-rose-800 font-medium">${escapeHtml(err.message)}</p>`;
     }
     if (executeBtn) executeBtn.disabled = false;
     if (cancelBtn) cancelBtn.disabled = false;
@@ -987,61 +1166,80 @@ async function executeDeploy() {
 }
 
 function updateLiveVersionBadge() {
-  if (window.liveManifest && window.liveManifest.locales && window.liveManifest.locales[currentLocale]) {
-    const liveEntry = window.liveManifest.locales[currentLocale];
-    const verTag = document.getElementById("activeVersionTag");
+  const liveEntry = window.liveManifest?.locales?.[currentLocale];
+  const verTag = document.getElementById("activeVersionTag");
+  const verSub = document.getElementById("activeVersionSubtext");
+  const curVerTag = document.getElementById("deployCurrentVersionTag");
+
+  if (liveEntry?.version) {
     if (verTag) verTag.textContent = `v${liveEntry.version}`;
-    const curVerTag = document.getElementById("deployCurrentVersionTag");
+    if (verSub) verSub.textContent = `${currentEnv} • ${liveEntry.coverage_percent ?? 0}% Live`;
     if (curVerTag) curVerTag.textContent = `v${liveEntry.version}`;
   } else {
-    const verTag = document.getElementById("activeVersionTag");
-    if (verTag) verTag.textContent = "v1.0.0";
+    if (verTag) verTag.textContent = "Not Deployed";
+    if (verSub) verSub.textContent = `${currentEnv} • Not in RTDB`;
+    if (curVerTag) curVerTag.textContent = "Not Deployed";
   }
 }
 
-// Live Firebase Manifest Synchronizer
-async function refreshLiveManifest(userInitiated = false) {
+// Synchronize Manifest + Live Active Bundle from Firebase RTDB & Storage
+async function syncWithFirebase(userInitiated = false) {
   const dot = document.getElementById("firebaseStatusDot");
   const text = document.getElementById("firebaseStatusText");
-  const envSelect = document.getElementById("deployEnvSelect");
-  const targetEnv = envSelect ? envSelect.value : "production";
 
   if (dot) dot.className = "fa-solid fa-circle text-[8px] text-amber-400 animate-pulse";
-  if (text) text.textContent = "Syncing...";
+  if (text) text.textContent = "Syncing Firebase...";
 
   try {
-    const resp = await fetch(`/api/manifest?env=${targetEnv}`);
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    const resp = await fetch(`/api/manifest?env=${encodeURIComponent(currentEnv)}`, { cache: "no-store" });
     const data = await resp.json();
+    if (!resp.ok || !data.success) {
+      throw new Error(data.error || `Manifest API returned HTTP ${resp.status}`);
+    }
 
-    if (data.success && data.manifest) {
-      window.liveManifest = data.manifest;
+    clearSyncError();
+    window.liveManifest = data.manifest || { environment: currentEnv, locales: {} };
+
+    if (data.deployed && data.manifest) {
       if (dot) dot.className = "fa-solid fa-circle text-[8px] text-emerald-400 animate-pulse";
-      if (text) text.textContent = "RTDB Live";
-
-      updateLiveVersionBadge();
-      if (userInitiated) {
-        showToast("Synchronized live manifest with Firebase Realtime Database!", "success", 2000);
-      }
+      if (text) text.textContent = `RTDB Live (${currentEnv})`;
     } else {
       if (dot) dot.className = "fa-solid fa-circle text-[8px] text-amber-400";
-      if (text) text.textContent = "RTDB Empty";
+      if (text) text.textContent = `RTDB Empty (${currentEnv})`;
     }
-  } catch (e) {
-    if (dot) dot.className = "fa-solid fa-circle text-[8px] text-slate-400";
-    if (text) text.textContent = "Local Mock";
+
+    syncLocaleDropdown();
+
+    // Pull live Storage bundle for the active locale if deployed in RTDB
+    await fetchFirebaseBundleForLocale(currentLocale, currentEnv);
+
+    updateLiveVersionBadge();
+    updateStats();
+    renderTable();
+
+    if (userInitiated) {
+      showToast(`Synchronized with Firebase (${currentEnv})!`, "success", 2000);
+    }
+  } catch (err) {
+    window.liveManifest = null;
+    if (dot) dot.className = "fa-solid fa-circle text-[8px] text-rose-500";
+    if (text) text.textContent = "Firebase Error";
+    updateLiveVersionBadge();
+    showSyncError("Firebase Synchronization Failed", err.message);
+    if (userInitiated) {
+      showToast(`Firebase sync failed: ${err.message}`, "error", 4000);
+    }
   }
 
-  // Also verify backend health configuration
   try {
-    const healthResp = await fetch("/api/health");
+    const healthResp = await fetch("/api/health", { cache: "no-store" });
     if (healthResp.ok) {
       const healthData = await healthResp.json();
       window.serverHasOpenAIKey = Boolean(healthData.config?.has_openai_key);
       window.serverHasGeminiKey = Boolean(healthData.config?.has_gemini_key);
     }
-  } catch (e) {
-    // ignore
+  } catch {
+    // ignore health check error
   }
 
   updateGeminiPill();
@@ -1076,8 +1274,7 @@ function openGeminiKeyModal() {
 }
 
 function closeGeminiKeyModal() {
-  const modal = document.getElementById("geminiKeyModal");
-  if (modal) modal.classList.add("hidden");
+  document.getElementById("geminiKeyModal")?.classList.add("hidden");
 }
 
 function saveGeminiKey() {
@@ -1105,11 +1302,43 @@ function clearGeminiKey() {
   updateGeminiPill();
 }
 
-// Initialize on Load
+// Bootstrap portal from real Master Catalog + Repo Store + Firebase DB
+async function initializePortal(userInitiated = false) {
+  try {
+    const resp = await fetch("data/catalog.json", { cache: "no-store" });
+    if (!resp.ok) {
+      throw new Error(`Failed to load data/catalog.json (HTTP ${resp.status}). Run 'npm run build'.`);
+    }
+    catalogMeta = await resp.json();
+    catalog = { ...(catalogMeta.keys || {}), ...localEdits.addedKeys };
+
+    syncLocaleDropdown();
+    syncFilterDropdowns();
+    await ensureRepoLocaleLoaded(currentLocale);
+
+    updateLocalEditsBadge();
+    updateStats();
+    renderTable();
+
+    await syncWithFirebase(userInitiated);
+  } catch (err) {
+    console.error("Portal initialization failed:", err);
+    showSyncError("Failed to Load Master Catalog", err.message);
+    const tbody = document.getElementById("translationsTableBody");
+    if (tbody) {
+      tbody.innerHTML = `
+        <tr>
+          <td colspan="5" class="py-10 text-center text-rose-600">
+            <i class="fa-solid fa-circle-xmark text-2xl mb-2"></i>
+            <p class="text-xs font-bold">Could not load real Master Catalog</p>
+            <p class="text-[11px] text-rose-500 mt-1">${escapeHtml(err.message)}</p>
+          </td>
+        </tr>
+      `;
+    }
+  }
+}
+
 document.addEventListener("DOMContentLoaded", () => {
-  syncLocaleDropdown();
-  updateStats();
-  renderTable();
-  refreshLiveManifest(false);
-  updateGeminiPill();
+  initializePortal(false);
 });

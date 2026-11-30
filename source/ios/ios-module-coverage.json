@@ -1,0 +1,394 @@
+{
+  "platform": "ios",
+  "repository": "ethos-ios",
+  "commitSha": "4befed0373354b07ee77da921e27fa3ca78d320b",
+  "extractionVersion": "1.0",
+  "totalModules": 12,
+  "totalFilesScanned": 1375,
+  "modules": [
+    {
+      "module": "Authentication",
+      "totalFiles": 13,
+      "filesWithUserFacingStrings": 6,
+      "fileTypes": {
+        "swift": 12,
+        "storyboard": 1
+      },
+      "totalStringOccurrences": 68,
+      "localizedCount": 64,
+      "hardcodedCount": 4,
+      "localizationPercentage": 94.12,
+      "hardcodedPercentage": 5.88,
+      "mechanisms": {
+        "Main.strings": 9,
+        "hardcoded": 4,
+        "NSLocalizedString": 55
+      },
+      "usages": {
+        "field_placeholder": 6,
+        "button_title": 3,
+        "label_text": 3,
+        "alert_message": 24,
+        "error_message": 4,
+        "screen_title": 3,
+        "alert_title": 18,
+        "loading_status": 4,
+        "accessibility_value": 2,
+        "ui_text": 1
+      }
+    },
+    {
+      "module": "Chat",
+      "totalFiles": 203,
+      "filesWithUserFacingStrings": 20,
+      "fileTypes": {
+        "objc_header": 51,
+        "objc": 42,
+        "xib": 9,
+        "strings": 44,
+        "png": 38,
+        "aiff": 2,
+        "swift": 16,
+        "storyboard": 1
+      },
+      "totalStringOccurrences": 145,
+      "localizedCount": 120,
+      "hardcodedCount": 25,
+      "localizationPercentage": 82.76,
+      "hardcodedPercentage": 17.24,
+      "mechanisms": {
+        "Eth_MultiplePhotoMediaView.strings": 1,
+        "JSQMessages.strings": 7,
+        "hardcoded": 25,
+        "localString": 112
+      },
+      "usages": {
+        "label_text": 3,
+        "resource_entry": 3,
+        "accessibility_label": 20,
+        "button_title": 3,
+        "ui_text": 23,
+        "field_placeholder": 3,
+        "accessibility_value": 5,
+        "alert_action": 30,
+        "alert_title": 16,
+        "alert_message": 17,
+        "loading_status": 10,
+        "error_message": 9,
+        "screen_title": 2,
+        "dialog_message": 1
+      }
+    },
+    {
+      "module": "Core",
+      "totalFiles": 712,
+      "filesWithUserFacingStrings": 16,
+      "fileTypes": {
+        "": 18,
+        "lock": 1,
+        "md": 2,
+        "plist": 10,
+        "pbxproj": 1,
+        "xcworkspacedata": 1,
+        "resolved": 1,
+        "json": 162,
+        "xcscheme": 3,
+        "entitlements": 2,
+        "objc_header": 11,
+        "xcconfig": 2,
+        "swift": 153,
+        "storyboard": 1,
+        "png": 313,
+        "jpeg": 8,
+        "svg": 2,
+        "sqlite": 1,
+        "otf": 2,
+        "ttf": 8,
+        "objc": 6,
+        "docx": 1,
+        "html": 1,
+        "sh": 2
+      },
+      "totalStringOccurrences": 74,
+      "localizedCount": 62,
+      "hardcodedCount": 12,
+      "localizationPercentage": 83.78,
+      "hardcodedPercentage": 16.22,
+      "mechanisms": {
+        "hardcoded": 12,
+        "NSLocalizedString": 17,
+        "localString": 45
+      },
+      "usages": {
+        "label_text": 1,
+        "button_title": 3,
+        "alert_title": 3,
+        "alert_message": 9,
+        "ui_text": 26,
+        "accessibility_value": 7,
+        "error_message": 13,
+        "alert_action": 6,
+        "loading_status": 4,
+        "empty_state": 1,
+        "screen_title": 1
+      }
+    },
+    {
+      "module": "Help",
+      "totalFiles": 4,
+      "filesWithUserFacingStrings": 3,
+      "fileTypes": {
+        "swift": 3,
+        "storyboard": 1
+      },
+      "totalStringOccurrences": 7,
+      "localizedCount": 4,
+      "hardcodedCount": 3,
+      "localizationPercentage": 57.14,
+      "hardcodedPercentage": 42.86,
+      "mechanisms": {
+        "NSLocalizedString": 4,
+        "hardcoded": 3
+      },
+      "usages": {
+        "screen_title": 3,
+        "accessibility_value": 2,
+        "loading_status": 2
+      }
+    },
+    {
+      "module": "LocalizationResources",
+      "totalFiles": 80,
+      "filesWithUserFacingStrings": 5,
+      "fileTypes": {
+        "strings": 79,
+        "plist": 1
+      },
+      "totalStringOccurrences": 360,
+      "localizedCount": 360,
+      "hardcodedCount": 0,
+      "localizationPercentage": 100.0,
+      "hardcodedPercentage": 0.0,
+      "mechanisms": {
+        "Localizable.strings": 176,
+        "ILocalizable_EN.strings": 170,
+        "InfoPlist.strings": 6,
+        "Release-InfoPlist.strings": 6,
+        "LaunchScreen.strings": 2
+      },
+      "usages": {
+        "resource_entry": 346,
+        "permission_description": 12,
+        "label_text": 2
+      }
+    },
+    {
+      "module": "MediaCapture",
+      "totalFiles": 281,
+      "filesWithUserFacingStrings": 11,
+      "fileTypes": {
+        "swift": 196,
+        "xib": 2,
+        "objc_header": 4,
+        "objc": 4,
+        "md": 2,
+        "json": 19,
+        "png": 54
+      },
+      "totalStringOccurrences": 57,
+      "localizedCount": 39,
+      "hardcodedCount": 18,
+      "localizationPercentage": 68.42,
+      "hardcodedPercentage": 31.58,
+      "mechanisms": {
+        "hardcoded": 18,
+        "NSLocalizedString": 20,
+        "localString": 19
+      },
+      "usages": {
+        "label_text": 1,
+        "ui_text": 21,
+        "button_title": 12,
+        "accessibility_label": 17,
+        "field_placeholder": 2,
+        "alert_action": 4
+      }
+    },
+    {
+      "module": "Navigation",
+      "totalFiles": 14,
+      "filesWithUserFacingStrings": 8,
+      "fileTypes": {
+        "swift": 12,
+        "storyboard": 2
+      },
+      "totalStringOccurrences": 135,
+      "localizedCount": 133,
+      "hardcodedCount": 2,
+      "localizationPercentage": 98.52,
+      "hardcodedPercentage": 1.48,
+      "mechanisms": {
+        "Main.strings": 80,
+        "plist": 15,
+        "localString": 38,
+        "hardcoded": 2
+      },
+      "usages": {
+        "label_text": 37,
+        "button_title": 35,
+        "field_placeholder": 9,
+        "menu_item": 15,
+        "screen_title": 1,
+        "accessibility_value": 2,
+        "empty_state": 1,
+        "loading_status": 2,
+        "alert_action": 8,
+        "alert_message": 11,
+        "ui_text": 9,
+        "tab_title": 5
+      }
+    },
+    {
+      "module": "Profile",
+      "totalFiles": 3,
+      "filesWithUserFacingStrings": 3,
+      "fileTypes": {
+        "swift": 3
+      },
+      "totalStringOccurrences": 47,
+      "localizedCount": 46,
+      "hardcodedCount": 1,
+      "localizationPercentage": 97.87,
+      "hardcodedPercentage": 2.13,
+      "mechanisms": {
+        "localString": 46,
+        "hardcoded": 1
+      },
+      "usages": {
+        "screen_title": 3,
+        "field_placeholder": 5,
+        "button_title": 5,
+        "error_message": 6,
+        "alert_message": 13,
+        "alert_action": 6,
+        "alert_title": 2,
+        "ui_text": 3,
+        "loading_status": 3,
+        "accessibility_value": 1
+      }
+    },
+    {
+      "module": "ProjectManagement",
+      "totalFiles": 13,
+      "filesWithUserFacingStrings": 5,
+      "fileTypes": {
+        "swift": 13
+      },
+      "totalStringOccurrences": 34,
+      "localizedCount": 30,
+      "hardcodedCount": 4,
+      "localizationPercentage": 88.24,
+      "hardcodedPercentage": 11.76,
+      "mechanisms": {
+        "hardcoded": 4,
+        "localString": 20,
+        "NSLocalizedString": 10
+      },
+      "usages": {
+        "accessibility_value": 1,
+        "field_placeholder": 3,
+        "button_title": 1,
+        "ui_text": 8,
+        "screen_title": 4,
+        "alert_title": 10,
+        "alert_message": 1,
+        "loading_status": 2,
+        "empty_state": 1,
+        "status_label": 1,
+        "accessibility_label": 2
+      }
+    },
+    {
+      "module": "ScreenRecording",
+      "totalFiles": 10,
+      "filesWithUserFacingStrings": 3,
+      "fileTypes": {
+        "xcscheme": 1,
+        "swift": 6,
+        "entitlements": 2,
+        "plist": 1
+      },
+      "totalStringOccurrences": 20,
+      "localizedCount": 20,
+      "hardcodedCount": 0,
+      "localizationPercentage": 100.0,
+      "hardcodedPercentage": 0.0,
+      "mechanisms": {
+        "localString": 17,
+        "NSLocalizedString": 3
+      },
+      "usages": {
+        "ui_text": 8,
+        "error_message": 2,
+        "loading_status": 2,
+        "alert_title": 5,
+        "button_title": 2,
+        "screen_title": 1
+      }
+    },
+    {
+      "module": "Surveys",
+      "totalFiles": 11,
+      "filesWithUserFacingStrings": 4,
+      "fileTypes": {
+        "swift": 10,
+        "xib": 1
+      },
+      "totalStringOccurrences": 6,
+      "localizedCount": 4,
+      "hardcodedCount": 2,
+      "localizationPercentage": 66.67,
+      "hardcodedPercentage": 33.33,
+      "mechanisms": {
+        "localString": 4,
+        "hardcoded": 2
+      },
+      "usages": {
+        "field_placeholder": 1,
+        "accessibility_label": 2,
+        "error_message": 2,
+        "ui_text": 1
+      }
+    },
+    {
+      "module": "Tasks",
+      "totalFiles": 31,
+      "filesWithUserFacingStrings": 8,
+      "fileTypes": {
+        "swift": 13,
+        "storyboard": 1,
+        "xib": 3,
+        "strings": 14
+      },
+      "totalStringOccurrences": 64,
+      "localizedCount": 58,
+      "hardcodedCount": 6,
+      "localizationPercentage": 90.62,
+      "hardcodedPercentage": 9.38,
+      "mechanisms": {
+        "TaskDescriptionOverlayView.strings": 5,
+        "hardcoded": 6,
+        "localString": 53
+      },
+      "usages": {
+        "label_text": 7,
+        "button_title": 4,
+        "ui_text": 35,
+        "screen_title": 1,
+        "alert_message": 12,
+        "loading_status": 4,
+        "accessibility_value": 1
+      }
+    }
+  ]
+}

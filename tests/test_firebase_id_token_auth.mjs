@@ -15,6 +15,8 @@ import { getFirebaseIdToken, _resetTokenCache } from "../functions/api/utils/fir
 import { updateManifest } from "../functions/api/deploy.js";
 import { onRequestGet as healthOnRequestGet } from "../functions/api/health.js";
 import { onRequestPost as translateOnRequestPost } from "../functions/api/translate.js";
+import { onRequestGet as manifestOnRequestGet } from "../functions/api/manifest.js";
+import { onRequestGet as bundleOnRequestGet } from "../functions/api/bundle.js";
 
 test("getFirebaseIdToken - Missing credentials validation", async () => {
   _resetTokenCache();
@@ -240,7 +242,7 @@ test("health endpoint - Configuration reporting for Option B", async () => {
   assert.strictEqual(data.config.has_gemini_key, true);
 });
 
-test("translate endpoint - Offline fallback when no key is set", async () => {
+test("translate endpoint - Returns HTTP 400 error when no key is set", async () => {
   const req = new Request("https://sample.pages.dev/api/translate", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -254,10 +256,9 @@ test("translate endpoint - Offline fallback when no key is set", async () => {
   const resp = await translateOnRequestPost({ request: req, env: {} });
   const data = await resp.json();
 
-  assert.strictEqual(resp.status, 200);
-  assert.strictEqual(data.success, true);
-  assert.strictEqual(data.engine, "OFFLINE_FALLBACK");
-  assert.strictEqual(data.translations["btn.save"].text, "[ES] Save Changes");
+  assert.strictEqual(resp.status, 400);
+  assert.strictEqual(data.success, false);
+  assert.match(data.error, /No OpenAI API key configured/);
 });
 
 test("translate endpoint - OpenAI API request formatting and JSON response", async () => {
@@ -316,6 +317,122 @@ test("translate endpoint - OpenAI API request formatting and JSON response", asy
     assert.strictEqual(capturedBody.model, "gpt-4o-mini");
     assert.deepStrictEqual(capturedBody.response_format, { type: "json_object" });
 
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test("manifest endpoint - Requires FIREBASE_DATABASE_URL", async () => {
+  const req = new Request("https://sample.pages.dev/api/manifest?env=production");
+  const resp = await manifestOnRequestGet({ request: req, env: {} });
+  const data = await resp.json();
+
+  assert.strictEqual(resp.status, 500);
+  assert.strictEqual(data.success, false);
+  assert.match(data.error, /FIREBASE_DATABASE_URL/);
+});
+
+test("manifest endpoint - Returns deployed:false when RTDB is empty", async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async () => new Response("null", { status: 200, headers: { "Content-Type": "application/json" } });
+
+  try {
+    const req = new Request("https://sample.pages.dev/api/manifest?env=production");
+    const resp = await manifestOnRequestGet({
+      request: req,
+      env: { FIREBASE_DATABASE_URL: "https://test-rtdb.firebaseio.com" }
+    });
+    const data = await resp.json();
+
+    assert.strictEqual(resp.status, 200);
+    assert.strictEqual(data.success, true);
+    assert.strictEqual(data.deployed, false);
+    assert.strictEqual(data.manifest, null);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test("bundle endpoint - Fetches live bundle from Cloud Storage and verifies SHA-256 checksum", async () => {
+  const originalFetch = globalThis.fetch;
+  const bundleObj = {
+    schema_version: "1.0.0",
+    locale: "es",
+    version: "1.2.0",
+    strings: { "chat.media_type.audio": "Audio ES" }
+  };
+  const bundleJson = JSON.stringify(bundleObj);
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(bundleJson));
+  const checksum = Array.from(new Uint8Array(digest)).map((b) => b.toString(16).padStart(2, "0")).join("");
+
+  globalThis.fetch = async (url) => {
+    const urlStr = url.toString();
+    if (urlStr.includes("/localization/releases/production/manifest/locales/es.json")) {
+      return new Response(JSON.stringify({
+        locale: "es",
+        version: "1.2.0",
+        path: "localization/locales/es/1.2.0/bundle.json",
+        checksum
+      }), { status: 200, headers: { "Content-Type": "application/json" } });
+    }
+    if (urlStr.includes("firebasestorage.googleapis.com")) {
+      return new Response(bundleJson, { status: 200, headers: { "Content-Type": "application/json" } });
+    }
+    throw new Error(`Unexpected URL: ${urlStr}`);
+  };
+
+  try {
+    const req = new Request("https://sample.pages.dev/api/bundle?locale=es&env=production");
+    const resp = await bundleOnRequestGet({
+      request: req,
+      env: {
+        FIREBASE_DATABASE_URL: "https://test-rtdb.firebaseio.com",
+        FIREBASE_STORAGE_BUCKET: "test-bucket.appspot.com"
+      }
+    });
+    const data = await resp.json();
+
+    assert.strictEqual(resp.status, 200);
+    assert.strictEqual(data.success, true);
+    assert.strictEqual(data.deployed, true);
+    assert.strictEqual(data.bundle.strings["chat.media_type.audio"], "Audio ES");
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test("bundle endpoint - Rejects bundle when SHA-256 checksum mismatches", async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async (url) => {
+    const urlStr = url.toString();
+    if (urlStr.includes("/localization/releases/production/manifest/locales/es.json")) {
+      return new Response(JSON.stringify({
+        locale: "es",
+        version: "1.2.0",
+        path: "localization/locales/es/1.2.0/bundle.json",
+        checksum: "0".repeat(64)
+      }), { status: 200, headers: { "Content-Type": "application/json" } });
+    }
+    if (urlStr.includes("firebasestorage.googleapis.com")) {
+      return new Response(JSON.stringify({ strings: { "a": "b" } }), { status: 200 });
+    }
+    throw new Error(`Unexpected URL: ${urlStr}`);
+  };
+
+  try {
+    const req = new Request("https://sample.pages.dev/api/bundle?locale=es&env=production");
+    const resp = await bundleOnRequestGet({
+      request: req,
+      env: {
+        FIREBASE_DATABASE_URL: "https://test-rtdb.firebaseio.com",
+        FIREBASE_STORAGE_BUCKET: "test-bucket.appspot.com"
+      }
+    });
+    const data = await resp.json();
+
+    assert.strictEqual(resp.status, 502);
+    assert.strictEqual(data.success, false);
+    assert.match(data.error, /Checksum mismatch/);
   } finally {
     globalThis.fetch = originalFetch;
   }
