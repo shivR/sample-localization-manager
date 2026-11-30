@@ -1,0 +1,177 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ethos.pcg.com/schemas/semantic-key.schema.json",
+  "title": "EthOS Semantic Key Schema",
+  "description": "Defines a canonical cross-platform semantic localization key entry in the master catalog",
+  "type": "object",
+  "required": [
+    "semantic_key",
+    "module",
+    "description",
+    "default_text",
+    "key_lifecycle",
+    "created_at",
+    "updated_at",
+    "source_hash",
+    "references"
+  ],
+  "properties": {
+    "semantic_key": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+(\\.[a-z0-9_]+)+$",
+      "description": "Hierarchical semantic key identifier (e.g. auth.login.btn_submit)"
+    },
+    "module": {
+      "type": "string",
+      "description": "Application module classification (e.g. Authentication, Chat, Tasks, Surveys, Media, Settings, Common)"
+    },
+    "description": {
+      "type": "string",
+      "description": "Human-readable functional context and usage explanation for translators and engineers"
+    },
+    "default_text": {
+      "type": "string",
+      "description": "Canonical base English text"
+    },
+    "source_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{64}$",
+      "description": "SHA-256 hash of canonical default_text for drift detection"
+    },
+    "key_lifecycle": {
+      "type": "string",
+      "enum": [
+        "proposed",
+        "review_required",
+        "approved",
+        "deprecated",
+        "retired"
+      ],
+      "description": "Lifecycle governance state of the semantic key"
+    },
+    "match_confidence": {
+      "type": "string",
+      "enum": ["HIGH", "MEDIUM", "LOW", "NOT_APPLICABLE"],
+      "description": "Reconciliation match confidence between platform strings (NOT_APPLICABLE for platform-exclusive keys)"
+    },
+    "reconciliation_notes": {
+      "type": ["string", "null"],
+      "description": "Notes explaining cross-platform matching decisions or review requirements"
+    },
+    "placeholders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "type", "position"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Placeholder variable identifier (e.g. count, username, error_code)"
+          },
+          "type": {
+            "type": "string",
+            "enum": ["string", "int", "float", "date", "currency"],
+            "description": "Data type of the interpolated value"
+          },
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "1-based positional argument order"
+          },
+          "ios_specifier": {
+            "type": ["string", "null"],
+            "description": "iOS format specifier (e.g. %@, %1$@, %d)"
+          },
+          "android_specifier": {
+            "type": ["string", "null"],
+            "description": "Android format specifier (e.g. %s, %1$s, %d, %1$d)"
+          },
+          "example_value": {
+            "type": "string",
+            "description": "Representative example value for translator guidance"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "List of dynamic format placeholders embedded in the string"
+    },
+    "pluralization": {
+      "type": "object",
+      "required": ["enabled"],
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "zero": { "type": "string" },
+        "one": { "type": "string" },
+        "two": { "type": "string" },
+        "few": { "type": "string" },
+        "many": { "type": "string" },
+        "other": { "type": "string" }
+      },
+      "additionalProperties": false,
+      "description": "ICU plural category variations when string is pluralized"
+    },
+    "references": {
+      "type": "object",
+      "required": ["ios", "android"],
+      "properties": {
+        "ios": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["reference_id", "file_path", "usage", "native_key"],
+            "properties": {
+              "reference_id": { "type": "string" },
+              "file_path": { "type": "string" },
+              "line_number": { "type": ["integer", "null"] },
+              "native_key": { "type": ["string", "null"] },
+              "usage": { "type": "string" },
+              "source_text": { "type": "string" }
+            },
+            "additionalProperties": true
+          },
+          "description": "Occurrences and references in the iOS codebase"
+        },
+        "android": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["reference_id", "file_path", "usage", "native_key"],
+            "properties": {
+              "reference_id": { "type": "string" },
+              "file_path": { "type": "string" },
+              "line_number": { "type": ["integer", "null"] },
+              "native_key": { "type": ["string", "null"] },
+              "usage": { "type": "string" },
+              "source_text": { "type": "string" }
+            },
+            "additionalProperties": true
+          },
+          "description": "Occurrences and references in the Android codebase"
+        }
+      },
+      "additionalProperties": false,
+      "description": "Platform source references linked to this semantic key"
+    },
+    "glossary_terms": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Glossary term IDs referenced by or protecting words in this string"
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Semantic categories (e.g. alert, button, title, placeholder, validation)"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 creation timestamp"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 last update timestamp"
+    }
+  },
+  "additionalProperties": false
+}

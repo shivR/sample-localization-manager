@@ -1,0 +1,92 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ethos.pcg.com/schemas/translation-lifecycle.schema.json",
+  "title": "EthOS Translation Lifecycle and Transition Schema",
+  "description": "Defines authoritative translation lifecycle states, transition validation rules, and role permissions for human translation workflow",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "lifecycle_name",
+    "states",
+    "roles",
+    "transitions"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": ["1.0.0"]
+    },
+    "lifecycle_name": {
+      "type": "string"
+    },
+    "states": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/definitions/StateDefinition"
+      }
+    },
+    "roles": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/definitions/RoleDefinition"
+      }
+    },
+    "transitions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/TransitionRule"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "StateDefinition": {
+      "type": "object",
+      "required": ["name", "description", "is_terminal", "publishing_eligible"],
+      "properties": {
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "is_terminal": { "type": "boolean" },
+        "publishing_eligible": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "RoleDefinition": {
+      "type": "object",
+      "required": ["role", "display_name", "description", "permissions"],
+      "properties": {
+        "role": { "type": "string", "enum": ["translator", "reviewer", "administrator", "system"] },
+        "display_name": { "type": "string" },
+        "description": { "type": "string" },
+        "permissions": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "TransitionRule": {
+      "type": "object",
+      "required": ["transition_id", "from_state", "to_state", "allowed_roles", "description"],
+      "properties": {
+        "transition_id": { "type": "string" },
+        "from_state": { "type": "string" },
+        "to_state": { "type": "string" },
+        "allowed_roles": {
+          "type": "array",
+          "items": { "type": "string", "enum": ["translator", "reviewer", "administrator", "system"] }
+        },
+        "description": { "type": "string" },
+        "required_fields": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "invariants": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

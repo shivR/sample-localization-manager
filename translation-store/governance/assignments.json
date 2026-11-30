@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-09T19:00:00Z",
+  "total_assignments": 4,
+  "assignments": [
+    {
+      "assignment_id": "asn-id-core",
+      "assignee_id": "usr_linguist_id_01",
+      "assignee_name": "Budi Santoso",
+      "role": "translator",
+      "locale": "id",
+      "assigned_modules": [
+        "Chat",
+        "Authentication",
+        "Tasks",
+        "MediaCapture",
+        "Navigation",
+        "Common",
+        "Workspace",
+        "Profile"
+      ],
+      "assigned_keys_count": 506,
+      "status": "active",
+      "assigned_by": "admin_system",
+      "assigned_at": "2026-11-09T19:00:00Z",
+      "due_at": "2026-12-01T00:00:00Z",
+      "notes": "Indonesian primary localization assignment for all 506 pending Global UI keys"
+    },
+    {
+      "assignment_id": "asn-vi-core",
+      "assignee_id": "usr_linguist_vi_01",
+      "assignee_name": "Nguyen Van Minh",
+      "role": "translator",
+      "locale": "vi",
+      "assigned_modules": [
+        "Chat",
+        "Authentication",
+        "Tasks",
+        "MediaCapture",
+        "Navigation",
+        "Common",
+        "Workspace",
+        "Profile"
+      ],
+      "assigned_keys_count": 506,
+      "status": "active",
+      "assigned_by": "admin_system",
+      "assigned_at": "2026-11-09T19:00:00Z",
+      "due_at": "2026-12-01T00:00:00Z",
+      "notes": "Vietnamese primary localization assignment for all 506 pending Global UI keys"
+    },
+    {
+      "assignment_id": "asn-th-core",
+      "assignee_id": "usr_linguist_th_01",
+      "assignee_name": "Somchai Prasert",
+      "role": "translator",
+      "locale": "th",
+      "assigned_modules": [
+        "Chat",
+        "Authentication",
+        "Tasks",
+        "MediaCapture",
+        "Navigation",
+        "Common",
+        "Workspace",
+        "Profile"
+      ],
+      "assigned_keys_count": 461,
+      "status": "active",
+      "assigned_by": "admin_system",
+      "assigned_at": "2026-11-09T19:00:00Z",
+      "due_at": "2026-12-01T00:00:00Z",
+      "notes": "Thai primary localization assignment for remaining 461 pending Global UI keys"
+    },
+    {
+      "assignment_id": "asn-pl-core",
+      "assignee_id": "usr_linguist_pl_01",
+      "assignee_name": "Ewa Kowalska",
+      "role": "translator",
+      "locale": "pl",
+      "assigned_modules": [
+        "Chat",
+        "Authentication",
+        "Tasks",
+        "MediaCapture",
+        "Navigation",
+        "Common",
+        "Workspace",
+        "Profile"
+      ],
+      "assigned_keys_count": 461,
+      "status": "active",
+      "assigned_by": "admin_system",
+      "assigned_at": "2026-11-09T19:00:00Z",
+      "due_at": "2026-12-01T00:00:00Z",
+      "notes": "Polish primary localization assignment for remaining 461 pending Global UI keys"
+    }
+  ]
+}

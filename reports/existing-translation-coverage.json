@@ -1,0 +1,186 @@
+{
+  "generated_at": "2026-11-29T12:00:00Z",
+  "total_global_ui_keys": 511,
+  "locales": {
+    "de": {
+      "language_name": "German",
+      "total_keys": 511,
+      "existing_reused": 375,
+      "needs_review": 5,
+      "total_populated": 380,
+      "pending_keys": 131,
+      "coverage_percent": 74.36
+    },
+    "es": {
+      "language_name": "Spanish",
+      "total_keys": 511,
+      "existing_reused": 373,
+      "needs_review": 7,
+      "total_populated": 380,
+      "pending_keys": 131,
+      "coverage_percent": 74.36
+    },
+    "es-419": {
+      "language_name": "Spanish (Latin America)",
+      "total_keys": 511,
+      "existing_reused": 209,
+      "needs_review": 1,
+      "total_populated": 210,
+      "pending_keys": 301,
+      "coverage_percent": 41.1
+    },
+    "fr": {
+      "language_name": "French",
+      "total_keys": 511,
+      "existing_reused": 375,
+      "needs_review": 4,
+      "total_populated": 379,
+      "pending_keys": 132,
+      "coverage_percent": 74.17
+    },
+    "hi": {
+      "language_name": "Hindi",
+      "total_keys": 511,
+      "existing_reused": 363,
+      "needs_review": 11,
+      "total_populated": 374,
+      "pending_keys": 137,
+      "coverage_percent": 73.19
+    },
+    "it": {
+      "language_name": "Italian",
+      "total_keys": 511,
+      "existing_reused": 372,
+      "needs_review": 4,
+      "total_populated": 376,
+      "pending_keys": 135,
+      "coverage_percent": 73.58
+    },
+    "ja": {
+      "language_name": "Japanese",
+      "total_keys": 511,
+      "existing_reused": 372,
+      "needs_review": 3,
+      "total_populated": 375,
+      "pending_keys": 136,
+      "coverage_percent": 73.39
+    },
+    "ko": {
+      "language_name": "Korean",
+      "total_keys": 511,
+      "existing_reused": 370,
+      "needs_review": 5,
+      "total_populated": 375,
+      "pending_keys": 136,
+      "coverage_percent": 73.39
+    },
+    "nl": {
+      "language_name": "Dutch",
+      "total_keys": 511,
+      "existing_reused": 366,
+      "needs_review": 12,
+      "total_populated": 378,
+      "pending_keys": 133,
+      "coverage_percent": 73.97
+    },
+    "pt": {
+      "language_name": "Portuguese",
+      "total_keys": 511,
+      "existing_reused": 367,
+      "needs_review": 9,
+      "total_populated": 376,
+      "pending_keys": 135,
+      "coverage_percent": 73.58
+    },
+    "zh": {
+      "language_name": "Chinese (Simplified)",
+      "total_keys": 511,
+      "existing_reused": 368,
+      "needs_review": 3,
+      "total_populated": 371,
+      "pending_keys": 140,
+      "coverage_percent": 72.6
+    },
+    "id": {
+      "language_name": "Indonesian",
+      "total_keys": 511,
+      "existing_reused": 3,
+      "needs_review": 0,
+      "total_populated": 3,
+      "pending_keys": 508,
+      "coverage_percent": 0.59
+    },
+    "vi": {
+      "language_name": "Vietnamese",
+      "total_keys": 511,
+      "existing_reused": 3,
+      "needs_review": 0,
+      "total_populated": 3,
+      "pending_keys": 508,
+      "coverage_percent": 0.59
+    },
+    "th": {
+      "language_name": "Thai",
+      "total_keys": 511,
+      "existing_reused": 40,
+      "needs_review": 8,
+      "total_populated": 48,
+      "pending_keys": 463,
+      "coverage_percent": 9.39
+    },
+    "pl": {
+      "language_name": "Polish",
+      "total_keys": 511,
+      "existing_reused": 40,
+      "needs_review": 8,
+      "total_populated": 48,
+      "pending_keys": 463,
+      "coverage_percent": 9.39
+    },
+    "ar": {
+      "language_name": "Arabic",
+      "total_keys": 511,
+      "existing_reused": 40,
+      "needs_review": 8,
+      "total_populated": 48,
+      "pending_keys": 463,
+      "coverage_percent": 9.39
+    },
+    "nb": {
+      "language_name": "Norwegian Bokmål",
+      "total_keys": 511,
+      "existing_reused": 43,
+      "needs_review": 8,
+      "total_populated": 51,
+      "pending_keys": 460,
+      "coverage_percent": 9.98
+    },
+    "ru": {
+      "language_name": "Russian",
+      "total_keys": 511,
+      "existing_reused": 40,
+      "needs_review": 8,
+      "total_populated": 48,
+      "pending_keys": 463,
+      "coverage_percent": 9.39
+    },
+    "sv": {
+      "language_name": "Swedish",
+      "total_keys": 511,
+      "existing_reused": 40,
+      "needs_review": 8,
+      "total_populated": 48,
+      "pending_keys": 463,
+      "coverage_percent": 9.39
+    },
+    "ur": {
+      "language_name": "Urdu",
+      "total_keys": 511,
+      "existing_reused": 37,
+      "needs_review": 8,
+      "total_populated": 45,
+      "pending_keys": 466,
+      "coverage_percent": 8.81
+    }
+  }
+}

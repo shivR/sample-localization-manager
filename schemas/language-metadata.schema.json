@@ -1,0 +1,193 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ethos.pcg.com/schemas/language-metadata.schema.json",
+  "title": "EthOS Language Metadata and Status Schema",
+  "description": "Defines language configuration, CLDR pluralization rules, and localization coverage tracking",
+  "oneOf": [
+    { "$ref": "#/definitions/LanguageRegistry" },
+    { "$ref": "#/definitions/TranslationStatusReport" }
+  ],
+  "definitions": {
+    "LanguageRegistry": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "generated_at",
+        "source_locale",
+        "active_locales",
+        "roadmap_locales"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "enum": ["1.0.0"]
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "source_locale": {
+          "type": "string",
+          "pattern": "^[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?$"
+        },
+        "active_locales": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/LanguageDefinition"
+          }
+        },
+        "roadmap_locales": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/LanguageDefinition"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "LanguageDefinition": {
+      "type": "object",
+      "required": [
+        "locale",
+        "name",
+        "native_name",
+        "role",
+        "status",
+        "direction",
+        "script",
+        "plural_rules",
+        "fallbacks"
+      ],
+      "properties": {
+        "locale": {
+          "type": "string",
+          "pattern": "^[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "native_name": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string",
+          "enum": ["source", "target", "roadmap"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "planned", "deprecated"]
+        },
+        "direction": {
+          "type": "string",
+          "enum": ["ltr", "rtl"]
+        },
+        "script": {
+          "type": "string"
+        },
+        "plural_rules": {
+          "type": "object",
+          "required": ["cldr_category", "cardinal_forms", "description"],
+          "properties": {
+            "cldr_category": { "type": "string" },
+            "cardinal_forms": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": ["zero", "one", "two", "few", "many", "other"]
+              }
+            },
+            "description": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "fallbacks": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "formatting": {
+          "type": "object",
+          "properties": {
+            "date_format": { "type": "string" },
+            "time_format": { "type": "string" },
+            "number_grouping": { "type": "string" },
+            "number_decimal": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "TranslationStatusReport": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "generated_at",
+        "master_catalog_hash",
+        "total_semantic_keys",
+        "locales"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "enum": ["1.0.0"]
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "master_catalog_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{64}$"
+        },
+        "total_semantic_keys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "locales": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/definitions/LocaleStatusSummary"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "LocaleStatusSummary": {
+      "type": "object",
+      "required": [
+        "locale",
+        "language_name",
+        "role",
+        "total_keys",
+        "approved_count",
+        "translated_count",
+        "untranslated_count",
+        "stale_count",
+        "coverage_percent",
+        "high_impact_coverage_percent",
+        "bundle_file",
+        "bundle_sha256",
+        "last_updated"
+      ],
+      "properties": {
+        "locale": { "type": "string" },
+        "language_name": { "type": "string" },
+        "role": { "type": "string", "enum": ["source", "target"] },
+        "total_keys": { "type": "integer", "minimum": 0 },
+        "approved_count": { "type": "integer", "minimum": 0 },
+        "translated_count": { "type": "integer", "minimum": 0 },
+        "untranslated_count": { "type": "integer", "minimum": 0 },
+        "stale_count": { "type": "integer", "minimum": 0 },
+        "coverage_percent": { "type": "number", "minimum": 0.0, "maximum": 100.0 },
+        "high_impact_coverage_percent": { "type": "number", "minimum": 0.0, "maximum": 100.0 },
+        "bundle_file": { "type": "string" },
+        "bundle_sha256": { "type": "string", "pattern": "^[0-9a-fA-F]{64}$" },
+        "last_updated": { "type": "string", "format": "date-time" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,4544 @@
+{
+  "description": "Phase 3.2 AI Translation Engine Pilot Fixtures (Preserved Test Artifacts)",
+  "generated_at": "2026-11-06T23:30:00Z",
+  "total_pilot_records": 80,
+  "records_per_locale": 20,
+  "locales": {
+    "id": {
+      "count": 20,
+      "records": {
+        "common.action.camera": {
+          "semantic_key": "common.action.camera",
+          "locale": "id",
+          "source_text": "Camera",
+          "translated_text": "Kamera",
+          "source_hash": "03494b0d1f803522a3497d751eaaf6f987883cd4fe0b0e66baf67a662ae231b2",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "6ceebe4fa3a96f0e8670e323e7767f9b46adadc04bedda54ce43737b3bb7982f",
+            "generated_at": "2026-11-06T19:02:18.898542+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Approved shared semantic key for 'Camera' in module Common",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.898542+00:00",
+          "contextual_notes": "Standard Indonesian hardware media action label."
+        },
+        "common.btn.cancel": {
+          "semantic_key": "common.btn.cancel",
+          "locale": "id",
+          "source_text": "Cancel",
+          "translated_text": "Batal",
+          "source_hash": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "745309370f53f9ae3f1898b9bb1040dcd37f562ceecda1c0575fea621b2e74a9",
+            "generated_at": "2026-11-06T19:02:18.048033+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Approved shared semantic key for 'Cancel' in module Common",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 12,
+            "android_count": 5
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.048033+00:00",
+          "contextual_notes": "Standard concise Indonesian cancellation action button."
+        },
+        "common.alert.error": {
+          "semantic_key": "common.alert.error",
+          "locale": "id",
+          "source_text": "Error",
+          "translated_text": "Kesalahan",
+          "source_hash": "54a0e8c17ebb21a11f8a25b8042786ef7efe52441e6cc87e92c67e0c4c0c6e78",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "805d61b3194629361305a2ebd5f32451e3888c42efd5741f65dc3daef3af9232",
+            "generated_at": "2026-11-06T19:02:18.432744+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Approved shared semantic key for 'Error' in module Common",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "error_alert",
+            "high_impact": true,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 37,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.432744+00:00",
+          "contextual_notes": "Canonical alert title approved in Phase 2.2.4 across all occurrences."
+        },
+        "chat.composer.send": {
+          "semantic_key": "chat.composer.send",
+          "locale": "id",
+          "source_text": "Send",
+          "translated_text": "Kirim",
+          "source_hash": "f6f4688ff23d50c67053963c251fa0ce64a925cf283537cf066b1f362cb9b778",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "3a4b329c7e30ef1721b3a646d4addc04889e4bb49c40383941f51f8d1f5c3baf",
+            "generated_at": "2026-11-06T19:02:19.057332+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Chat",
+          "description": "Send action button in chat and entry conversation composers",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 6,
+            "android_count": 4
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.057332+00:00",
+          "contextual_notes": "Canonical chat message submission action. Disambiguated from next step."
+        },
+        "chat.btn.next_step": {
+          "semantic_key": "chat.btn.next_step",
+          "locale": "id",
+          "source_text": "Send",
+          "translated_text": "Langkah Berikutnya",
+          "source_hash": "f6f4688ff23d50c67053963c251fa0ce64a925cf283537cf066b1f362cb9b778",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "b9237475132b5b4cfcd0ad89c1228654172f726bebbdd059c6f471a82d615096",
+            "generated_at": "2026-11-06T19:02:19.134415+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Chat",
+          "description": "Proceed to next step in survey task and media review workflows",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 0,
+            "android_count": 5
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.134415+00:00",
+          "contextual_notes": "Phase 2.2.4 disambiguated action: proceed to next step in workflow."
+        },
+        "auth.field.hint_email_address": {
+          "semantic_key": "auth.field.hint_email_address",
+          "locale": "id",
+          "source_text": "Email Address",
+          "translated_text": "Alamat Email",
+          "source_hash": "09bf25ef308336338ea33f83d6e4f4a0e5345e5d43d397864a8f5d0e6b9b923c",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "aa15c74a5f1422c2742b22586d46b4a24e32b869da2805307fe6503ddc4c4d90",
+            "generated_at": "2026-11-06T19:02:18.198531+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved shared semantic key for 'Email Address' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.198531+00:00",
+          "contextual_notes": "Standard input field placeholder for email addresses."
+        },
+        "auth.field.hint_full_name": {
+          "semantic_key": "auth.field.hint_full_name",
+          "locale": "id",
+          "source_text": "Full Name",
+          "translated_text": "Nama Lengkap",
+          "source_hash": "8e00cdf71fa7cc76882846b180305bb5bc1d658057630d4f87bb12c07754c30b",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "e573e27adf133e64fd5051e91a4543dc328b488bf58e8c6ebf924e3d220713ed",
+            "generated_at": "2026-11-06T19:02:18.276425+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved shared semantic key for 'Full Name' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.276425+00:00",
+          "contextual_notes": "Standard Indonesian registration field for full legal name."
+        },
+        "mediacapture.acc.stop_recording": {
+          "semantic_key": "mediacapture.acc.stop_recording",
+          "locale": "id",
+          "source_text": "To stop your audio recording use this button",
+          "translated_text": "Gunakan tombol ini untuk menghentikan rekaman audio Anda",
+          "source_hash": "20441d7aac77a1b46c28949f06073007aa905f63cede5e21888de2dd15e1fa72",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "8815b28ce9fe5bf2a78eaa4978f77253c95186cb948c40523e2b2e9b8b08c99f",
+            "generated_at": "2026-11-06T19:02:18.743925+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "MediaCapture",
+          "description": "Approved shared semantic key for 'To stop your audio recording use this button' in module MediaCapture",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "accessibility",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 1
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.743925+00:00",
+          "contextual_notes": "Accessibility description for stopping audio capture."
+        },
+        "chat.acc.add_entry": {
+          "semantic_key": "chat.acc.add_entry",
+          "locale": "id",
+          "source_text": "Use this button to add another entry",
+          "translated_text": "Gunakan tombol ini untuk menambahkan entri lain",
+          "source_hash": "3d0545086c79b38df853d84c9b8df65ae75b85740a718d0a222e9bb441319add",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "509ff98ebc5d486ea034962d6ed2af6262c83feec6f2709aa28311ebeb9f49c8",
+            "generated_at": "2026-11-06T19:02:18.666383+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Chat",
+          "description": "Approved shared semantic key for 'Use this button to add another entry' in module Chat",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "accessibility",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.666383+00:00",
+          "contextual_notes": "Clear screen-reader accessibility description."
+        },
+        "common.btn.continue": {
+          "semantic_key": "common.btn.continue",
+          "locale": "id",
+          "source_text": "Continue",
+          "translated_text": "Lanjutkan",
+          "source_hash": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "6890f02c05cf31b276fc258ebbfd820c52299a7d49928794108e4a17d3fc643f",
+            "generated_at": "2026-11-06T19:02:17.967682+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Universal continue button across camera, media capture, and onboarding workflows",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:17.967682+00:00",
+          "contextual_notes": "Standard imperative action button verb in Indonesian mobile UX."
+        },
+        "projectmanagement.alert_title.error_invalid_email": {
+          "semantic_key": "projectmanagement.alert_title.error_invalid_email",
+          "locale": "id",
+          "source_text": "Enter a valid email",
+          "translated_text": "Masukkan email yang valid",
+          "source_hash": "c6e81fdf78b33311ab1a4b4479f3d76246c23252ddae579e7ed9c0ab856ded86",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "5b090fa854aa7efc9a60c8a137ce93096625cc7ba6b3be8dfb4cc55eb575b4cc",
+            "generated_at": "2026-11-06T19:02:18.590219+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "ProjectManagement",
+          "description": "Approved localization key for 'Enter a valid email' in module ProjectManagement",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "error_alert",
+            "high_impact": true,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 6,
+            "android_count": 6
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.590219+00:00",
+          "contextual_notes": "Direct Indonesian validation guidance message."
+        },
+        "authentication.alert_msg.error_password_required": {
+          "semantic_key": "authentication.alert_msg.error_password_required",
+          "locale": "id",
+          "source_text": "Enter your password",
+          "translated_text": "Masukkan kata sandi Anda",
+          "source_hash": "c06bf967017462bb4d5fa495d3b01e0ac2bdd05916fbc08b0c721887f7d11384",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "f929bc2948718d1447cbc0ba0d5774d77d0cd0986a01fc56429e93b44fbb1637",
+            "generated_at": "2026-11-06T19:02:18.510606+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved localization key for 'Enter your password' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "error_alert",
+            "high_impact": true,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.510606+00:00",
+          "contextual_notes": "Polite, direct Indonesian validation error prompt."
+        },
+        "navigation.tab.mytasks": {
+          "semantic_key": "navigation.tab.mytasks",
+          "locale": "id",
+          "source_text": "My Tasks",
+          "translated_text": "Tugas Saya",
+          "source_hash": "faf87355035004de81e4e01e86b29ad538d93b132bdc5bdd5b256c963d9cad4d",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "e4db96dd72f5da570a4951610b37c0e26c486bf0eefcbf5deb1d9f7a1864c8d0",
+            "generated_at": "2026-11-06T19:02:17.730701+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Navigation",
+          "description": "Approved localization key for 'My Tasks' in module Navigation",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "navigation",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 3,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:17.730701+00:00",
+          "contextual_notes": "Standard glossary term for My Tasks bottom tab navigation destination."
+        },
+        "navigation.btn.newentry": {
+          "semantic_key": "navigation.btn.newentry",
+          "locale": "id",
+          "source_text": "New Entry",
+          "translated_text": "Entri Baru",
+          "source_hash": "b15b51b901bccb4e5d1cb96a55fa842d46bd6554bbb63adb69612e6fb7473777",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "39710b90b9f0730942e43d6d2cf057c18205e2d58f4aa040723a73e773b5c739",
+            "generated_at": "2026-11-06T19:02:18.123528+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Navigation",
+          "description": "Approved localization key for 'New Entry' in module Navigation",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "navigation",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 1
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.123528+00:00",
+          "contextual_notes": "Glossary term: 'Entri' (research post/response), distinct from login entrance."
+        },
+        "authentication.hint.login_prompt_password": {
+          "semantic_key": "authentication.hint.login_prompt_password",
+          "locale": "id",
+          "source_text": "Password",
+          "translated_text": "Kata Sandi",
+          "source_hash": "e7cf3ef4f17c3999a94f2c6f612e8a888e5b1026878e4e19398b23bd38ec221a",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "0abc969ca0bea9058884c506837a3055b7b93ca7bfc91a4e0393ff2ac5baf880",
+            "generated_at": "2026-11-06T19:02:18.353732+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved localization key for 'Password' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.353732+00:00",
+          "contextual_notes": "Standard formal Indonesian term for authentication password."
+        },
+        "core.lbl.profile": {
+          "semantic_key": "core.lbl.profile",
+          "locale": "id",
+          "source_text": "Profile",
+          "translated_text": "Profil",
+          "source_hash": "d696a35bdd1883da07a8d6c41bb7a3153381b23aa197629ee273479a6eaa5a9c",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "dd41c1bb6181cf24b404aea6c2737320ab286228c3044c6136bb26a4371ce723",
+            "generated_at": "2026-11-06T19:02:17.887385+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Core",
+          "description": "Approved localization key for 'Profile' in module Core",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 10
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:17.887385+00:00",
+          "contextual_notes": "Standard Indonesian term for user profile settings."
+        },
+        "mediacapture.btn.record": {
+          "semantic_key": "mediacapture.btn.record",
+          "locale": "id",
+          "source_text": "Record",
+          "translated_text": "Rekam",
+          "source_hash": "bfdd510698ef3ccbf17f2c67fc47790e1ba72894fb74fe284bbc136b47ef73e6",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "e0f0310899b83a421996c4fa7c6df708ca65841e48feeea3f4652fca531fecf8",
+            "generated_at": "2026-11-06T19:02:18.977796+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "MediaCapture",
+          "description": "Approved localization key for 'Record' in module MediaCapture",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 4
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.977796+00:00",
+          "contextual_notes": "Concise imperative Indonesian verb for audio/video recording."
+        },
+        "surveys.acc.unselectedoptioncontentdesc": {
+          "semantic_key": "surveys.acc.unselectedoptioncontentdesc",
+          "locale": "id",
+          "source_text": "Use this button to select this answer choice",
+          "translated_text": "Gunakan tombol ini untuk memilih opsi jawaban ini",
+          "source_hash": "a84ecdd10f583b37e9acd21b2e57d3913220a8840ca497b5d13aab7741f4e2bb",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "ed0122e59e21f6394b4ba698ddde5af07b372b7f2889667ca2eb79851d5df2da",
+            "generated_at": "2026-11-06T19:02:18.820393+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Surveys",
+          "description": "Approved localization key for 'Use this button to select this answer choice' in module Surveys",
+          "placeholders": [
+            {
+              "name": "choice_name",
+              "type": "string",
+              "position": 1,
+              "ios_specifier": "%@",
+              "android_specifier": "%1$s",
+              "example_value": "Strongly Agree"
+            }
+          ],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "accessibility",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:18.820393+00:00",
+          "contextual_notes": "Generic accessibility description for survey radio button."
+        },
+        "navigation.btn.workspaces": {
+          "semantic_key": "navigation.btn.workspaces",
+          "locale": "id",
+          "source_text": "Workspaces",
+          "translated_text": "Ruang Kerja",
+          "source_hash": "1377264ba3b0a7172621971b49ac3e82e33b64b14328d9275d02807e67ea8460",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "61e415cab7544354bf50809ad76a06fce647b6f101e55afc6b9e55dcee2e8697",
+            "generated_at": "2026-11-06T19:02:17.807958+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Navigation",
+          "description": "Approved localization key for 'Workspaces' in module Navigation",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "navigation",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:17.807958+00:00",
+          "contextual_notes": "Standard glossary translation for collaborative project workspaces."
+        },
+        "localizationresources.lbl.writecomment": {
+          "semantic_key": "localizationresources.lbl.writecomment",
+          "locale": "id",
+          "source_text": "Write comment..",
+          "translated_text": "Tulis komentar..",
+          "source_hash": "21011e939872178bc0679cbe3e826a15773aa6fdc182f074dd1fedc1f86115be",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "a1a41db7936c2814cacd6d4b1160aba64fce659eeccec172dbb4cd23a747a16a",
+            "generated_at": "2026-11-06T19:02:19.214247+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "LocalizationResources",
+          "description": "Approved localization key for 'Write comment..' in module LocalizationResources",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 1
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.214247+00:00",
+          "contextual_notes": "Standard comment placeholder; preserves exact double-dot punctuation."
+        }
+      }
+    },
+    "vi": {
+      "count": 20,
+      "records": {
+        "common.action.camera": {
+          "semantic_key": "common.action.camera",
+          "locale": "vi",
+          "source_text": "Camera",
+          "translated_text": "Máy ảnh",
+          "source_hash": "03494b0d1f803522a3497d751eaaf6f987883cd4fe0b0e66baf67a662ae231b2",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "daeae024bacb8b57c083c77c4c6b5283a7ca54c2e98561afa0aa3a056da18111",
+            "generated_at": "2026-11-06T19:02:20.390186+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Approved shared semantic key for 'Camera' in module Common",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.390186+00:00",
+          "contextual_notes": "Standard Vietnamese camera action term."
+        },
+        "common.btn.cancel": {
+          "semantic_key": "common.btn.cancel",
+          "locale": "vi",
+          "source_text": "Cancel",
+          "translated_text": "Hủy",
+          "source_hash": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "0e388068d08f1c7868426ed0e9043769a263ba83ad9559cbe5ad1d9360e61133",
+            "generated_at": "2026-11-06T19:02:19.548112+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Approved shared semantic key for 'Cancel' in module Common",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 12,
+            "android_count": 5
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.548112+00:00",
+          "contextual_notes": "Standard concise Vietnamese cancellation verb."
+        },
+        "common.alert.error": {
+          "semantic_key": "common.alert.error",
+          "locale": "vi",
+          "source_text": "Error",
+          "translated_text": "Lỗi",
+          "source_hash": "54a0e8c17ebb21a11f8a25b8042786ef7efe52441e6cc87e92c67e0c4c0c6e78",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "8e3ac3aa4ad5c312d031690a4d9689c13dc77c67219aef486547a3082184b65a",
+            "generated_at": "2026-11-06T19:02:19.937073+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Approved shared semantic key for 'Error' in module Common",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "error_alert",
+            "high_impact": true,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 37,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.937073+00:00",
+          "contextual_notes": "Standard concise Vietnamese alert header for error states."
+        },
+        "chat.composer.send": {
+          "semantic_key": "chat.composer.send",
+          "locale": "vi",
+          "source_text": "Send",
+          "translated_text": "Gửi",
+          "source_hash": "f6f4688ff23d50c67053963c251fa0ce64a925cf283537cf066b1f362cb9b778",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "787e96ee33f435c1e99b2343b5531f271159e225812904f8f8832c0da9d7c25c",
+            "generated_at": "2026-11-06T19:02:20.547756+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Chat",
+          "description": "Send action button in chat and entry conversation composers",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 6,
+            "android_count": 4
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.547756+00:00",
+          "contextual_notes": "Canonical chat message dispatch button. Disambiguated from next step."
+        },
+        "chat.btn.next_step": {
+          "semantic_key": "chat.btn.next_step",
+          "locale": "vi",
+          "source_text": "Send",
+          "translated_text": "Bước tiếp theo",
+          "source_hash": "f6f4688ff23d50c67053963c251fa0ce64a925cf283537cf066b1f362cb9b778",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "97b0add06949ed1b0f24df1c8955d1ed894afc9138b3a58e2ff96472104ee6fd",
+            "generated_at": "2026-11-06T19:02:20.627712+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Chat",
+          "description": "Proceed to next step in survey task and media review workflows",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 0,
+            "android_count": 5
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.627712+00:00",
+          "contextual_notes": "Phase 2.2.4 disambiguated action: proceed to next step in workflow."
+        },
+        "auth.field.hint_email_address": {
+          "semantic_key": "auth.field.hint_email_address",
+          "locale": "vi",
+          "source_text": "Email Address",
+          "translated_text": "Địa chỉ email",
+          "source_hash": "09bf25ef308336338ea33f83d6e4f4a0e5345e5d43d397864a8f5d0e6b9b923c",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "cea968e8c03527e7dfd0ba2e30cb7336f2ad322f6a59429711e4de91ac5bc576",
+            "generated_at": "2026-11-06T19:02:19.706847+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved shared semantic key for 'Email Address' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.706847+00:00",
+          "contextual_notes": "Standard Vietnamese input field label."
+        },
+        "auth.field.hint_full_name": {
+          "semantic_key": "auth.field.hint_full_name",
+          "locale": "vi",
+          "source_text": "Full Name",
+          "translated_text": "Họ và tên",
+          "source_hash": "8e00cdf71fa7cc76882846b180305bb5bc1d658057630d4f87bb12c07754c30b",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "ca33c5b955ff2094d094d524d7640261ce9d406463586cfea43483fe52785f3f",
+            "generated_at": "2026-11-06T19:02:19.781866+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved shared semantic key for 'Full Name' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.781866+00:00",
+          "contextual_notes": "Culturally authentic Vietnamese phrasing for full personal name."
+        },
+        "mediacapture.acc.stop_recording": {
+          "semantic_key": "mediacapture.acc.stop_recording",
+          "locale": "vi",
+          "source_text": "To stop your audio recording use this button",
+          "translated_text": "Sử dụng nút này để dừng ghi âm của bạn",
+          "source_hash": "20441d7aac77a1b46c28949f06073007aa905f63cede5e21888de2dd15e1fa72",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "21c9bce267ffa67b0c5bdf889067626b0befdc06226e389b84e8e5f5de3abb8f",
+            "generated_at": "2026-11-06T19:02:20.238744+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "MediaCapture",
+          "description": "Approved shared semantic key for 'To stop your audio recording use this button' in module MediaCapture",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "accessibility",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 1
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.238744+00:00",
+          "contextual_notes": "Clear Vietnamese audio capture control description."
+        },
+        "chat.acc.add_entry": {
+          "semantic_key": "chat.acc.add_entry",
+          "locale": "vi",
+          "source_text": "Use this button to add another entry",
+          "translated_text": "Sử dụng nút này để thêm một mục gửi khác",
+          "source_hash": "3d0545086c79b38df853d84c9b8df65ae75b85740a718d0a222e9bb441319add",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "a1aa45d7f1b5346c3e117bed7429e5b1b495f8689bf275cf838386fc9d2b2161",
+            "generated_at": "2026-11-06T19:02:20.165745+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Chat",
+          "description": "Approved shared semantic key for 'Use this button to add another entry' in module Chat",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "accessibility",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.165745+00:00",
+          "contextual_notes": "Precise Vietnamese screen reader guidance."
+        },
+        "common.btn.continue": {
+          "semantic_key": "common.btn.continue",
+          "locale": "vi",
+          "source_text": "Continue",
+          "translated_text": "Tiếp tục",
+          "source_hash": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "f729dcf58270880aa8c9f0c8efc08628676e8c1ae80a8cef9da32e93cfd32ed2",
+            "generated_at": "2026-11-06T19:02:19.474735+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Universal continue button across camera, media capture, and onboarding workflows",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.474735+00:00",
+          "contextual_notes": "Standard Vietnamese call-to-action button for continuing workflow."
+        },
+        "projectmanagement.alert_title.error_invalid_email": {
+          "semantic_key": "projectmanagement.alert_title.error_invalid_email",
+          "locale": "vi",
+          "source_text": "Enter a valid email",
+          "translated_text": "Vui lòng nhập email hợp lệ",
+          "source_hash": "c6e81fdf78b33311ab1a4b4479f3d76246c23252ddae579e7ed9c0ab856ded86",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "7bdf459d4ed43b4a37292ff1432130499467f7ea055d7fa9bdabb8e81b4bef5b",
+            "generated_at": "2026-11-06T19:02:20.090547+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "ProjectManagement",
+          "description": "Approved localization key for 'Enter a valid email' in module ProjectManagement",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "error_alert",
+            "high_impact": true,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 6,
+            "android_count": 6
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.090547+00:00",
+          "contextual_notes": "Courteous Vietnamese email validation alert."
+        },
+        "authentication.alert_msg.error_password_required": {
+          "semantic_key": "authentication.alert_msg.error_password_required",
+          "locale": "vi",
+          "source_text": "Enter your password",
+          "translated_text": "Vui lòng nhập mật khẩu của bạn",
+          "source_hash": "c06bf967017462bb4d5fa495d3b01e0ac2bdd05916fbc08b0c721887f7d11384",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "f91208f734c2c2828ae65d4e8185e3f7abd76fab189026e0f540be9fc7aac0fd",
+            "generated_at": "2026-11-06T19:02:20.010898+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved localization key for 'Enter your password' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "error_alert",
+            "high_impact": true,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.010898+00:00",
+          "contextual_notes": "Courteous Vietnamese form validation prompt."
+        },
+        "navigation.tab.mytasks": {
+          "semantic_key": "navigation.tab.mytasks",
+          "locale": "vi",
+          "source_text": "My Tasks",
+          "translated_text": "Nhiệm vụ của tôi",
+          "source_hash": "faf87355035004de81e4e01e86b29ad538d93b132bdc5bdd5b256c963d9cad4d",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "a1c3140881dee12b31888284ebec0c56c18fd656de2cdef7551fe5f13797cc66",
+            "generated_at": "2026-11-06T19:02:19.241208+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Navigation",
+          "description": "Approved localization key for 'My Tasks' in module Navigation",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "navigation",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 3,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.241208+00:00",
+          "contextual_notes": "Polite, natural mobile UX navigation phrasing for My Tasks."
+        },
+        "navigation.btn.newentry": {
+          "semantic_key": "navigation.btn.newentry",
+          "locale": "vi",
+          "source_text": "New Entry",
+          "translated_text": "Mục gửi mới",
+          "source_hash": "b15b51b901bccb4e5d1cb96a55fa842d46bd6554bbb63adb69612e6fb7473777",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "b8f0b42f866e47ad1a5319c42ed0b8e12f6c36556d1594e26db5be8c1c7cda6c",
+            "generated_at": "2026-11-06T19:02:19.628552+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Navigation",
+          "description": "Approved localization key for 'New Entry' in module Navigation",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "navigation",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 1
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.628552+00:00",
+          "contextual_notes": "Glossary term: qualitative response submission action."
+        },
+        "authentication.hint.login_prompt_password": {
+          "semantic_key": "authentication.hint.login_prompt_password",
+          "locale": "vi",
+          "source_text": "Password",
+          "translated_text": "Mật khẩu",
+          "source_hash": "e7cf3ef4f17c3999a94f2c6f612e8a888e5b1026878e4e19398b23bd38ec221a",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "30c6d485b006037299fc60af7aa37c8d452a1c83491768c10d89e7e9952d91e3",
+            "generated_at": "2026-11-06T19:02:19.858448+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved localization key for 'Password' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.858448+00:00",
+          "contextual_notes": "Standard Vietnamese authentication password label."
+        },
+        "core.lbl.profile": {
+          "semantic_key": "core.lbl.profile",
+          "locale": "vi",
+          "source_text": "Profile",
+          "translated_text": "Hồ sơ",
+          "source_hash": "d696a35bdd1883da07a8d6c41bb7a3153381b23aa197629ee273479a6eaa5a9c",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "c4165f18832ea615763fef357fdbe4712e863dc2fb4a3a13f479748c935759af",
+            "generated_at": "2026-11-06T19:02:19.401761+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Core",
+          "description": "Approved localization key for 'Profile' in module Core",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 10
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.401761+00:00",
+          "contextual_notes": "Concise, professional Vietnamese term for user profile."
+        },
+        "mediacapture.btn.record": {
+          "semantic_key": "mediacapture.btn.record",
+          "locale": "vi",
+          "source_text": "Record",
+          "translated_text": "Ghi âm",
+          "source_hash": "bfdd510698ef3ccbf17f2c67fc47790e1ba72894fb74fe284bbc136b47ef73e6",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "1ccfc9cfec4cdee12ec62586ccacd8bcd1af8accfa802f846958f4cabd51db9b",
+            "generated_at": "2026-11-06T19:02:20.468048+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "MediaCapture",
+          "description": "Approved localization key for 'Record' in module MediaCapture",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 4
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.468048+00:00",
+          "contextual_notes": "Standard Vietnamese action button for starting recording."
+        },
+        "surveys.acc.unselectedoptioncontentdesc": {
+          "semantic_key": "surveys.acc.unselectedoptioncontentdesc",
+          "locale": "vi",
+          "source_text": "Use this button to select this answer choice",
+          "translated_text": "Sử dụng nút này để chọn câu trả lời này",
+          "source_hash": "a84ecdd10f583b37e9acd21b2e57d3913220a8840ca497b5d13aab7741f4e2bb",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "b5a0d4e5860a070aeb0120083547fb12a8db2989ff642655daa46f0c3c18ea91",
+            "generated_at": "2026-11-06T19:02:20.314686+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Surveys",
+          "description": "Approved localization key for 'Use this button to select this answer choice' in module Surveys",
+          "placeholders": [
+            {
+              "name": "choice_name",
+              "type": "string",
+              "position": 1,
+              "ios_specifier": "%@",
+              "android_specifier": "%1$s",
+              "example_value": "Strongly Agree"
+            }
+          ],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "accessibility",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.314686+00:00",
+          "contextual_notes": "Vietnamese accessibility description for unselected choice."
+        },
+        "navigation.btn.workspaces": {
+          "semantic_key": "navigation.btn.workspaces",
+          "locale": "vi",
+          "source_text": "Workspaces",
+          "translated_text": "Không gian làm việc",
+          "source_hash": "1377264ba3b0a7172621971b49ac3e82e33b64b14328d9275d02807e67ea8460",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "f7b0aba69de78b274bf5d85b5426800803ab99065a8ffc914c5d39a5ac229cba",
+            "generated_at": "2026-11-06T19:02:19.321533+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Navigation",
+          "description": "Approved localization key for 'Workspaces' in module Navigation",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "navigation",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:19.321533+00:00",
+          "contextual_notes": "Standard Vietnamese terminology for client workspaces."
+        },
+        "localizationresources.lbl.writecomment": {
+          "semantic_key": "localizationresources.lbl.writecomment",
+          "locale": "vi",
+          "source_text": "Write comment..",
+          "translated_text": "Viết bình luận..",
+          "source_hash": "21011e939872178bc0679cbe3e826a15773aa6fdc182f074dd1fedc1f86115be",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "31927d5fe1ccedbe4594eec32cc1c21c16842461612b5389cdcd8fdccc2e11dc",
+            "generated_at": "2026-11-06T19:02:20.707686+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "LocalizationResources",
+          "description": "Approved localization key for 'Write comment..' in module LocalizationResources",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 1
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.707686+00:00",
+          "contextual_notes": "Vietnamese comment input hint preserving double-dot punctuation."
+        }
+      }
+    },
+    "th": {
+      "count": 20,
+      "records": {
+        "common.action.camera": {
+          "semantic_key": "common.action.camera",
+          "locale": "th",
+          "source_text": "Camera",
+          "translated_text": "กล้อง",
+          "source_hash": "03494b0d1f803522a3497d751eaaf6f987883cd4fe0b0e66baf67a662ae231b2",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "5889fe64914f91ce915a826ecd1839ea12b3463892dca0df7d6471cd2558a99c",
+            "generated_at": "2026-11-06T19:02:21.906856+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Approved shared semantic key for 'Camera' in module Common",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.906856+00:00",
+          "contextual_notes": "Standard Thai UI term for camera launch."
+        },
+        "common.btn.cancel": {
+          "semantic_key": "common.btn.cancel",
+          "locale": "th",
+          "source_text": "Cancel",
+          "translated_text": "ยกเลิก",
+          "source_hash": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "c418345e51f6a5c577af05b73ba9415085c7bbe75061b370aa270f14e0050192",
+            "generated_at": "2026-11-06T19:02:21.048498+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Approved shared semantic key for 'Cancel' in module Common",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 12,
+            "android_count": 5
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.048498+00:00",
+          "contextual_notes": "Standard Thai UI cancellation button."
+        },
+        "common.alert.error": {
+          "semantic_key": "common.alert.error",
+          "locale": "th",
+          "source_text": "Error",
+          "translated_text": "ข้อผิดพลาด",
+          "source_hash": "54a0e8c17ebb21a11f8a25b8042786ef7efe52441e6cc87e92c67e0c4c0c6e78",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "4b856252577fed846028685bd888d163fda4878d24720695d12414f5bcdfec7f",
+            "generated_at": "2026-11-06T19:02:21.435556+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Approved shared semantic key for 'Error' in module Common",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "error_alert",
+            "high_impact": true,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 37,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.435556+00:00",
+          "contextual_notes": "Standard formal Thai alert title for system and form errors."
+        },
+        "chat.composer.send": {
+          "semantic_key": "chat.composer.send",
+          "locale": "th",
+          "source_text": "Send",
+          "translated_text": "ส่ง",
+          "source_hash": "f6f4688ff23d50c67053963c251fa0ce64a925cf283537cf066b1f362cb9b778",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "0e31e883f94f6ab338a4ba73917a5919db30f31aad42e7d4bda51794bf12caf4",
+            "generated_at": "2026-11-06T19:02:22.059830+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Chat",
+          "description": "Send action button in chat and entry conversation composers",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 6,
+            "android_count": 4
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.059830+00:00",
+          "contextual_notes": "Canonical Thai chat message dispatch button."
+        },
+        "chat.btn.next_step": {
+          "semantic_key": "chat.btn.next_step",
+          "locale": "th",
+          "source_text": "Send",
+          "translated_text": "ขั้นตอนถัดไป",
+          "source_hash": "f6f4688ff23d50c67053963c251fa0ce64a925cf283537cf066b1f362cb9b778",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "b10b193e46da262c82f6ce4747a9ad26df50b0d4494609caf83df20239c215e2",
+            "generated_at": "2026-11-06T19:02:22.136136+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Chat",
+          "description": "Proceed to next step in survey task and media review workflows",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 0,
+            "android_count": 5
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.136136+00:00",
+          "contextual_notes": "Phase 2.2.4 disambiguated action: proceed to next step in workflow."
+        },
+        "auth.field.hint_email_address": {
+          "semantic_key": "auth.field.hint_email_address",
+          "locale": "th",
+          "source_text": "Email Address",
+          "translated_text": "ที่อยู่อีเมล",
+          "source_hash": "09bf25ef308336338ea33f83d6e4f4a0e5345e5d43d397864a8f5d0e6b9b923c",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "5112797038fe9fd373f3d540ce4259ca2b753bcf627f9f34ddbfc5c16aa4f18a",
+            "generated_at": "2026-11-06T19:02:21.209161+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved shared semantic key for 'Email Address' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.209161+00:00",
+          "contextual_notes": "Standard Thai form placeholder for email."
+        },
+        "auth.field.hint_full_name": {
+          "semantic_key": "auth.field.hint_full_name",
+          "locale": "th",
+          "source_text": "Full Name",
+          "translated_text": "ชื่อ-นามสกุล",
+          "source_hash": "8e00cdf71fa7cc76882846b180305bb5bc1d658057630d4f87bb12c07754c30b",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "e666e727e31addbf1670dec121ff13e8aad72cbda4518ab863836d68c584bb7e",
+            "generated_at": "2026-11-06T19:02:21.282130+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved shared semantic key for 'Full Name' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.282130+00:00",
+          "contextual_notes": "Conventional Thai form field for first and last name."
+        },
+        "mediacapture.acc.stop_recording": {
+          "semantic_key": "mediacapture.acc.stop_recording",
+          "locale": "th",
+          "source_text": "To stop your audio recording use this button",
+          "translated_text": "ใช้ปุ่มนี้เพื่อหยุดการบันทึกเสียงของคุณ",
+          "source_hash": "20441d7aac77a1b46c28949f06073007aa905f63cede5e21888de2dd15e1fa72",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "65fccce11c05aca78bf5acef7265ac61511569feb411011986065de7c9a90ddb",
+            "generated_at": "2026-11-06T19:02:21.748788+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "MediaCapture",
+          "description": "Approved shared semantic key for 'To stop your audio recording use this button' in module MediaCapture",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "accessibility",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 1
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.748788+00:00",
+          "contextual_notes": "Thai accessibility description for recording controls."
+        },
+        "chat.acc.add_entry": {
+          "semantic_key": "chat.acc.add_entry",
+          "locale": "th",
+          "source_text": "Use this button to add another entry",
+          "translated_text": "ใช้ปุ่มนี้เพื่อเพิ่มรายการอื่น",
+          "source_hash": "3d0545086c79b38df853d84c9b8df65ae75b85740a718d0a222e9bb441319add",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "4b95132520f2f30eead8711790f68acddaf55e8d4bb329694b8e534dc393c044",
+            "generated_at": "2026-11-06T19:02:21.670314+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Chat",
+          "description": "Approved shared semantic key for 'Use this button to add another entry' in module Chat",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "accessibility",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.670314+00:00",
+          "contextual_notes": "Natural Thai accessibility label explaining button behavior."
+        },
+        "common.btn.continue": {
+          "semantic_key": "common.btn.continue",
+          "locale": "th",
+          "source_text": "Continue",
+          "translated_text": "ดำเนินการต่อ",
+          "source_hash": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "ecf4ec5e53fba00fd359ec95021618ea280adab290461aaed63f72dc2bc92259",
+            "generated_at": "2026-11-06T19:02:20.971017+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Universal continue button across camera, media capture, and onboarding workflows",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.971017+00:00",
+          "contextual_notes": "Standard polite Thai action button for continuing."
+        },
+        "projectmanagement.alert_title.error_invalid_email": {
+          "semantic_key": "projectmanagement.alert_title.error_invalid_email",
+          "locale": "th",
+          "source_text": "Enter a valid email",
+          "translated_text": "กรุณากรอกอีเมลที่ถูกต้อง",
+          "source_hash": "c6e81fdf78b33311ab1a4b4479f3d76246c23252ddae579e7ed9c0ab856ded86",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "f3497a036e40d3219b8646d3e2d1dd5ac601d45918bb607ce41258c3fe47875e",
+            "generated_at": "2026-11-06T19:02:21.593906+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "ProjectManagement",
+          "description": "Approved localization key for 'Enter a valid email' in module ProjectManagement",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "error_alert",
+            "high_impact": true,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 6,
+            "android_count": 6
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.593906+00:00",
+          "contextual_notes": "Clear, polite Thai input validation requirement."
+        },
+        "authentication.alert_msg.error_password_required": {
+          "semantic_key": "authentication.alert_msg.error_password_required",
+          "locale": "th",
+          "source_text": "Enter your password",
+          "translated_text": "กรุณากรอกรหัสผ่านของคุณ",
+          "source_hash": "c06bf967017462bb4d5fa495d3b01e0ac2bdd05916fbc08b0c721887f7d11384",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "7f153385fbe27889b8f330ea68f52668cf29bea2def494d4f08c6796f03e1d82",
+            "generated_at": "2026-11-06T19:02:21.515622+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved localization key for 'Enter your password' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "error_alert",
+            "high_impact": true,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.515622+00:00",
+          "contextual_notes": "Polite Thai input validation instruction."
+        },
+        "navigation.tab.mytasks": {
+          "semantic_key": "navigation.tab.mytasks",
+          "locale": "th",
+          "source_text": "My Tasks",
+          "translated_text": "งานของฉัน",
+          "source_hash": "faf87355035004de81e4e01e86b29ad538d93b132bdc5bdd5b256c963d9cad4d",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "e9efa9f96b4089fc564340a4cbe3505a37aaf01bf28e1190039fdd5688d6658e",
+            "generated_at": "2026-11-06T19:02:20.734577+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Navigation",
+          "description": "Approved localization key for 'My Tasks' in module Navigation",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "navigation",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 3,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.734577+00:00",
+          "contextual_notes": "Standard Thai UI term for personal task listing."
+        },
+        "navigation.btn.newentry": {
+          "semantic_key": "navigation.btn.newentry",
+          "locale": "th",
+          "source_text": "New Entry",
+          "translated_text": "รายการใหม่",
+          "source_hash": "b15b51b901bccb4e5d1cb96a55fa842d46bd6554bbb63adb69612e6fb7473777",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "32b3678fa2d13f8a0b5890a07fd02e79f1fb7b91c87f6764aa9d7d7e39cc5bf2",
+            "generated_at": "2026-11-06T19:02:21.128654+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Navigation",
+          "description": "Approved localization key for 'New Entry' in module Navigation",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "navigation",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 1
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.128654+00:00",
+          "contextual_notes": "Glossary term: new qualitative research submission."
+        },
+        "authentication.hint.login_prompt_password": {
+          "semantic_key": "authentication.hint.login_prompt_password",
+          "locale": "th",
+          "source_text": "Password",
+          "translated_text": "รหัสผ่าน",
+          "source_hash": "e7cf3ef4f17c3999a94f2c6f612e8a888e5b1026878e4e19398b23bd38ec221a",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "835d7095c669754916015836fe57cdb6f70cd0793f5b35ad0c12f92aab91692f",
+            "generated_at": "2026-11-06T19:02:21.361073+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved localization key for 'Password' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.361073+00:00",
+          "contextual_notes": "Standard Thai security password term."
+        },
+        "core.lbl.profile": {
+          "semantic_key": "core.lbl.profile",
+          "locale": "th",
+          "source_text": "Profile",
+          "translated_text": "โปรไฟล์",
+          "source_hash": "d696a35bdd1883da07a8d6c41bb7a3153381b23aa197629ee273479a6eaa5a9c",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "99c6dbd72d5f67ce25c04147634bddf6a6e771fcb6be95b4d27942321ffa5659",
+            "generated_at": "2026-11-06T19:02:20.892221+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Core",
+          "description": "Approved localization key for 'Profile' in module Core",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 10
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.892221+00:00",
+          "contextual_notes": "Widely adopted natural Thai mobile UI term for user profile."
+        },
+        "mediacapture.btn.record": {
+          "semantic_key": "mediacapture.btn.record",
+          "locale": "th",
+          "source_text": "Record",
+          "translated_text": "บันทึก",
+          "source_hash": "bfdd510698ef3ccbf17f2c67fc47790e1ba72894fb74fe284bbc136b47ef73e6",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "ec661fe771842cac89de4c9076927c8419dd6e092ac35bb25317d4212a2e4044",
+            "generated_at": "2026-11-06T19:02:21.982747+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "MediaCapture",
+          "description": "Approved localization key for 'Record' in module MediaCapture",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 4
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.982747+00:00",
+          "contextual_notes": "Standard Thai action button for initiating recording."
+        },
+        "surveys.acc.unselectedoptioncontentdesc": {
+          "semantic_key": "surveys.acc.unselectedoptioncontentdesc",
+          "locale": "th",
+          "source_text": "Use this button to select this answer choice",
+          "translated_text": "ใช้ปุ่มนี้เพื่อเลือกคำตอบนี้",
+          "source_hash": "a84ecdd10f583b37e9acd21b2e57d3913220a8840ca497b5d13aab7741f4e2bb",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "15f9c6fd2924021f5a18d91e2912e0caa606683e442ce922d3ec3cd0900db4e9",
+            "generated_at": "2026-11-06T19:02:21.829442+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Surveys",
+          "description": "Approved localization key for 'Use this button to select this answer choice' in module Surveys",
+          "placeholders": [
+            {
+              "name": "choice_name",
+              "type": "string",
+              "position": 1,
+              "ios_specifier": "%@",
+              "android_specifier": "%1$s",
+              "example_value": "Strongly Agree"
+            }
+          ],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "accessibility",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:21.829442+00:00",
+          "contextual_notes": "Thai accessibility guidance for survey option selection."
+        },
+        "navigation.btn.workspaces": {
+          "semantic_key": "navigation.btn.workspaces",
+          "locale": "th",
+          "source_text": "Workspaces",
+          "translated_text": "พื้นที่ทำงาน",
+          "source_hash": "1377264ba3b0a7172621971b49ac3e82e33b64b14328d9275d02807e67ea8460",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "41bda9f7af19fdd34fcf7d98844413505c41da33a3fd810c2930386d3e6fba11",
+            "generated_at": "2026-11-06T19:02:20.811943+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Navigation",
+          "description": "Approved localization key for 'Workspaces' in module Navigation",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "navigation",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:20.811943+00:00",
+          "contextual_notes": "Standard Thai term for collaborative workspace containers."
+        },
+        "localizationresources.lbl.writecomment": {
+          "semantic_key": "localizationresources.lbl.writecomment",
+          "locale": "th",
+          "source_text": "Write comment..",
+          "translated_text": "เขียนความคิดเห็น..",
+          "source_hash": "21011e939872178bc0679cbe3e826a15773aa6fdc182f074dd1fedc1f86115be",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "33c59749eb2211b568b4131a172399e05ba318e95da9a1ecd7d2e242b2227b65",
+            "generated_at": "2026-11-06T19:02:22.207926+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "LocalizationResources",
+          "description": "Approved localization key for 'Write comment..' in module LocalizationResources",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 1
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.207926+00:00",
+          "contextual_notes": "Thai comment input hint preserving double-dot punctuation."
+        }
+      }
+    },
+    "pl": {
+      "count": 20,
+      "records": {
+        "common.action.camera": {
+          "semantic_key": "common.action.camera",
+          "locale": "pl",
+          "source_text": "Camera",
+          "translated_text": "Aparat",
+          "source_hash": "03494b0d1f803522a3497d751eaaf6f987883cd4fe0b0e66baf67a662ae231b2",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "53b3949689039d8ecee8442ae1b2063758780a36ca089116c6098966747c2976",
+            "generated_at": "2026-11-06T19:02:23.402760+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Approved shared semantic key for 'Camera' in module Common",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:23.402760+00:00",
+          "contextual_notes": "Standard Polish mobile UI term for camera photo capture."
+        },
+        "common.btn.cancel": {
+          "semantic_key": "common.btn.cancel",
+          "locale": "pl",
+          "source_text": "Cancel",
+          "translated_text": "Anuluj",
+          "source_hash": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "2ed1e46c271f0efec26d5b88ed1591ecea8e654c57ab8bfff73e7a7f56a0a2f4",
+            "generated_at": "2026-11-06T19:02:22.545368+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Approved shared semantic key for 'Cancel' in module Common",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 12,
+            "android_count": 5
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.545368+00:00",
+          "contextual_notes": "Standard imperative Polish button for modal/dialog cancellation."
+        },
+        "common.alert.error": {
+          "semantic_key": "common.alert.error",
+          "locale": "pl",
+          "source_text": "Error",
+          "translated_text": "Błąd",
+          "source_hash": "54a0e8c17ebb21a11f8a25b8042786ef7efe52441e6cc87e92c67e0c4c0c6e78",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "c7993d38f83c380507f38a4ddaad171c5c26da1eac7dda58a69c27eac05b0331",
+            "generated_at": "2026-11-06T19:02:22.940147+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Approved shared semantic key for 'Error' in module Common",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "error_alert",
+            "high_impact": true,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 37,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.940147+00:00",
+          "contextual_notes": "Canonical Polish alert title standard across software interfaces."
+        },
+        "chat.composer.send": {
+          "semantic_key": "chat.composer.send",
+          "locale": "pl",
+          "source_text": "Send",
+          "translated_text": "Wyślij",
+          "source_hash": "f6f4688ff23d50c67053963c251fa0ce64a925cf283537cf066b1f362cb9b778",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "86dad5a45941c98fa844df3881fc16b34460d1823d96fd3389182601d3cef1b2",
+            "generated_at": "2026-11-06T19:02:23.560183+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Chat",
+          "description": "Send action button in chat and entry conversation composers",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 6,
+            "android_count": 4
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:23.560183+00:00",
+          "contextual_notes": "Canonical Polish chat composer action. Disambiguated from next step."
+        },
+        "chat.btn.next_step": {
+          "semantic_key": "chat.btn.next_step",
+          "locale": "pl",
+          "source_text": "Send",
+          "translated_text": "Następny krok",
+          "source_hash": "f6f4688ff23d50c67053963c251fa0ce64a925cf283537cf066b1f362cb9b778",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "6fe41cbd16d6ccfdc0ef0dc1d72334cc5d309009d74539618bf907293d9664d4",
+            "generated_at": "2026-11-06T19:02:23.631264+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Chat",
+          "description": "Proceed to next step in survey task and media review workflows",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 0,
+            "android_count": 5
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:23.631264+00:00",
+          "contextual_notes": "Phase 2.2.4 disambiguated action: proceed to next step in workflow."
+        },
+        "auth.field.hint_email_address": {
+          "semantic_key": "auth.field.hint_email_address",
+          "locale": "pl",
+          "source_text": "Email Address",
+          "translated_text": "Adres e-mail",
+          "source_hash": "09bf25ef308336338ea33f83d6e4f4a0e5345e5d43d397864a8f5d0e6b9b923c",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "d6ba6ce6074a283ad523eb6cc3b5ab7ba76bef77be1aa8eb3bfbd4eecfc23840",
+            "generated_at": "2026-11-06T19:02:22.703995+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved shared semantic key for 'Email Address' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.703995+00:00",
+          "contextual_notes": "Standard Polish input field label with conventional hyphenation."
+        },
+        "auth.field.hint_full_name": {
+          "semantic_key": "auth.field.hint_full_name",
+          "locale": "pl",
+          "source_text": "Full Name",
+          "translated_text": "Imię i nazwisko",
+          "source_hash": "8e00cdf71fa7cc76882846b180305bb5bc1d658057630d4f87bb12c07754c30b",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "4dcb9591a07087d523c241896d4643e8ed3b6a0365a820e79c181333c80d4f85",
+            "generated_at": "2026-11-06T19:02:22.782413+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved shared semantic key for 'Full Name' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.782413+00:00",
+          "contextual_notes": "Standard Polish registration label for first name and surname."
+        },
+        "mediacapture.acc.stop_recording": {
+          "semantic_key": "mediacapture.acc.stop_recording",
+          "locale": "pl",
+          "source_text": "To stop your audio recording use this button",
+          "translated_text": "Użyj tego przycisku, aby zatrzymać nagrywanie dźwięku",
+          "source_hash": "20441d7aac77a1b46c28949f06073007aa905f63cede5e21888de2dd15e1fa72",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "d6facbea889e6354d6ec14b9bda8ca81192a5bca1a09c17ee09024450b88dfc9",
+            "generated_at": "2026-11-06T19:02:23.246011+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "MediaCapture",
+          "description": "Approved shared semantic key for 'To stop your audio recording use this button' in module MediaCapture",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "accessibility",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 1
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:23.246011+00:00",
+          "contextual_notes": "Polish accessibility label for media recording control."
+        },
+        "chat.acc.add_entry": {
+          "semantic_key": "chat.acc.add_entry",
+          "locale": "pl",
+          "source_text": "Use this button to add another entry",
+          "translated_text": "Użyj tego przycisku, aby dodać kolejny wpis",
+          "source_hash": "3d0545086c79b38df853d84c9b8df65ae75b85740a718d0a222e9bb441319add",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "0a8598bb1a10840cd87acc1c75ffc14ca40aa5bcb7abdedd29b7d285e1ba5318",
+            "generated_at": "2026-11-06T19:02:23.172934+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Chat",
+          "description": "Approved shared semantic key for 'Use this button to add another entry' in module Chat",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "accessibility",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:23.172934+00:00",
+          "contextual_notes": "Standard Polish accessibility label for screen readers."
+        },
+        "common.btn.continue": {
+          "semantic_key": "common.btn.continue",
+          "locale": "pl",
+          "source_text": "Continue",
+          "translated_text": "Kontynuuj",
+          "source_hash": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "f6cf057746689150ccfefa660bc08e40791579efc058cc5a400511bb424ae782",
+            "generated_at": "2026-11-06T19:02:22.468404+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Common",
+          "description": "Universal continue button across camera, media capture, and onboarding workflows",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.468404+00:00",
+          "contextual_notes": "Imperative verb form standard for Polish action buttons."
+        },
+        "projectmanagement.alert_title.error_invalid_email": {
+          "semantic_key": "projectmanagement.alert_title.error_invalid_email",
+          "locale": "pl",
+          "source_text": "Enter a valid email",
+          "translated_text": "Wprowadź prawidłowy adres e-mail",
+          "source_hash": "c6e81fdf78b33311ab1a4b4479f3d76246c23252ddae579e7ed9c0ab856ded86",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "7b9dbb1a355202b358c501c5fa6aa9f5e654f218050833d0f54083326ed7d18f",
+            "generated_at": "2026-11-06T19:02:23.098564+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "ProjectManagement",
+          "description": "Approved localization key for 'Enter a valid email' in module ProjectManagement",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "error_alert",
+            "high_impact": true,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 6,
+            "android_count": 6
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:23.098564+00:00",
+          "contextual_notes": "Standard Polish form validation error."
+        },
+        "authentication.alert_msg.error_password_required": {
+          "semantic_key": "authentication.alert_msg.error_password_required",
+          "locale": "pl",
+          "source_text": "Enter your password",
+          "translated_text": "Wprowadź swoje hasło",
+          "source_hash": "c06bf967017462bb4d5fa495d3b01e0ac2bdd05916fbc08b0c721887f7d11384",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "2944cc1eb167a36625d5a20d3cb5927f61e0d7a1a7174cb7b3902dfdf9f51e1d",
+            "generated_at": "2026-11-06T19:02:23.018887+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved localization key for 'Enter your password' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "error_alert",
+            "high_impact": true,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:23.018887+00:00",
+          "contextual_notes": "Standard Polish imperative validation message."
+        },
+        "navigation.tab.mytasks": {
+          "semantic_key": "navigation.tab.mytasks",
+          "locale": "pl",
+          "source_text": "My Tasks",
+          "translated_text": "Moje zadania",
+          "source_hash": "faf87355035004de81e4e01e86b29ad538d93b132bdc5bdd5b256c963d9cad4d",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "4eeae1c2b937f73721d2a8f5e7017325ab773ac721eb490d7e60ec688e39b831",
+            "generated_at": "2026-11-06T19:02:22.234336+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Navigation",
+          "description": "Approved localization key for 'My Tasks' in module Navigation",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "navigation",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 3,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.234336+00:00",
+          "contextual_notes": "Nominative plural noun phrase standard for Polish mobile tab navigation."
+        },
+        "navigation.btn.newentry": {
+          "semantic_key": "navigation.btn.newentry",
+          "locale": "pl",
+          "source_text": "New Entry",
+          "translated_text": "Nowy wpis",
+          "source_hash": "b15b51b901bccb4e5d1cb96a55fa842d46bd6554bbb63adb69612e6fb7473777",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "b487714588e596d93234bf00a4f33c4acde0cef0f65209d2e1358aed8b2c3014",
+            "generated_at": "2026-11-06T19:02:22.623564+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Navigation",
+          "description": "Approved localization key for 'New Entry' in module Navigation",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "navigation",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 1
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.623564+00:00",
+          "contextual_notes": "Standard Polish noun phrase for creating a new response entry."
+        },
+        "authentication.hint.login_prompt_password": {
+          "semantic_key": "authentication.hint.login_prompt_password",
+          "locale": "pl",
+          "source_text": "Password",
+          "translated_text": "Hasło",
+          "source_hash": "e7cf3ef4f17c3999a94f2c6f612e8a888e5b1026878e4e19398b23bd38ec221a",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "ff9f4a1917510546505699d904a9002e3b0c2c30569a67b488b53ffe1487de86",
+            "generated_at": "2026-11-06T19:02:22.861591+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Authentication",
+          "description": "Approved localization key for 'Password' in module Authentication",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 3
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.861591+00:00",
+          "contextual_notes": "Standard Polish authentication field label."
+        },
+        "core.lbl.profile": {
+          "semantic_key": "core.lbl.profile",
+          "locale": "pl",
+          "source_text": "Profile",
+          "translated_text": "Profil",
+          "source_hash": "d696a35bdd1883da07a8d6c41bb7a3153381b23aa197629ee273479a6eaa5a9c",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "95988b5e692125db5960487dafb631c6e9d9ea4b5060285269456856cb5a17f3",
+            "generated_at": "2026-11-06T19:02:22.392422+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Core",
+          "description": "Approved localization key for 'Profile' in module Core",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 10
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.392422+00:00",
+          "contextual_notes": "Standard Polish software terminology for user profile."
+        },
+        "mediacapture.btn.record": {
+          "semantic_key": "mediacapture.btn.record",
+          "locale": "pl",
+          "source_text": "Record",
+          "translated_text": "Nagraj",
+          "source_hash": "bfdd510698ef3ccbf17f2c67fc47790e1ba72894fb74fe284bbc136b47ef73e6",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "4eea33dfdbe9de2c2345a7855045658cbc971082aed65ce72ef9038ef70bb4c3",
+            "generated_at": "2026-11-06T19:02:23.482365+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "MediaCapture",
+          "description": "Approved localization key for 'Record' in module MediaCapture",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 4
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:23.482365+00:00",
+          "contextual_notes": "Imperative Polish verb for audio recording initiation."
+        },
+        "surveys.acc.unselectedoptioncontentdesc": {
+          "semantic_key": "surveys.acc.unselectedoptioncontentdesc",
+          "locale": "pl",
+          "source_text": "Use this button to select this answer choice",
+          "translated_text": "Użyj tego przycisku, aby wybrać tę odpowiedź",
+          "source_hash": "a84ecdd10f583b37e9acd21b2e57d3913220a8840ca497b5d13aab7741f4e2bb",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "4fc2be4deed4949b6d25794d16c47c792681cbb5abda21d67928b7cbff28aa8e",
+            "generated_at": "2026-11-06T19:02:23.324691+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Surveys",
+          "description": "Approved localization key for 'Use this button to select this answer choice' in module Surveys",
+          "placeholders": [
+            {
+              "name": "choice_name",
+              "type": "string",
+              "position": 1,
+              "ios_specifier": "%@",
+              "android_specifier": "%1$s",
+              "example_value": "Strongly Agree"
+            }
+          ],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "accessibility",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 2,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:23.324691+00:00",
+          "contextual_notes": "Polish accessibility label for survey choice selection."
+        },
+        "navigation.btn.workspaces": {
+          "semantic_key": "navigation.btn.workspaces",
+          "locale": "pl",
+          "source_text": "Workspaces",
+          "translated_text": "Obszar roboczy",
+          "source_hash": "1377264ba3b0a7172621971b49ac3e82e33b64b14328d9275d02807e67ea8460",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "55c766232e37b1071da4c8242d06bdd0ba50cb462d537b6e01d8a09290708ca1",
+            "generated_at": "2026-11-06T19:02:22.312107+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "Navigation",
+          "description": "Approved localization key for 'Workspaces' in module Navigation",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "navigation",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 4,
+            "android_count": 2
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:22.312107+00:00",
+          "contextual_notes": "Standard Polish UI term for research workspaces."
+        },
+        "localizationresources.lbl.writecomment": {
+          "semantic_key": "localizationresources.lbl.writecomment",
+          "locale": "pl",
+          "source_text": "Write comment..",
+          "translated_text": "Napisz komentarz..",
+          "source_hash": "21011e939872178bc0679cbe3e826a15773aa6fdc182f074dd1fedc1f86115be",
+          "translation_status": "AI_TRANSLATED",
+          "key_lifecycle": "approved",
+          "translator_type": "AI_LLM",
+          "translator_metadata": {
+            "name": "EthOS AI Translation Engine (offline_deterministic)",
+            "service": "offline_deterministic",
+            "provider": "offline_deterministic",
+            "model": "ethos-deterministic-v3.2",
+            "model_version": "ethos-deterministic-v3.2",
+            "prompt_version": "v3.2.0",
+            "prompt_hash": "d010498f0bf5314efdd348b67f8c09d2cf2c3e9aae4a51feb7f412675d2f0978",
+            "generated_at": "2026-11-06T19:02:23.711611+00:00"
+          },
+          "reviewer_status": "NOT_REVIEWED",
+          "reviewer_metadata": null,
+          "last_updated": "2026-11-06T19:02:23.736923+00:00",
+          "revision": 1,
+          "module": "LocalizationResources",
+          "description": "Approved localization key for 'Write comment..' in module LocalizationResources",
+          "placeholders": [],
+          "runtime_arguments": [],
+          "pluralization": {
+            "enabled": false,
+            "forms": null
+          },
+          "content_classification": {
+            "category": "ui_string",
+            "high_impact": false,
+            "researcher_study_content": false
+          },
+          "references_summary": {
+            "ios_count": 1,
+            "android_count": 1
+          },
+          "change_history": [
+            {
+              "revision": 1,
+              "timestamp": "2026-11-06T19:02:23.736923+00:00",
+              "previous_translated_text": null,
+              "previous_status": "NOT_TRANSLATED",
+              "changed_by": "engine:offline_deterministic:ethos-deterministic-v3.2",
+              "reason": "Phase 3.2 controlled pilot translation draft"
+            }
+          ],
+          "provider": "offline_deterministic",
+          "model": "ethos-deterministic-v3.2",
+          "prompt_version": "v3.2.0",
+          "generated_at": "2026-11-06T19:02:23.711611+00:00",
+          "contextual_notes": "Polish comment prompt preserving exact double-dot punctuation."
+        }
+      }
+    }
+  }
+}

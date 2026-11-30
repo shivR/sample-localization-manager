@@ -1,0 +1,92 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ethos.pcg.com/schemas/bundle.schema.json",
+  "title": "EthOS Localization Distribution Bundle Schema",
+  "description": "Defines the compiled runtime distribution bundle for dynamic remote delivery or native fallback compilation",
+  "type": "object",
+  "required": [
+    "bundle_id",
+    "version",
+    "locale",
+    "generated_at",
+    "target_platform",
+    "payload_hash",
+    "total_keys",
+    "strings"
+  ],
+  "properties": {
+    "bundle_id": {
+      "type": "string",
+      "description": "Unique identifier for this release bundle"
+    },
+    "version": {
+      "type": "string",
+      "description": "Semantic release version or build identifier"
+    },
+    "locale": {
+      "type": "string",
+      "pattern": "^[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?$",
+      "description": "Target locale code (e.g. en, id, vi, th, pl)"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 compilation timestamp"
+    },
+    "target_platform": {
+      "type": "string",
+      "enum": ["all", "ios", "android", "web"],
+      "description": "Target deployment platform or all platforms"
+    },
+    "fallback_locale": {
+      "type": "string",
+      "default": "en",
+      "description": "Default locale if a key lookup misses"
+    },
+    "payload_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{64}$",
+      "description": "SHA-256 hash of the compiled strings dictionary"
+    },
+    "total_keys": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total number of localized keys in this bundle"
+    },
+    "strings": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "Flat key-value map of semantic key to localized text string"
+    },
+    "plurals": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "zero": { "type": "string" },
+          "one": { "type": "string" },
+          "two": { "type": "string" },
+          "few": { "type": "string" },
+          "many": { "type": "string" },
+          "other": { "type": "string" }
+        },
+        "additionalProperties": false
+      },
+      "description": "Optional plural dictionary keyed by semantic key"
+    },
+    "remote_config_metadata": {
+      "type": "object",
+      "properties": {
+        "parameter_name": { "type": "string" },
+        "firebase_project": { "type": "string" },
+        "environment": { "type": "string", "enum": ["staging", "production"] },
+        "cache_ttl_seconds": { "type": "integer", "default": 3600 }
+      },
+      "additionalProperties": false,
+      "description": "Optional metadata when bundled for Firebase Remote Config"
+    }
+  },
+  "additionalProperties": false
+}

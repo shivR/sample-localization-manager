@@ -1,0 +1,3608 @@
+{
+  "schema_version": "1.0.0",
+  "locale": "ja",
+  "language_name": "Japanese",
+  "generated_at": "2026-11-29T12:00:00Z",
+  "total_pending": 136,
+  "workflow_instructions": "To supply human translations for pending keys, enter the translation into the 'human_translation' field for each key. Default English text is in 'source_text'. Validate and apply using: python3 scripts/translation/apply_human_translations.py --locale ja --input translation-store/pending/ja.json",
+  "pending_records": [
+    {
+      "semantic_key": "survey.btn.next",
+      "source_text": "Next",
+      "module": "Survey",
+      "description": "Proceed to the next question in survey questionnaires",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewModel.swift",
+            "native_key": "Next",
+            "line_number": 72
+          }
+        ],
+        "android": [
+          {
+            "file_path": "app/src/main/res/layout/activity_multi_survey.xml",
+            "native_key": null,
+            "line_number": 132
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "onboarding.btn.next",
+      "source_text": "Next",
+      "module": "Core",
+      "description": "Proceed to next card in onboarding and tutorial views",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/layout/chat_view.xml",
+            "native_key": null,
+            "line_number": 87
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/EntryChatActivity.java",
+            "native_key": null,
+            "line_number": 481
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "chat.menu.action_email_link",
+      "source_text": "Email Link",
+      "module": "Chat",
+      "description": "Approved shared semantic key for 'Email Link' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "native_key": "Email Link",
+            "line_number": 712
+          },
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "native_key": "Email Link",
+            "line_number": 739
+          }
+        ],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/utils/Util.java",
+            "native_key": null,
+            "line_number": 362
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/utils/Util.java",
+            "native_key": null,
+            "line_number": 388
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "mediacapture.acc.stop_recording",
+      "source_text": "To stop your audio recording use this button",
+      "module": "MediaCapture",
+      "description": "Approved shared semantic key for 'To stop your audio recording use this button' in module MediaCapture",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "native_key": null,
+            "line_number": 485
+          },
+          {
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "native_key": null,
+            "line_number": 486
+          }
+        ],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "stopRecordingContentDesc",
+            "line_number": 348
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "chat.acc.add_entry",
+      "source_text": "Use this button to add another entry",
+      "module": "Chat",
+      "description": "Approved shared semantic key for 'Use this button to add another entry' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Factories/JSQMessagesToolbarButtonFactory.m",
+            "native_key": null,
+            "line_number": 64
+          },
+          {
+            "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Views/JSQMessagesMediaPlaceholderView.m",
+            "native_key": null,
+            "line_number": 48
+          }
+        ],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "addEntryContentDesc",
+            "line_number": 334
+          },
+          {
+            "file_path": "app/src/main/res/layout/option_button.xml",
+            "native_key": "addEntryContentDesc",
+            "line_number": 5
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "chat.alert_act.desktopscreenrecording",
+      "source_text": "Desktop Screen Recording",
+      "module": "Chat",
+      "description": "Approved localization key for 'Desktop Screen Recording' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "native_key": "Desktop Screen Recording",
+            "line_number": 708
+          },
+          {
+            "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+            "native_key": "Desktop Screen Recording",
+            "line_number": 122
+          }
+        ],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "desktopScreenRecording",
+            "line_number": 313
+          },
+          {
+            "file_path": "app/src/main/res/layout/entry_chat_bottom_sheet_layout.xml",
+            "native_key": "desktopScreenRecording",
+            "line_number": 237
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "chat.alert_act.heatmap",
+      "source_text": "Heat Map",
+      "module": "Chat",
+      "description": "Approved localization key for 'Heat Map' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "native_key": "Heat Map",
+            "line_number": 734
+          },
+          {
+            "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+            "native_key": "Heat Map",
+            "line_number": 124
+          }
+        ],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "heatMap",
+            "line_number": 314
+          },
+          {
+            "file_path": "app/src/main/res/layout/entry_chat_bottom_sheet_layout.xml",
+            "native_key": "heatMap",
+            "line_number": 267
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "chat.lbl.start_survey",
+      "source_text": "Start Survey",
+      "module": "Chat",
+      "description": "Approved localization key for 'Start Survey' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewModel.swift",
+            "native_key": "Start Survey",
+            "line_number": 72
+          }
+        ],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/EntryChatActivity.java",
+            "native_key": null,
+            "line_number": 479
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "chat.acc.playvideoworkspacecontentdesc",
+      "source_text": "This button will allow you to play the video file that was recorded by you or another person.",
+      "module": "Chat",
+      "description": "Approved localization key for 'This button will allow you to play the video file that was recorded by you or another person.' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Model/JSQVideoMediaItem.m",
+            "native_key": null,
+            "line_number": 333
+          }
+        ],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "playVideoWorkspaceContentDesc",
+            "line_number": 355
+          },
+          {
+            "file_path": "app/src/main/res/layout/message_picture_right.xml",
+            "native_key": "playVideoWorkspaceContentDesc",
+            "line_number": 38
+          },
+          {
+            "file_path": "app/src/main/res/layout/workspace_entries_card.xml",
+            "native_key": "playVideoWorkspaceContentDesc",
+            "line_number": 106
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "chat.acc.moderatorcontentdescription",
+      "source_text": "This is the moderator's avatar that lets you know the message came from him or her",
+      "module": "Chat",
+      "description": "Approved localization key for 'This is the moderator's avatar that lets you know the message came from him or her' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "native_key": null,
+            "line_number": 310
+          },
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewController.swift",
+            "native_key": null,
+            "line_number": 220
+          },
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewController.swift",
+            "native_key": null,
+            "line_number": 1111
+          },
+          {
+            "file_path": "EthOS/ViewController/Group Chat/Chat/GroupChatViewController.swift",
+            "native_key": null,
+            "line_number": 175
+          }
+        ],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "ModeratorContentDescription",
+            "line_number": 46
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/chatmessageview/views/adapters/MessageAdapter.java",
+            "native_key": "ModeratorContentDescription",
+            "line_number": 255
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "surveys.acc.unselectedoptioncontentdesc",
+      "source_text": "Use this button to select this answer choice",
+      "module": "Surveys",
+      "description": "Approved localization key for 'Use this button to select this answer choice' in module Surveys",
+      "placeholders": [
+        {
+          "name": "choice_name",
+          "type": "string",
+          "position": 1,
+          "ios_specifier": "%@",
+          "android_specifier": "%1$s",
+          "example_value": "Strongly Agree"
+        }
+      ],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Utilities/Constants/Constants.swift",
+            "native_key": null,
+            "line_number": 717
+          },
+          {
+            "file_path": "EthOS/ViewController/SurveyListViewController.swift",
+            "native_key": null,
+            "line_number": 101
+          }
+        ],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "unselectedOptionContentDesc",
+            "line_number": 343
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "unselectedOptionContentDesc",
+            "line_number": 635
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "chat.acc.sendmessagecontentdesc",
+      "source_text": "Use this button to send your message",
+      "module": "Chat",
+      "description": "Approved localization key for 'Use this button to send your message' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "native_key": null,
+            "line_number": 477
+          },
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewController.swift",
+            "native_key": null,
+            "line_number": 972
+          },
+          {
+            "file_path": "EthOS/ViewController/Group Chat/Chat/GroupChatViewController.swift",
+            "native_key": null,
+            "line_number": 323
+          }
+        ],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "sendMessageContentDesc",
+            "line_number": 309
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_entry_chat.xml",
+            "native_key": "sendMessageContentDesc",
+            "line_number": 329
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_entry_chat.xml",
+            "native_key": "sendMessageContentDesc",
+            "line_number": 341
+          },
+          {
+            "file_path": "app/src/main/res/layout/chat_view.xml",
+            "native_key": "sendMessageContentDesc",
+            "line_number": 147
+          },
+          {
+            "file_path": "app/src/main/res/layout/chat_view.xml",
+            "native_key": "sendMessageContentDesc",
+            "line_number": 157
+          },
+          {
+            "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+            "native_key": "sendMessageContentDesc",
+            "line_number": 427
+          },
+          {
+            "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+            "native_key": "sendMessageContentDesc",
+            "line_number": 436
+          },
+          {
+            "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+            "native_key": "sendMessageContentDesc",
+            "line_number": 448
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "surveys.acc.selectedoptioncontentdesc",
+      "source_text": "You have this option selected",
+      "module": "Surveys",
+      "description": "Approved localization key for 'You have this option selected' in module Surveys",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Utilities/Constants/Constants.swift",
+            "native_key": null,
+            "line_number": 716
+          },
+          {
+            "file_path": "EthOS/ViewController/SurveyListViewController.swift",
+            "native_key": null,
+            "line_number": 98
+          }
+        ],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "selectedOptionContentDesc",
+            "line_number": 342
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "selectedOptionContentDesc",
+            "line_number": 633
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.quick_start",
+      "source_text": "Quick Start",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Quick Start' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "en.lproj/Localizable.strings",
+            "native_key": "Quick Start",
+            "line_number": 329
+          },
+          {
+            "file_path": "EthOS/ViewController/HelpViewController.swift",
+            "native_key": "Quick Start",
+            "line_number": 26
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.unable_to_compress_video",
+      "source_text": "Unable to compress video. Please try again",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Unable to compress video. Please try again' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "en.lproj/Localizable.strings",
+            "native_key": "Unable to compress video. Please try again",
+            "line_number": 401
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "localizationresources.lbl.loading",
+      "source_text": "Loading...",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Loading...' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/StoryBoard/en.lproj/LaunchScreen.strings",
+            "native_key": "sfJ-ad-m5H.text",
+            "line_number": 6
+          },
+          {
+            "file_path": "EthOS/ViewController/AppLaunch/AppLaunch.storyboard",
+            "native_key": null,
+            "line_number": 20
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "chat.acc.media_message",
+      "source_text": "%@: media message",
+      "module": "Chat",
+      "description": "Approved localization key for '%@: media message' in module Chat",
+      "placeholders": [
+        {
+          "name": "sender_name",
+          "type": "string",
+          "position": 1,
+          "ios_specifier": "%@",
+          "android_specifier": null,
+          "example_value": "Jane"
+        }
+      ],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Assets/JSQMessagesAssets.bundle/en.lproj/JSQMessages.strings",
+            "native_key": "media_message_accessibility_label",
+            "line_number": 33
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "chat.acc.share_media",
+      "source_text": "Share media",
+      "module": "Chat",
+      "description": "Approved localization key for 'Share media' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Assets/JSQMessagesAssets.bundle/en.lproj/JSQMessages.strings",
+            "native_key": "accessory_button_accessibility_label",
+            "line_number": 35
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "chat.acc.new_message_received",
+      "source_text": "New message received",
+      "module": "Chat",
+      "description": "Approved localization key for 'New message received' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Assets/JSQMessagesAssets.bundle/en.lproj/JSQMessages.strings",
+            "native_key": "new_message_received_accessibility_announcement",
+            "line_number": 37
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.english_united_states",
+      "source_text": "English (United States)",
+      "module": "Navigation",
+      "description": "Approved localization key for 'English (United States)' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Files/Languages.plist",
+            "native_key": null,
+            "line_number": 7
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.chinese_mandarin_simplified_china",
+      "source_text": "Chinese, Mandarin (Simplified, China)",
+      "module": "Navigation",
+      "description": "Approved localization key for 'Chinese, Mandarin (Simplified, China)' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Files/Languages.plist",
+            "native_key": null,
+            "line_number": 15
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.english_united_kingdom",
+      "source_text": "English (United Kingdom)",
+      "module": "Navigation",
+      "description": "Approved localization key for 'English (United Kingdom)' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Files/Languages.plist",
+            "native_key": null,
+            "line_number": 23
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.french_france",
+      "source_text": "French (France)",
+      "module": "Navigation",
+      "description": "Approved localization key for 'French (France)' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Files/Languages.plist",
+            "native_key": null,
+            "line_number": 31
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.german_germany",
+      "source_text": "German (Germany)",
+      "module": "Navigation",
+      "description": "Approved localization key for 'German (Germany)' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Files/Languages.plist",
+            "native_key": null,
+            "line_number": 39
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.hindi_india",
+      "source_text": "Hindi (India)",
+      "module": "Navigation",
+      "description": "Approved localization key for 'Hindi (India)' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Files/Languages.plist",
+            "native_key": null,
+            "line_number": 47
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.italian_italy",
+      "source_text": "Italian (Italy)",
+      "module": "Navigation",
+      "description": "Approved localization key for 'Italian (Italy)' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Files/Languages.plist",
+            "native_key": null,
+            "line_number": 55
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.japanese_japan",
+      "source_text": "Japanese (Japan)",
+      "module": "Navigation",
+      "description": "Approved localization key for 'Japanese (Japan)' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Files/Languages.plist",
+            "native_key": null,
+            "line_number": 63
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.korean_south_korea",
+      "source_text": "Korean (South Korea)",
+      "module": "Navigation",
+      "description": "Approved localization key for 'Korean (South Korea)' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Files/Languages.plist",
+            "native_key": null,
+            "line_number": 71
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.portuguese_brazil",
+      "source_text": "Portuguese (Brazil)",
+      "module": "Navigation",
+      "description": "Approved localization key for 'Portuguese (Brazil)' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Files/Languages.plist",
+            "native_key": null,
+            "line_number": 79
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.spanish_united_states",
+      "source_text": "Spanish (United States)",
+      "module": "Navigation",
+      "description": "Approved localization key for 'Spanish (United States)' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Files/Languages.plist",
+            "native_key": null,
+            "line_number": 87
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.dutch",
+      "source_text": "Dutch",
+      "module": "Navigation",
+      "description": "Approved localization key for 'Dutch' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Files/Languages.plist",
+            "native_key": null,
+            "line_number": 95
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "core.alert_title.unsupported_device",
+      "source_text": "Unsupported Device",
+      "module": "Core",
+      "description": "Approved localization key for 'Unsupported Device' in module Core",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Core/AppDelegate.swift",
+            "native_key": null,
+            "line_number": 144
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "core.alert_msg.this_app_is_designed",
+      "source_text": "This app is designed for iPhone and is not compatible with iPad. Please use an iPhone for the best experience.",
+      "module": "Core",
+      "description": "Approved localization key for 'This app is designed for iPhone and is not compatible with iPad. Please use an iPhone for the best experience.' in module Core",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Core/AppDelegate.swift",
+            "native_key": null,
+            "line_number": 144
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "core.acc_val.use_this_button_to",
+      "source_text": "Use this button to go back a page",
+      "module": "Core",
+      "description": "Approved localization key for 'Use this button to go back a page' in module Core",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Extension/UIViewController.swift",
+            "native_key": null,
+            "line_number": 100
+          },
+          {
+            "file_path": "EthOS/Extension/UIViewController.swift",
+            "native_key": null,
+            "line_number": 112
+          },
+          {
+            "file_path": "EthOS/Extension/UIViewController.swift",
+            "native_key": null,
+            "line_number": 148
+          },
+          {
+            "file_path": "EthOS/Extension/UIViewController.swift",
+            "native_key": null,
+            "line_number": 160
+          },
+          {
+            "file_path": "EthOS/Utilities/Notification/NotificationsViewController.swift",
+            "native_key": null,
+            "line_number": 42
+          },
+          {
+            "file_path": "EthOS/Utilities/Utility.swift",
+            "native_key": null,
+            "line_number": 424
+          },
+          {
+            "file_path": "EthOS/ViewController/Base/BaseViewController.swift",
+            "native_key": null,
+            "line_number": 22
+          },
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "native_key": null,
+            "line_number": 135
+          },
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/ChatBaseViewController.swift",
+            "native_key": null,
+            "line_number": 35
+          },
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewController.swift",
+            "native_key": null,
+            "line_number": 116
+          },
+          {
+            "file_path": "EthOS/ViewController/How to guide/GuideViewController.swift",
+            "native_key": null,
+            "line_number": 28
+          },
+          {
+            "file_path": "EthOS/ViewController/JoinStudy/JoinStudiesViewController.swift",
+            "native_key": null,
+            "line_number": 33
+          },
+          {
+            "file_path": "EthOS/ViewController/Participant Help Center/ViewController/HelpCenterViewController.swift",
+            "native_key": null,
+            "line_number": 40
+          },
+          {
+            "file_path": "EthOS/ViewController/ProfileViewController.swift",
+            "native_key": null,
+            "line_number": 56
+          },
+          {
+            "file_path": "EthOS/ViewController/Reset Password/NewPasswordViewController.swift",
+            "native_key": null,
+            "line_number": 34
+          },
+          {
+            "file_path": "EthOS/ViewController/Reset Password/ResetOtpViewController.swift",
+            "native_key": null,
+            "line_number": 38
+          },
+          {
+            "file_path": "EthOS/ViewController/Task List View/TaskListView.swift",
+            "native_key": null,
+            "line_number": 108
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "core.acc_val.use_this_button_to_2",
+      "source_text": "Use this button to see a bunch of other options. These options include going back to your project list, viewing or editing your profile, sending an email for technical support, viewing the platforms how to guide, or logging out of the app",
+      "module": "Core",
+      "description": "Approved localization key for 'Use this button to see a bunch of other options. These options include going back to your project list, viewing or editing your profile, sending an email for technical support, viewing the platforms how to guide, or logging out of the app' in module Core",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Extension/UIViewController.swift",
+            "native_key": null,
+            "line_number": 124
+          },
+          {
+            "file_path": "EthOS/Extension/UIViewController.swift",
+            "native_key": null,
+            "line_number": 136
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "mediacapture.acc.picture_use_this_button",
+      "source_text": "Picture: Use this button to take a picture",
+      "module": "MediaCapture",
+      "description": "Approved localization key for 'Picture: Use this button to take a picture' in module MediaCapture",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Helper/Image Picker Library/Paparazzo/Core/VIPER/MediaPicker/View/Controls/CameraControlsView.swift",
+            "native_key": null,
+            "line_number": 91
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "mediacapture.acc.this_button_will_take",
+      "source_text": "This button will take you to the notes page, where you will enter a description of the entry",
+      "module": "MediaCapture",
+      "description": "Approved localization key for 'This button will take you to the notes page, where you will enter a description of the entry' in module MediaCapture",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Helper/Image Picker Library/Paparazzo/Core/VIPER/MediaPicker/View/MediaPickerView.swift",
+            "native_key": null,
+            "line_number": 427
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "core.lbl.the_request_failed",
+      "source_text": "The request failed.",
+      "module": "Core",
+      "description": "Approved localization key for 'The request failed.' in module Core",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Helper/Server Request Manager/ServerRequestMediator.swift",
+            "native_key": "The request failed.",
+            "line_number": 50
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "core.error.failed_to_decode_the",
+      "source_text": "Failed to decode the response",
+      "module": "Core",
+      "description": "Approved localization key for 'Failed to decode the response' in module Core",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Network/GenericParser.swift",
+            "native_key": null,
+            "line_number": 19
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "core.lbl.please_enter_comment",
+      "source_text": "Please enter comment.",
+      "module": "Core",
+      "description": "Approved localization key for 'Please enter comment.' in module Core",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Utilities/Constants/Constants.swift",
+            "native_key": "Please enter comment.",
+            "line_number": 686
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "mediacapture.acc.if_you_use_this",
+      "source_text": "If you use this button it will start recording again and your prior recording will be deleted",
+      "module": "MediaCapture",
+      "description": "Approved localization key for 'If you use this button it will start recording again and your prior recording will be deleted' in module MediaCapture",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "native_key": null,
+            "line_number": 489
+          },
+          {
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "native_key": null,
+            "line_number": 490
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "mediacapture.acc.use_this_button_to",
+      "source_text": "Use this button to start recording your audio. Once you activate this button, you can begin to talk out loud. This button will then become a stop button which you can use to stop recording when done",
+      "module": "MediaCapture",
+      "description": "Approved localization key for 'Use this button to start recording your audio. Once you activate this button, you can begin to talk out loud. This button will then become a stop button which you can use to stop recording when done' in module MediaCapture",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "native_key": null,
+            "line_number": 492
+          },
+          {
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "native_key": null,
+            "line_number": 493
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "mediacapture.acc.stop_button",
+      "source_text": "Stop button",
+      "module": "MediaCapture",
+      "description": "Approved localization key for 'Stop button' in module MediaCapture",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "native_key": null,
+            "line_number": 509
+          },
+          {
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "native_key": null,
+            "line_number": 510
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "mediacapture.acc.use_this_button_to_2",
+      "source_text": "Use this button to listen to the audio you recorded",
+      "module": "MediaCapture",
+      "description": "Approved localization key for 'Use this button to listen to the audio you recorded' in module MediaCapture",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "native_key": null,
+            "line_number": 512
+          },
+          {
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "native_key": null,
+            "line_number": 513
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "mediacapture.acc.once_you_record_your",
+      "source_text": "Once you record your audio, you will use this button to submit the file for this entry",
+      "module": "MediaCapture",
+      "description": "Approved localization key for 'Once you record your audio, you will use this button to submit the file for this entry' in module MediaCapture",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "native_key": null,
+            "line_number": 521
+          },
+          {
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "native_key": null,
+            "line_number": 525
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "chat.lbl.this_message_has_been",
+      "source_text": "This message has been deleted.",
+      "module": "Chat",
+      "description": "Approved localization key for 'This message has been deleted.' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatDataModel.swift",
+            "native_key": "This message has been deleted.",
+            "line_number": 145
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "chat.acc.use_this_button_to",
+      "source_text": "Use this button to show help articles",
+      "module": "Chat",
+      "description": "Approved localization key for 'Use this button to show help articles' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "native_key": null,
+            "line_number": 257
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "chat.acc.this_is_a_text",
+      "source_text": "This is a text bar where you can type additional information about your entry to and respond to the moderator",
+      "module": "Chat",
+      "description": "Approved localization key for 'This is a text bar where you can type additional information about your entry to and respond to the moderator' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "native_key": null,
+            "line_number": 470
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "chat.acc_val.use_this_button_to",
+      "source_text": "Use this button to add a new entry",
+      "module": "Chat",
+      "description": "Approved localization key for 'Use this button to add a new entry' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "native_key": null,
+            "line_number": 512
+          },
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "native_key": null,
+            "line_number": 558
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "chat.acc.this_is_a_text_2",
+      "source_text": "This is a text bar where you can type questions or respond to the moderator",
+      "module": "Chat",
+      "description": "Approved localization key for 'This is a text bar where you can type questions or respond to the moderator' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewController.swift",
+            "native_key": null,
+            "line_number": 965
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "chat.acc.this_is_a_text_3",
+      "source_text": "This is a text bar where you can type additional information about this project",
+      "module": "Chat",
+      "description": "Approved localization key for 'This is a text bar where you can type additional information about this project' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Group Chat/Chat/GroupChatViewController.swift",
+            "native_key": null,
+            "line_number": 316
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "screenrecording.alert_title.error",
+      "source_text": "error",
+      "module": "ScreenRecording",
+      "description": "Approved localization key for 'error' in module ScreenRecording",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Screen Recording/RecordingInstructionsViewController.swift",
+            "native_key": "error",
+            "line_number": 58
+          },
+          {
+            "file_path": "EthOS/ViewController/Screen Recording/RecordingInstructionsViewController.swift",
+            "native_key": "error",
+            "line_number": 60
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "mediacapture.acc.use_this_button_to_3",
+      "source_text": "Use this button to start your video recording",
+      "module": "MediaCapture",
+      "description": "Approved localization key for 'Use this button to start your video recording' in module MediaCapture",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Video Capture View/VideoViewController.swift",
+            "native_key": null,
+            "line_number": 62
+          },
+          {
+            "file_path": "EthOS/ViewController/Video Capture View/VideoViewController.swift",
+            "native_key": null,
+            "line_number": 125
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "mediacapture.acc.use_this_button_to_4",
+      "source_text": "Use this button to stop your video recording",
+      "module": "MediaCapture",
+      "description": "Approved localization key for 'Use this button to stop your video recording' in module MediaCapture",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/ViewController/Video Capture View/VideoViewController.swift",
+            "native_key": null,
+            "line_number": 151
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "chat.acc.this_button_will_allow",
+      "source_text": "This button will allow you to listen to the audio file",
+      "module": "Chat",
+      "description": "Approved localization key for 'This button will allow you to listen to the audio file' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Model/JSQAudioMediaItem.m",
+            "native_key": null,
+            "line_number": 228
+          },
+          {
+            "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Model/JSQAudioMediaItem.m",
+            "native_key": null,
+            "line_number": 367
+          }
+        ],
+        "android": []
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.video_uploads",
+      "source_text": "Video uploads",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Video uploads' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "video_upload_notification_channel_name",
+            "line_number": 120
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/workmanager/VideoUploadForegroundInfoFactory.kt",
+            "native_key": "video_upload_notification_channel_name",
+            "line_number": 50
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.progress_for_videos_uploading",
+      "source_text": "Progress for videos uploading in the background",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Progress for videos uploading in the background' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "video_upload_notification_channel_description",
+            "line_number": 121
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/workmanager/VideoUploadForegroundInfoFactory.kt",
+            "native_key": "video_upload_notification_channel_description",
+            "line_number": 54
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.video_upload_notification_title",
+      "source_text": "Uploading video",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Uploading video' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "video_upload_notification_title",
+            "line_number": 122
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/workmanager/VideoUploadForegroundInfoFactory.kt",
+            "native_key": "video_upload_notification_title",
+            "line_number": 24
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.preparing_upload",
+      "source_text": "Preparing upload...",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Preparing upload...' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "video_upload_notification_preparing",
+            "line_number": 123
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/workmanager/VideoUploadForegroundInfoFactory.kt",
+            "native_key": "video_upload_notification_preparing",
+            "line_number": 21
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.1_d_uploaded",
+      "source_text": "%1$d%% uploaded",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for '%1$d%% uploaded' in module LocalizationResources",
+      "placeholders": [
+        {
+          "name": "upload_percentage",
+          "type": "int",
+          "position": 1,
+          "ios_specifier": "%d",
+          "android_specifier": "%1$d",
+          "example_value": "65"
+        }
+      ],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "video_upload_notification_progress",
+            "line_number": 124
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/workmanager/VideoUploadForegroundInfoFactory.kt",
+            "native_key": "video_upload_notification_progress",
+            "line_number": 20
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.openbuttoncontentdescription",
+      "source_text": "Use this button to open %1$s project",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this button to open %1$s project' in module LocalizationResources",
+      "placeholders": [
+        {
+          "name": "project_name",
+          "type": "string",
+          "position": 1,
+          "ios_specifier": "%@",
+          "android_specifier": "%1$s",
+          "example_value": "Mobile Study"
+        }
+      ],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "openButtonContentDescription",
+            "line_number": 144
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/ProjectListAdapterNew.java",
+            "native_key": "openButtonContentDescription",
+            "line_number": 84
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.heatmapduestr",
+      "source_text": "\"Heat Map / Due: \"",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for '\"Heat Map / Due: \"' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "heatMapDueStr",
+            "line_number": 194
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "native_key": "heatMapDueStr",
+            "line_number": 344
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "native_key": "heatMapDueStr",
+            "line_number": 346
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "native_key": "heatMapDueStr",
+            "line_number": 349
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.matrixduestr",
+      "source_text": "\"Matrix / Due: \"",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for '\"Matrix / Due: \"' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "matrixDueStr",
+            "line_number": 195
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "native_key": "matrixDueStr",
+            "line_number": 354
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "native_key": "matrixDueStr",
+            "line_number": 356
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "native_key": "matrixDueStr",
+            "line_number": 359
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.strimage",
+      "source_text": "Image",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Image' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "strImage",
+            "line_number": 212
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/CustomCameraGalleryDialog.java",
+            "native_key": "strImage",
+            "line_number": 43
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/CustomCameraGalleryDialog.java",
+            "native_key": "strImage",
+            "line_number": 65
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/CustomCameraGalleryDialog.java",
+            "native_key": "strImage",
+            "line_number": 86
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/chatmessageview/views/ChatView.java",
+            "native_key": "strImage",
+            "line_number": 578
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.expandableviewcontentdesc",
+      "source_text": "Use this button to see additional information about the task and be able to click the \"Add Entry\".",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this button to see additional information about the task and be able to click the \"Add Entry\".' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "expandableViewContentDesc",
+            "line_number": 306
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "native_key": "expandableViewContentDesc",
+            "line_number": 195
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.this_is_a_text",
+      "source_text": "This is a text bar where you can type questions you have for the moderator.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This is a text bar where you can type questions you have for the moderator.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "inputTextContentDescWithoutEntry",
+            "line_number": 307
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/ProjectModeratorFragment.java",
+            "native_key": "inputTextContentDescWithoutEntry",
+            "line_number": 252
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.inputtextcontentdesc",
+      "source_text": "This is a text bar where you can type additional information about your entry to the moderator.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This is a text bar where you can type additional information about your entry to the moderator.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "inputTextContentDesc",
+            "line_number": 308
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_entry_chat.xml",
+            "native_key": "inputTextContentDesc",
+            "line_number": 310
+          },
+          {
+            "file_path": "app/src/main/res/layout/chat_view.xml",
+            "native_key": "inputTextContentDesc",
+            "line_number": 135
+          },
+          {
+            "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+            "native_key": "inputTextContentDesc",
+            "line_number": 413
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/chatmessageview/views/ChatView.java",
+            "native_key": "inputTextContentDesc",
+            "line_number": 347
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.backcontentdesc",
+      "source_text": "Use this button to go back a page.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this button to go back a page.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "backContentDesc",
+            "line_number": 310
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_entry_chat.xml",
+            "native_key": "backContentDesc",
+            "line_number": 274
+          },
+          {
+            "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+            "native_key": "backContentDesc",
+            "line_number": 31
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/custom_cam/EthosCameraActivity.kt",
+            "native_key": "backContentDesc",
+            "line_number": 66
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/workspace/WorkspaceGroupChatActivity.java",
+            "native_key": "backContentDesc",
+            "line_number": 102
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/workspace/GroupChatActivity.java",
+            "native_key": "backContentDesc",
+            "line_number": 77
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/project/ProjectActivity.java",
+            "native_key": "backContentDesc",
+            "line_number": 178
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/project/AllProjectActivity.java",
+            "native_key": "backContentDesc",
+            "line_number": 109
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/ChangePasswordActivity.java",
+            "native_key": "backContentDesc",
+            "line_number": 74
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/EntryChatActivity.java",
+            "native_key": "backContentDesc",
+            "line_number": 306
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/BaseNavigationActivity.java",
+            "native_key": "backContentDesc",
+            "line_number": 214
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/HelpActivity.java",
+            "native_key": "backContentDesc",
+            "line_number": 172
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/ForgotPasswordActivity.kt",
+            "native_key": "backContentDesc",
+            "line_number": 48
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/VerifyPasswordResetCodeActivity.kt",
+            "native_key": "backContentDesc",
+            "line_number": 53
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/ScreenRecordingInformationActivity.kt",
+            "native_key": "backContentDesc",
+            "line_number": 62
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/JoinMoreStudiesActivity.kt",
+            "native_key": "backContentDesc",
+            "line_number": 32
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/GuideWebActivity.kt",
+            "native_key": "backContentDesc",
+            "line_number": 86
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/ResetPasswordActivity.kt",
+            "native_key": "backContentDesc",
+            "line_number": 49
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/profile/ProfileActvity.java",
+            "native_key": "backContentDesc",
+            "line_number": 442
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.expandarrowcontentdesc",
+      "source_text": "Use this button to expand a task. When expanded, you will see additional information about the task and be able to click the \"Add Entry\" button.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this button to expand a task. When expanded, you will see additional information about the task and be able to click the \"Add Entry\" button.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "expandArrowContentDesc",
+            "line_number": 311
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.nonotificationcontentdesc",
+      "source_text": "The notification bell alerts you of new messages and activities added by the moderator.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'The notification bell alerts you of new messages and activities added by the moderator.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "noNotificationContentDesc",
+            "line_number": 318
+          },
+          {
+            "file_path": "app/src/main/res/layout/custom_notification_item_layout.xml",
+            "native_key": "noNotificationContentDesc",
+            "line_number": 18
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/BaseNavigationActivity.java",
+            "native_key": "noNotificationContentDesc",
+            "line_number": 874
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/BaseNavigationActivity.java",
+            "native_key": "noNotificationContentDesc",
+            "line_number": 876
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.countnotificationcontentdesc",
+      "source_text": "The notification bell lets you know of new messages and activities within your project. You currently have at least %1$d available notification.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'The notification bell lets you know of new messages and activities within your project. You currently have at least %1$d available notification.' in module LocalizationResources",
+      "placeholders": [
+        {
+          "name": "notification_count",
+          "type": "int",
+          "position": 1,
+          "ios_specifier": "%d",
+          "android_specifier": "%1$d",
+          "example_value": "3"
+        }
+      ],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "countNotificationContentDesc",
+            "line_number": 319
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/BaseNavigationActivity.java",
+            "native_key": "countNotificationContentDesc",
+            "line_number": 885
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/BaseNavigationActivity.java",
+            "native_key": "countNotificationContentDesc",
+            "line_number": 887
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.menucontentdesc",
+      "source_text": "Use this menu button to access additional project options. These options include going back to your project list, viewing or editing your profile, sending an email to technical support, accessing the platform's how to guide, or logging out of the app.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this menu button to access additional project options. These options include going back to your project list, viewing or editing your profile, sending an email to technical support, accessing the platform's how to guide, or logging out of the app.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "menuContentDesc",
+            "line_number": 320
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/BaseNavigationActivity.java",
+            "native_key": "menuContentDesc",
+            "line_number": 609
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.profileavatarcontentdesc",
+      "source_text": "A default avatar is displayed here unless you add one. If you would like to change your avatar or add a new one, click the Change Profile Photo button below.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'A default avatar is displayed here unless you add one. If you would like to change your avatar or add a new one, click the Change Profile Photo button below.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "profileAvatarContentDesc",
+            "line_number": 321
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/profile/ProfileActvity.java",
+            "native_key": "profileAvatarContentDesc",
+            "line_number": 196
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.profileimagemenucontentdesc",
+      "source_text": "A default avatar is displayed here unless you add one.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'A default avatar is displayed here unless you add one.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "profileImageMenuContentDesc",
+            "line_number": 322
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_home.xml",
+            "native_key": "profileImageMenuContentDesc",
+            "line_number": 61
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.currentpasswordcontentdesc",
+      "source_text": "This is a field where you need to enter your current password",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This is a field where you need to enter your current password' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "currentPasswordContentDesc",
+            "line_number": 323
+          },
+          {
+            "file_path": "app/src/main/res/layout/change_password_activity.xml",
+            "native_key": "currentPasswordContentDesc",
+            "line_number": 58
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.newpasswordcontentdesc",
+      "source_text": "Please enter a new password.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Please enter a new password.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "newPasswordContentDesc",
+            "line_number": 324
+          },
+          {
+            "file_path": "app/src/main/res/layout/change_password_activity.xml",
+            "native_key": "newPasswordContentDesc",
+            "line_number": 74
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.confirmpasswordcontentdesc",
+      "source_text": "Please confirm the new password you entered in the prior box.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Please confirm the new password you entered in the prior box.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "confirmPasswordContentDesc",
+            "line_number": 325
+          },
+          {
+            "file_path": "app/src/main/res/layout/change_password_activity.xml",
+            "native_key": "confirmPasswordContentDesc",
+            "line_number": 90
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.newentrycontentdesc",
+      "source_text": "This button will take you into the area where you will upload media for this particular task.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This button will take you into the area where you will upload media for this particular task.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "newEntryContentDesc",
+            "line_number": 326
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.recordbuttoncontentdesc",
+      "source_text": "Use this button to start recording your audio. Once you activate this button, you can begin to talk out loud. This button will then become a stop button which you can use to stop recording when done.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this button to start recording your audio. Once you activate this button, you can begin to talk out loud. This button will then become a stop button which you can use to stop recording when done.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "recordButtonContentDesc",
+            "line_number": 327
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_audio_recorder.xml",
+            "native_key": "recordButtonContentDesc",
+            "line_number": 97
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.playbuttoncontentdesc",
+      "source_text": "Use this button to listen to the audio you recorded. Once you activate this button, it will then become a stop button which you can use to stop listening to the audio.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this button to listen to the audio you recorded. Once you activate this button, it will then become a stop button which you can use to stop listening to the audio.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "playButtonContentDesc",
+            "line_number": 328
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_audio_recorder.xml",
+            "native_key": "playButtonContentDesc",
+            "line_number": 69
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.submitbuttoncontentdesc",
+      "source_text": "Once you record your audio, you will use this button to submit the file for this entry.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Once you record your audio, you will use this button to submit the file for this entry.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "submitButtonContentDesc",
+            "line_number": 329
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_audio_recorder.xml",
+            "native_key": "submitButtonContentDesc",
+            "line_number": 125
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.playaudiocontentdesc",
+      "source_text": "This button will allow you to listen to the audio file you recorded.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This button will allow you to listen to the audio file you recorded.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "playAudioContentDesc",
+            "line_number": 330
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_audio_playing.xml",
+            "native_key": "playAudioContentDesc",
+            "line_number": 119
+          },
+          {
+            "file_path": "app/src/main/res/layout/audio_message_layout.xml",
+            "native_key": "playAudioContentDesc",
+            "line_number": 31
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.playvideocontentdesc",
+      "source_text": "This button will allow you to play the video file you recorded.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This button will allow you to play the video file you recorded.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "playVideoContentDesc",
+            "line_number": 331
+          },
+          {
+            "file_path": "app/src/main/res/layout/message_header.xml",
+            "native_key": "playVideoContentDesc",
+            "line_number": 61
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.replybtncontentdesc",
+      "source_text": "Use this button to quote and respond to the message directly to the left in your reply.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this button to quote and respond to the message directly to the left in your reply.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "replyBtnContentDesc",
+            "line_number": 332
+          },
+          {
+            "file_path": "app/src/main/res/layout/message_view_left.xml",
+            "native_key": "replyBtnContentDesc",
+            "line_number": 87
+          },
+          {
+            "file_path": "app/src/main/res/layout/message_view_left.xml",
+            "native_key": "replyBtnContentDesc",
+            "line_number": 93
+          },
+          {
+            "file_path": "app/src/main/res/layout/message_view_right.xml",
+            "native_key": "replyBtnContentDesc",
+            "line_number": 118
+          },
+          {
+            "file_path": "app/src/main/res/layout/message_view_right.xml",
+            "native_key": "replyBtnContentDesc",
+            "line_number": 123
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.selfavatarcontentdesc",
+      "source_text": "This is your avatar",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This is your avatar' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "selfAvatarContentDesc",
+            "line_number": 333
+          },
+          {
+            "file_path": "app/src/main/res/layout/user_icon_right.xml",
+            "native_key": "selfAvatarContentDesc",
+            "line_number": 14
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.closeentrycontentdesc",
+      "source_text": "This will close the screen and your entry will be discarded.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This will close the screen and your entry will be discarded.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "discardEntryContentDesc",
+            "line_number": 335
+          },
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "closeEntryContentDesc",
+            "line_number": 339
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_audio_recorder.xml",
+            "native_key": "discardEntryContentDesc",
+            "line_number": 158
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_matrix_survey.xml",
+            "native_key": "closeEntryContentDesc",
+            "line_number": 41
+          },
+          {
+            "file_path": "app/src/main/res/layout/after_media.xml",
+            "native_key": "closeEntryContentDesc",
+            "line_number": 65
+          },
+          {
+            "file_path": "app/src/main/res/layout/survey_mcq.xml",
+            "native_key": "closeEntryContentDesc",
+            "line_number": 43
+          },
+          {
+            "file_path": "app/src/main/res/layout/survey_multiple_choice.xml",
+            "native_key": "closeEntryContentDesc",
+            "line_number": 44
+          },
+          {
+            "file_path": "app/src/main/res/layout/surveyslider.xml",
+            "native_key": "closeEntryContentDesc",
+            "line_number": 43
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.selectoptioncontentdesc",
+      "source_text": "Use this button to select this answer choice, %1$s",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this button to select this answer choice, %1$s' in module LocalizationResources",
+      "placeholders": [
+        {
+          "name": "choice_name",
+          "type": "string",
+          "position": 1,
+          "ios_specifier": "%@",
+          "android_specifier": "%1$s",
+          "example_value": "Strongly Agree"
+        }
+      ],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "selectOptionContentDesc",
+            "line_number": 336
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.sendentrycontentdesc",
+      "source_text": "Send button, use this button to submit your entry",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Send button, use this button to submit your entry' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "sendEntryContentDesc",
+            "line_number": 337
+          },
+          {
+            "file_path": "app/src/main/res/layout/survey_mcq.xml",
+            "native_key": "sendEntryContentDesc",
+            "line_number": 177
+          },
+          {
+            "file_path": "app/src/main/res/layout/survey_multiple_choice.xml",
+            "native_key": "sendEntryContentDesc",
+            "line_number": 225
+          },
+          {
+            "file_path": "app/src/main/res/layout/surveyslider.xml",
+            "native_key": "sendEntryContentDesc",
+            "line_number": 232
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.surveyinfocontentdesc",
+      "source_text": "This is an icon to designate that this task is a survey question type. Below you will find the question text and answer options to select from.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This is an icon to designate that this task is a survey question type. Below you will find the question text and answer options to select from.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "surveyInfoContentDesc",
+            "line_number": 338
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_matrix_survey.xml",
+            "native_key": "surveyInfoContentDesc",
+            "line_number": 29
+          },
+          {
+            "file_path": "app/src/main/res/layout/survey_mcq.xml",
+            "native_key": "surveyInfoContentDesc",
+            "line_number": 31
+          },
+          {
+            "file_path": "app/src/main/res/layout/survey_multiple_choice.xml",
+            "native_key": "surveyInfoContentDesc",
+            "line_number": 31
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.selectionreasoncontentdesc",
+      "source_text": "Use this text area to explain why you selected the answer or answers above.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this text area to explain why you selected the answer or answers above.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "selectionReasonContentDesc",
+            "line_number": 340
+          },
+          {
+            "file_path": "app/src/main/res/layout/survey_multiple_choice.xml",
+            "native_key": "selectionReasonContentDesc",
+            "line_number": 180
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "selectionReasonContentDesc",
+            "line_number": 136
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.enterownanswercontentdesc",
+      "source_text": "This selection allows you to enter your own answer option. Type in this text field to enter an answer option of your own choosing. If this box is selected, you will not be able to submit your entry without putting text in this field.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This selection allows you to enter your own answer option. Type in this text field to enter an answer option of your own choosing. If this box is selected, you will not be able to submit your entry without putting text in this field.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "enterOwnAnswerContentDesc",
+            "line_number": 341
+          },
+          {
+            "file_path": "app/src/main/res/layout/survey_multiple_choice.xml",
+            "native_key": "enterOwnAnswerContentDesc",
+            "line_number": 144
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.openendedcontentdesc",
+      "source_text": "Use this text area to explain why you selected that answer option.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this text area to explain why you selected that answer option.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "openEndedContentDesc",
+            "line_number": 344
+          },
+          {
+            "file_path": "app/src/main/res/layout/survey_mcq.xml",
+            "native_key": "openEndedContentDesc",
+            "line_number": 132
+          },
+          {
+            "file_path": "app/src/main/res/layout/survey_mcq.xml",
+            "native_key": "openEndedContentDesc",
+            "line_number": 156
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "openEndedContentDesc",
+            "line_number": 367
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "openEndedContentDesc",
+            "line_number": 435
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.selectedcheckboxcontentdesc",
+      "source_text": "You have %1$s selected. As a reminder, you are allowed to select multiple choices for this question type.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'You have %1$s selected. As a reminder, you are allowed to select multiple choices for this question type.' in module LocalizationResources",
+      "placeholders": [
+        {
+          "name": "choice_name",
+          "type": "string",
+          "position": 1,
+          "ios_specifier": "%@",
+          "android_specifier": "%1$s",
+          "example_value": "Option A"
+        }
+      ],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "selectedCheckboxContentDesc",
+            "line_number": 345
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "selectedCheckboxContentDesc",
+            "line_number": 138
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "selectedCheckboxContentDesc",
+            "line_number": 145
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "selectedCheckboxContentDesc",
+            "line_number": 193
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "selectedCheckboxContentDesc",
+            "line_number": 203
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "selectedCheckboxContentDesc",
+            "line_number": 245
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "selectedCheckboxContentDesc",
+            "line_number": 275
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.unselectedcheckboxcontentdesc",
+      "source_text": "Use this button to select %1$s. This particular task allows you to select multiple choices.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this button to select %1$s. This particular task allows you to select multiple choices.' in module LocalizationResources",
+      "placeholders": [
+        {
+          "name": "choice_name",
+          "type": "string",
+          "position": 1,
+          "ios_specifier": "%@",
+          "android_specifier": "%1$s",
+          "example_value": "Option A"
+        }
+      ],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "unselectedCheckboxContentDesc",
+            "line_number": 346
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "unselectedCheckboxContentDesc",
+            "line_number": 140
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "unselectedCheckboxContentDesc",
+            "line_number": 147
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "unselectedCheckboxContentDesc",
+            "line_number": 195
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "unselectedCheckboxContentDesc",
+            "line_number": 213
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "unselectedCheckboxContentDesc",
+            "line_number": 255
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "native_key": "unselectedCheckboxContentDesc",
+            "line_number": 289
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.stopplayingcontentdesc",
+      "source_text": "This will stop the preview of your audio that you recorded.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This will stop the preview of your audio that you recorded.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "stopPlayingContentDesc",
+            "line_number": 347
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.stopplayingvideocontentdesc",
+      "source_text": "This will stop the preview of this video.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This will stop the preview of this video.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "stopPlayingVideoContentDesc",
+            "line_number": 349
+          },
+          {
+            "file_path": "app/src/main/res/layout/video_player.xml",
+            "native_key": "stopPlayingVideoContentDesc",
+            "line_number": 29
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.stopplayingaudiocontentdesc",
+      "source_text": "This will stop the preview of this audio.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This will stop the preview of this audio.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "stopPlayingAudioContentDesc",
+            "line_number": 350
+          },
+          {
+            "file_path": "app/src/main/res/layout/activity_audio_playing.xml",
+            "native_key": "stopPlayingAudioContentDesc",
+            "line_number": 171
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.rangesurveycontentdesc",
+      "source_text": "Range type Survey. This task allows you to select range by sliding through the options",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Range type Survey. This task allows you to select range by sliding through the options' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "rangeSurveyContentDesc",
+            "line_number": 351
+          },
+          {
+            "file_path": "app/src/main/res/layout/surveyslider.xml",
+            "native_key": "rangeSurveyContentDesc",
+            "line_number": 30
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.chatavatarcontentdesc",
+      "source_text": "This is an avatar of the person who submitted this entry, or it could be the moderator's avatar if they sent any messages about this workspace entry.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This is an avatar of the person who submitted this entry, or it could be the moderator's avatar if they sent any messages about this workspace entry.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "chatAvatarContentDesc",
+            "line_number": 352
+          },
+          {
+            "file_path": "app/src/main/res/layout/user_icon_left.xml",
+            "native_key": "chatAvatarContentDesc",
+            "line_number": 13
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.expandworkspaceentrycontentdesc",
+      "source_text": "Use this button to expand this workspace entry. You will then see information about who submitted this entry.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this button to expand this workspace entry. You will then see information about who submitted this entry.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "expandWorkspaceEntryContentDesc",
+            "line_number": 353
+          },
+          {
+            "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+            "native_key": "expandWorkspaceEntryContentDesc",
+            "line_number": 60
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.use_this_button_to",
+      "source_text": "Use this button to go back to the workspace entry view",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Use this button to go back to the workspace entry view' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "collapseWorkspaceEntryContentDesc",
+            "line_number": 354
+          },
+          {
+            "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+            "native_key": "collapseWorkspaceEntryContentDesc",
+            "line_number": 77
+          },
+          {
+            "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+            "native_key": "collapseWorkspaceEntryContentDesc",
+            "line_number": 372
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.playvideoinstructioncontentdesc",
+      "source_text": "This button will allow you to play the video file that explains the process for screen recording.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This button will allow you to play the video file that explains the process for screen recording.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "playVideoInstructionContentDesc",
+            "line_number": 356
+          },
+          {
+            "file_path": "app/src/main/res/layout/screen_recording_info_activity.xml",
+            "native_key": "playVideoInstructionContentDesc",
+            "line_number": 77
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.playaudioworkspacecontentdesc",
+      "source_text": "This button will allow you to play the audio file that was recorded by you or another person.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'This button will allow you to play the audio file that was recorded by you or another person.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "playAudioWorkspaceContentDesc",
+            "line_number": 357
+          },
+          {
+            "file_path": "app/src/main/res/layout/workspace_entries_card.xml",
+            "native_key": "playAudioWorkspaceContentDesc",
+            "line_number": 120
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.add_your_name_and_2",
+      "source_text": "Add your name and email below to get notified about future studies. Once you click SIGN UP, you will select your preferred email client to send us this information.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Add your name and email below to get notified about future studies. Once you click SIGN UP, you will select your preferred email client to send us this information.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "add_credentials_for_future_studies",
+            "line_number": 362
+          },
+          {
+            "file_path": "app/src/main/res/layout/join_studies_layout.xml",
+            "native_key": "add_credentials_for_future_studies",
+            "line_number": 83
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.enter_full_name",
+      "source_text": "Please enter full name",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Please enter full name' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "enter_full_name",
+            "line_number": 367
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/JoinMoreStudiesActivity.kt",
+            "native_key": "enter_full_name",
+            "line_number": 65
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.enter_country_name",
+      "source_text": "Please enter country name",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Please enter country name' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "enter_country_name",
+            "line_number": 369
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/JoinMoreStudiesActivity.kt",
+            "native_key": "enter_country_name",
+            "line_number": 71
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.joinfutureprojects",
+      "source_text": "Join future paid EthOS projects",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Join future paid EthOS projects' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "joinFutureProjects",
+            "line_number": 370
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/JoinMoreStudiesActivity.kt",
+            "native_key": "joinFutureProjects",
+            "line_number": 41
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.futurestudiesinfo",
+      "source_text": "The below information will be stored to notify you for future studies:",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'The below information will be stored to notify you for future studies:' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "futureStudiesInfo",
+            "line_number": 371
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/JoinMoreStudiesActivity.kt",
+            "native_key": "futureStudiesInfo",
+            "line_number": 42
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.fullname",
+      "source_text": "\"Full Name: \"",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for '\"Full Name: \"' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "fullName",
+            "line_number": 372
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/JoinMoreStudiesActivity.kt",
+            "native_key": "fullName",
+            "line_number": 46
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.emailadd",
+      "source_text": "\"Email Address: \"",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for '\"Email Address: \"' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "emailAdd",
+            "line_number": 373
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/JoinMoreStudiesActivity.kt",
+            "native_key": "emailAdd",
+            "line_number": 48
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.countrylabel",
+      "source_text": "\"Country: \"",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for '\"Country: \"' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "countryLabel",
+            "line_number": 374
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/JoinMoreStudiesActivity.kt",
+            "native_key": "countryLabel",
+            "line_number": 50
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.video_insufficient_storage",
+      "source_text": "There isn’t enough free storage to process this video. Free some space and tap Retry.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'There isn’t enough free storage to process this video. Free some space and tap Retry.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/values/strings.xml",
+            "native_key": "video_insufficient_storage",
+            "line_number": 482
+          },
+          {
+            "file_path": "app/src/main/java/com/pcg/chatmessageview/views/ChatView.java",
+            "native_key": "video_insufficient_storage",
+            "line_number": 306
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.max_file_reached",
+      "source_text": "File size max has been reached.",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'File size max has been reached.' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "hbrecorder/src/main/res/values/values.xml",
+            "native_key": "max_file_reached",
+            "line_number": 4
+          },
+          {
+            "file_path": "hbrecorder/src/main/java/com/hbisoft/hbrecorder/ScreenRecordService.java",
+            "native_key": "max_file_reached",
+            "line_number": 316
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "localizationresources.txt.drag_down_to_stop",
+      "source_text": "Drag down to stop the recording",
+      "module": "LocalizationResources",
+      "description": "Approved localization key for 'Drag down to stop the recording' in module LocalizationResources",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "hbrecorder/src/main/res/values/values.xml",
+            "native_key": "stop_recording_notification_message",
+            "line_number": 5
+          },
+          {
+            "file_path": "hbrecorder/src/main/java/com/hbisoft/hbrecorder/ScreenRecordService.java",
+            "native_key": "stop_recording_notification_message",
+            "line_number": 215
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "mediacapture.btn.dummy_button",
+      "source_text": "@dummy_button",
+      "module": "MediaCapture",
+      "description": "Approved localization key for '@dummy_button' in module MediaCapture",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/layout/activity_video_player.xml",
+            "native_key": "dummy_button",
+            "line_number": 56
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "projectmanagement.btn.goto_my_tasks",
+      "source_text": "Goto my Tasks",
+      "module": "ProjectManagement",
+      "description": "Approved localization key for 'Goto my Tasks' in module ProjectManagement",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/layout/content_project_details.xml",
+            "native_key": null,
+            "line_number": 25
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "chat.lbl.user_name",
+      "source_text": "User Name",
+      "module": "Chat",
+      "description": "Approved localization key for 'User Name' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/layout/reply_layout.xml",
+            "native_key": null,
+            "line_number": 24
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "tasks.lbl.take_a_video_of",
+      "source_text": "Take a video of your monitor",
+      "module": "Tasks",
+      "description": "Approved localization key for 'Take a video of your monitor' in module Tasks",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/layout/tasks.xml",
+            "native_key": null,
+            "line_number": 66
+          },
+          {
+            "file_path": "app/src/main/res/layout/updated_tasks.xml",
+            "native_key": null,
+            "line_number": 35
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "tasks.lbl.number_of_entries_3",
+      "source_text": "Number of Entries :3",
+      "module": "Tasks",
+      "description": "Approved localization key for 'Number of Entries :3' in module Tasks",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/layout/tasks.xml",
+            "native_key": null,
+            "line_number": 90
+          },
+          {
+            "file_path": "app/src/main/res/layout/updated_tasks.xml",
+            "native_key": null,
+            "line_number": 47
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "tasks.title.title",
+      "source_text": "Title",
+      "module": "Tasks",
+      "description": "Approved localization key for 'Title' in module Tasks",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/layout/workspace_entries_card.xml",
+            "native_key": null,
+            "line_number": 54
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.contact_us",
+      "source_text": "Contact Us",
+      "module": "Navigation",
+      "description": "Approved localization key for 'Contact Us' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/menu/activity_home_drawer.xml",
+            "native_key": null,
+            "line_number": 27
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "navigation.menu.menu",
+      "source_text": "Menu",
+      "module": "Navigation",
+      "description": "Approved localization key for 'Menu' in module Navigation",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/res/menu/task_menu.xml",
+            "native_key": null,
+            "line_number": 6
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "screenrecording.btn.stop_recording",
+      "source_text": "STOP RECORDING",
+      "module": "ScreenRecording",
+      "description": "Approved localization key for 'STOP RECORDING' in module ScreenRecording",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "hbrecorder/src/main/java/com/hbisoft/hbrecorder/ScreenRecordService.java",
+            "native_key": null,
+            "line_number": 195
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "chat.lbl.this_message_has_been_2",
+      "source_text": "This message has been deleted",
+      "module": "Chat",
+      "description": "Approved localization key for 'This message has been deleted' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/chatmessageview/util/ChatMessageUtils.java",
+            "native_key": null,
+            "line_number": 523
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "chat.error.failed_to_load_group",
+      "source_text": "Failed to load group chats",
+      "module": "Chat",
+      "description": "Approved localization key for 'Failed to load group chats' in module Chat",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/workspace/GroupChatHomeFragment.java",
+            "native_key": null,
+            "line_number": 99
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "core.dialog_msg.exc",
+      "source_text": "exc :",
+      "module": "Core",
+      "description": "Approved localization key for 'exc :' in module Core",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/SplashScreenNew.java",
+            "native_key": null,
+            "line_number": 199
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "authentication.error.invalid_email_address",
+      "source_text": "Invalid Email Address",
+      "module": "Authentication",
+      "description": "Approved localization key for 'Invalid Email Address' in module Authentication",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/LoginActivity.java",
+            "native_key": null,
+            "line_number": 184
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "authentication.dialog_msg.please_enter_the_email",
+      "source_text": "Please Enter the Email Address",
+      "module": "Authentication",
+      "description": "Approved localization key for 'Please Enter the Email Address' in module Authentication",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/LoginActivity.java",
+            "native_key": null,
+            "line_number": 187
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "core.lbl.not_mentioned",
+      "source_text": "not mentioned",
+      "module": "Core",
+      "description": "Approved localization key for 'not mentioned' in module Core",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/notification/NotificationAdapter.java",
+            "native_key": null,
+            "line_number": 137
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "core.lbl.select_capture_image",
+      "source_text": "select_capture_image",
+      "module": "Core",
+      "description": "Approved localization key for 'select_capture_image' in module Core",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/utils/FileUtils1.java",
+            "native_key": "select_capture_image",
+            "line_number": 87
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "core.title.permission_denied",
+      "source_text": "Permission denied",
+      "module": "Core",
+      "description": "Approved localization key for 'Permission denied' in module Core",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/utils/EthosAuthenticationUtils.java",
+            "native_key": null,
+            "line_number": 110
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "core.dialog_msg.dimen",
+      "source_text": "dimen:",
+      "module": "Core",
+      "description": "Approved localization key for 'dimen:' in module Core",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/utils/ImageUtils.java",
+            "native_key": null,
+            "line_number": 311
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "tasks.lbl.select_none_of_the",
+      "source_text": "Select none of the above",
+      "module": "Tasks",
+      "description": "Approved localization key for 'Select none of the above' in module Tasks",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/models/Task.java",
+            "native_key": null,
+            "line_number": 107
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "tasks.lbl.other_than_above_kindly",
+      "source_text": "Other than above (Kindly specify)",
+      "module": "Tasks",
+      "description": "Approved localization key for 'Other than above (Kindly specify)' in module Tasks",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/models/Task.java",
+            "native_key": null,
+            "line_number": 112
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "tasks.error.you_need_to_specify",
+      "source_text": "You need to specify reason for this selection",
+      "module": "Tasks",
+      "description": "Approved localization key for 'You need to specify reason for this selection' in module Tasks",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [],
+        "android": [
+          {
+            "file_path": "app/src/main/java/com/pcg/ethos/models/Task.java",
+            "native_key": null,
+            "line_number": 117
+          }
+        ]
+      }
+    },
+    {
+      "semantic_key": "auth.policy.privacy_policy",
+      "source_text": "Privacy Policy",
+      "module": "Authentication",
+      "description": "Approved localization key for 'Privacy Policy' link substring in module Authentication",
+      "placeholders": [],
+      "human_translation": null,
+      "status": "PENDING_TRANSLATION",
+      "source_references": {
+        "ios": [
+          {
+            "file_path": "en.lproj/Localizable.strings",
+            "native_key": "Privacy Policy",
+            "line_number": 510
+          },
+          {
+            "file_path": "EthOS/ViewController/Login/LoginViewController.swift",
+            "native_key": "Privacy Policy",
+            "line_number": 77
+          }
+        ],
+        "android": []
+      }
+    }
+  ]
+}

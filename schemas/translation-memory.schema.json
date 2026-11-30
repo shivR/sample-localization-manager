@@ -1,0 +1,151 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ethos.pcg.com/schemas/translation-memory.schema.json",
+  "title": "EthOS Localization Translation Memory Schema",
+  "description": "Defines contextual translation memory segments for reusing approved translations under strict semantic matching",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "description",
+    "generated_at",
+    "total_segments",
+    "reuse_policy",
+    "segments"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": ["1.0.0"]
+    },
+    "description": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "total_segments": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "reuse_policy": {
+      "type": "object",
+      "required": [
+        "require_semantic_context_match",
+        "require_source_hash_match",
+        "allow_cross_domain_reuse"
+      ],
+      "properties": {
+        "require_semantic_context_match": {
+          "type": "boolean",
+          "enum": [true],
+          "description": "Must be true: prevents automatic reuse based solely on matching English text"
+        },
+        "require_source_hash_match": {
+          "type": "boolean",
+          "default": true
+        },
+        "allow_cross_domain_reuse": {
+          "type": "boolean",
+          "default": false
+        },
+        "min_confidence_threshold": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "default": 1.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/TMSegment"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "TMSegment": {
+      "type": "object",
+      "required": [
+        "segment_id",
+        "source_text",
+        "source_hash",
+        "semantic_context",
+        "associated_keys",
+        "translations"
+      ],
+      "properties": {
+        "segment_id": {
+          "type": "string",
+          "pattern": "^tm-[a-z0-9_-]+$"
+        },
+        "source_text": {
+          "type": "string"
+        },
+        "source_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{64}$"
+        },
+        "semantic_context": {
+          "type": "string",
+          "description": "Functional domain or UI context (e.g. Chat, Authentication, Common.Actions)"
+        },
+        "associated_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+(\\.[a-z0-9_]+)+$"
+          }
+        },
+        "placeholders": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "translations": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/definitions/TMTranslationEntry"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "TMTranslationEntry": {
+      "type": "object",
+      "required": [
+        "locale",
+        "translated_text",
+        "status"
+      ],
+      "properties": {
+        "locale": {
+          "type": "string",
+          "pattern": "^[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?$"
+        },
+        "translated_text": {
+          "type": ["string", "null"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["APPROVED", "REVIEWED", "DRAFT", "PENDING"]
+        },
+        "quality_score": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "approved_by": {
+          "type": ["string", "null"]
+        },
+        "verified_at": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

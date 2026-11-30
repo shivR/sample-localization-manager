@@ -1,0 +1,2738 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Segregated catalog of researcher-authored study content, survey templates, moderator messages, and tour guides",
+  "generated_at": "2026-11-06T22:45:00Z",
+  "master_catalog_hash": "26da2a657d1cdf991a7a36cdebae35daf7a66a253e24126df1542889d4f0a495",
+  "total_records": 80,
+  "records": {
+    "survey.scale.happy": {
+      "semantic_key": "survey.scale.happy",
+      "module": "Survey",
+      "default_text": "Happy",
+      "source_hash": "725accb5a8e46d19bc3f3a7636d0860a85470fa450be7f0f6a8c7572756765fd",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved shared semantic key for 'Happy' in module Survey",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-main-l261-xpa-6j-mui-text-1114e621",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 261,
+            "native_key": "xPA-6J-mUi.text",
+            "usage": "label_text",
+            "source_text": "Happy",
+            "source_type": "strings_resource"
+          }
+        ],
+        "android": [
+          {
+            "reference_id": "android-surveyslider-l204-happy-fab45cc1",
+            "file_path": "app/src/main/res/layout/surveyslider.xml",
+            "line_number": 204,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "Happy",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.hint.enter_another_option": {
+      "semantic_key": "surveys.hint.enter_another_option",
+      "module": "Surveys",
+      "default_text": "Enter another option",
+      "source_hash": "13ae85353b3fbc89d0719ed12873458048a1e31762f3debd0db894c5093abff0",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Enter another option' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-matrixdata-l15-enter-another-option-fa334346",
+            "file_path": "EthOS/Model/MatrixData.swift",
+            "line_number": 15,
+            "native_key": "Enter another option",
+            "usage": "field_placeholder",
+            "source_text": "Enter another option",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": [
+          {
+            "reference_id": "android-matrixquestion-l30-enter-another-option-9d195b65",
+            "file_path": "app/src/main/res/layout/matrix_question.xml",
+            "line_number": 30,
+            "native_key": null,
+            "usage": "field_placeholder",
+            "source_text": "Enter another option",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.matrix_question": {
+      "semantic_key": "surveys.lbl.matrix_question",
+      "module": "Surveys",
+      "default_text": "Matrix Question",
+      "source_hash": "4fbd851fed316b2771b940f876d176ebdcbaa6cc5d923be1e03e3be145f7929a",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Matrix Question' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-matrixviewcontroller-l34-matrix-question-6d1787c0",
+            "file_path": "EthOS/ViewController/Matrix/MatrixViewController.swift",
+            "line_number": 34,
+            "native_key": "Matrix Question",
+            "usage": "ui_text",
+            "source_text": "Matrix Question",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-tasklistviewmodel-l126-matrix-question-b07ca631",
+            "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+            "line_number": 126,
+            "native_key": "Matrix Question",
+            "usage": "ui_text",
+            "source_text": "Matrix Question",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": [
+          {
+            "reference_id": "android-activitymatrixs-l27-matrix-question-59cd6a1a",
+            "file_path": "app/src/main/res/layout/activity_matrix_survey.xml",
+            "line_number": 27,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "Matrix Question",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "navigation.lbl.answerexplanation": {
+      "semantic_key": "navigation.lbl.answerexplanation",
+      "module": "Navigation",
+      "default_text": "Please explain why you selected this answer.",
+      "source_hash": "da45952e90a172f1b8e3c64711d4cfa428b86dd121788d7775c32499ee8c9ab8",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Please explain why you selected this answer.' in module Navigation",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l311-please-explain-why-you-se-8592d82e",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 311,
+            "native_key": "Please explain why you selected this answer.",
+            "usage": "resource_entry",
+            "source_text": "Please explain why you selected this answer.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-ilocalizable_en-l181-please-explain-why-you-se-b17f2045",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 181,
+            "native_key": "Please explain why you selected this answer.",
+            "usage": "resource_entry",
+            "source_text": "Please explain why you selected this answer.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-main-l108-rgj-qt-pb7-text-5ea18f34",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 108,
+            "native_key": "RGj-Qt-PB7.text",
+            "usage": "label_text",
+            "source_text": "Please explain why you selected this answer.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-constants-l703-please-explain-why-you-se-1f86e128",
+            "file_path": "EthOS/Utilities/Constants/Constants.swift",
+            "line_number": 703,
+            "native_key": "Please explain why you selected this answer.",
+            "usage": "error_message",
+            "source_text": "Please explain why you selected this answer.",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": [
+          {
+            "reference_id": "android-strings-l99-answerexplanation-7bc7224d",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 99,
+            "native_key": "answerExplanation",
+            "usage": "resource_entry",
+            "source_text": "Please explain why you selected this answer.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-surveymcq-l131-answerexplanation-14ae3d36",
+            "file_path": "app/src/main/res/layout/survey_mcq.xml",
+            "line_number": 131,
+            "native_key": "answerExplanation",
+            "usage": "label_text",
+            "source_text": "Please explain why you selected this answer.",
+            "source_type": "xml_layout"
+          },
+          {
+            "reference_id": "android-surveymultiplec-l179-answerexplanation-d09c958e",
+            "file_path": "app/src/main/res/layout/survey_multiple_choice.xml",
+            "line_number": 179,
+            "native_key": "answerExplanation",
+            "usage": "label_text",
+            "source_text": "Please explain why you selected this answer.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "navigation.lbl.selectanswer": {
+      "semantic_key": "navigation.lbl.selectanswer",
+      "module": "Navigation",
+      "default_text": "Please select one answer.",
+      "source_hash": "32dc986e496e59fa9ab6aea10dd121bf48fa447087aed629a8a58fd5f385d444",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Please select one answer.' in module Navigation",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l320-please-select-one-answer-659ba74f",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 320,
+            "native_key": "Please select one answer.",
+            "usage": "resource_entry",
+            "source_text": "Please select one answer.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-ilocalizable_en-l178-please-select-one-answer-ac160b3f",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 178,
+            "native_key": "Please select one answer.",
+            "usage": "resource_entry",
+            "source_text": "Please select one answer.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-main-l138-yub-ns-fao-text-66f376df",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 138,
+            "native_key": "YUb-nS-FaO.text",
+            "usage": "label_text",
+            "source_text": "Please select one answer.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-constants-l697-please-select-one-answer-7dea3454",
+            "file_path": "EthOS/Utilities/Constants/Constants.swift",
+            "line_number": 697,
+            "native_key": "Please select one answer.",
+            "usage": "ui_text",
+            "source_text": "Please select one answer.",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-constants-l702-please-select-one-answer-0bd821ae",
+            "file_path": "EthOS/Utilities/Constants/Constants.swift",
+            "line_number": 702,
+            "native_key": "Please select one answer.",
+            "usage": "error_message",
+            "source_text": "Please select one answer.",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": [
+          {
+            "reference_id": "android-strings-l98-selectanswer-73b5f581",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 98,
+            "native_key": "selectAnswer",
+            "usage": "resource_entry",
+            "source_text": "Please select one answer.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-surveymcq-l93-selectanswer-87b07262",
+            "file_path": "app/src/main/res/layout/survey_mcq.xml",
+            "line_number": 93,
+            "native_key": "selectAnswer",
+            "usage": "label_text",
+            "source_text": "Please select one answer.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "chat.alert_title.projectpausedmessage": {
+      "semantic_key": "chat.alert_title.projectpausedmessage",
+      "module": "Chat",
+      "default_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+      "source_hash": "7358bdd4605aa7358f0360caef4c28168c02be2e3d25e1dc5c43a3cb85b707d2",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.' in module Chat",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l383-the-moderator-has-paused-6281daa1",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 383,
+            "native_key": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "usage": "resource_entry",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-ilocalizable_en-l58-the-moderator-has-paused-d40d6033",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 58,
+            "native_key": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "usage": "resource_entry",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-chatviewcontroller-l809-the-moderator-has-paused-a7dbb880",
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "line_number": 809,
+            "native_key": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "usage": "alert_title",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-moderatorchatviewcontroller-l1003-the-moderator-has-paused-19875ffd",
+            "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewController.swift",
+            "line_number": 1003,
+            "native_key": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "usage": "alert_title",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-projectdetailviewcontroller-l166-the-moderator-has-paused-b5b8782d",
+            "file_path": "EthOS/ViewController/Project Detail/ProjectDetailViewController.swift",
+            "line_number": 166,
+            "native_key": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "usage": "alert_title",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-tasklistmultisurveyviewmodel-l54-the-moderator-has-paused-b2f6b2eb",
+            "file_path": "EthOS/ViewController/Task List View/TaskListMultiSurveyViewModel.swift",
+            "line_number": 54,
+            "native_key": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "usage": "alert_message",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-tasklistviewmodel-l274-the-moderator-has-paused-6fee418a",
+            "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+            "line_number": 274,
+            "native_key": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "usage": "alert_message",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-tasklistviewmodel-l357-the-moderator-has-paused-809586d1",
+            "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+            "line_number": 357,
+            "native_key": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "usage": "alert_message",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": [
+          {
+            "reference_id": "android-strings-l179-projectpausedmessage-06c9a8ec",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 179,
+            "native_key": "projectPausedMessage",
+            "usage": "resource_entry",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityentrych-l364-projectpausedmessage-5af857b4",
+            "file_path": "app/src/main/res/layout/activity_entry_chat.xml",
+            "line_number": 364,
+            "native_key": "projectPausedMessage",
+            "usage": "label_text",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "xml_layout"
+          },
+          {
+            "reference_id": "android-activitymoderat-l37-projectpausedmessage-0226c2c3",
+            "file_path": "app/src/main/res/layout/activity_moderator_chat.xml",
+            "line_number": 37,
+            "native_key": "projectPausedMessage",
+            "usage": "label_text",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "xml_layout"
+          },
+          {
+            "reference_id": "android-projecthomelayo-l121-projectpausedmessage-505c6e63",
+            "file_path": "app/src/main/res/layout/project_home_layout.xml",
+            "line_number": 121,
+            "native_key": "projectPausedMessage",
+            "usage": "label_text",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "xml_layout"
+          },
+          {
+            "reference_id": "android-entrychatactivi-l751-projectpausedmessage-4ccddbfc",
+            "file_path": "app/src/main/java/com/pcg/ethos/EntryChatActivity.java",
+            "line_number": 751,
+            "native_key": "projectPausedMessage",
+            "usage": "status_label",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-projecthomefrag-l179-projectpausedmessage-a6d6781d",
+            "file_path": "app/src/main/java/com/pcg/ethos/ProjectHomeFragment.kt",
+            "line_number": 179,
+            "native_key": "projectPausedMessage",
+            "usage": "ui_text",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "kotlin_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l84-projectpausedmessage-3c3a44d0",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 84,
+            "native_key": "projectPausedMessage",
+            "usage": "ui_text",
+            "source_text": "The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.",
+            "source_type": "java_source"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.ratingexplanation": {
+      "semantic_key": "surveys.lbl.ratingexplanation",
+      "module": "Surveys",
+      "default_text": "Why did you give that rating?",
+      "source_hash": "322c1a712f1cdde15c42df16edc96e0342964253bae85bb88f5c47a1531c3cce",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Why did you give that rating?' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l437-why-did-you-give-that-rat-70d933a3",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 437,
+            "native_key": "Why did you give that rating?",
+            "usage": "resource_entry",
+            "source_text": "Why did you give that rating?",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-ilocalizable_en-l175-why-did-you-give-that-rat-3541f686",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 175,
+            "native_key": "Why did you give that rating?",
+            "usage": "resource_entry",
+            "source_text": "Why did you give that rating?",
+            "source_type": "strings_resource"
+          }
+        ],
+        "android": [
+          {
+            "reference_id": "android-strings-l101-ratingexplanation-472b1cb1",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 101,
+            "native_key": "ratingExplanation",
+            "usage": "resource_entry",
+            "source_text": "Why did you give that rating?",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-surveyslider-l159-ratingexplanation-40d7af2b",
+            "file_path": "app/src/main/res/layout/surveyslider.xml",
+            "line_number": 159,
+            "native_key": "ratingExplanation",
+            "usage": "label_text",
+            "source_text": "Why did you give that rating?",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.hi_i_ll_be": {
+      "semantic_key": "localizationresources.txt.hi_i_ll_be",
+      "module": "LocalizationResources",
+      "default_text": "Hi! I'll be your moderator for this study. Feel free to reach out to me here if you have any questions. You can get started by clicking 'My Tasks'.",
+      "source_hash": "f35e7768436b92952b6f8a508f252604cf92e4ad1164ea0163bce1875771706f",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Hi! I'll be your moderator for this study. Feel free to reach out to me here if you have any questions. You can get started by clicking 'My Tasks'.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l164-hi-i-ll-be-your-moderator-b12ef1cc",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 164,
+            "native_key": "Hi! I'll be your moderator for this study. Feel free to reach out to me here if you have any questions. You can get started by clicking 'My Tasks'.",
+            "usage": "resource_entry",
+            "source_text": "Hi! I'll be your moderator for this study. Feel free to reach out to me here if you have any questions. You can get started by clicking 'My Tasks'.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-ilocalizable_en-l22-hi-i-ll-be-your-moderator-91f02e03",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 22,
+            "native_key": "Hi! I'll be your moderator for this study. Feel free to reach out to me here if you have any questions. You can get started by clicking 'My Tasks'.",
+            "usage": "resource_entry",
+            "source_text": "Hi! I'll be your moderator for this study. Feel free to reach out to me here if you have any questions. You can get started by clicking 'My Tasks'.",
+            "source_type": "strings_resource"
+          }
+        ],
+        "android": []
+      }
+    },
+    "localizationresources.txt.join_study_participant_information": {
+      "semantic_key": "localizationresources.txt.join_study_participant_information",
+      "module": "LocalizationResources",
+      "default_text": "Join Study Participant Information",
+      "source_hash": "1f7f580415d1f24660273c6443483df64692f3bdbf8cecbb41d9f95e2e566630",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Join Study Participant Information' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l188-join-study-participant-in-6ed6a2be",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 188,
+            "native_key": "Join Study Participant Information",
+            "usage": "resource_entry",
+            "source_text": "Join Study Participant Information",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-joinstudiesviewcontroller-l160-join-study-participant-in-ff9a3f48",
+            "file_path": "EthOS/ViewController/JoinStudy/JoinStudiesViewController.swift",
+            "line_number": 160,
+            "native_key": "Join Study Participant Information",
+            "usage": "ui_text",
+            "source_text": "Join Study Participant Information",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": []
+      }
+    },
+    "localizationresources.txt.please_describe_and_explain": {
+      "semantic_key": "localizationresources.txt.please_describe_and_explain",
+      "module": "LocalizationResources",
+      "default_text": "Please describe and explain your entry before adding any tags.",
+      "source_hash": "69d1c2bdbbc8946cb6da8285335296450fb938d84ebcce9421d870626f913622",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Please describe and explain your entry before adding any tags.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l293-please-describe-and-expla-c6e6b709",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 293,
+            "native_key": "Please describe and explain your entry before adding any tags.",
+            "usage": "resource_entry",
+            "source_text": "Please describe and explain your entry before adding any tags.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-ilocalizable_en-l114-please-describe-and-expla-9c050f6b",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 114,
+            "native_key": "Please describe and explain your entry before adding any tags.",
+            "usage": "resource_entry",
+            "source_text": "Please describe and explain your entry before adding any tags.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-taskinputviewmodel-l343-please-describe-and-expla-c4b7775f",
+            "file_path": "EthOS/ViewController/Task Input View/TaskInputViewModel.swift",
+            "line_number": 343,
+            "native_key": "Please describe and explain your entry before adding any tags.",
+            "usage": "ui_text",
+            "source_text": "Please describe and explain your entry before adding any tags.",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": []
+      }
+    },
+    "localizationresources.txt.range_survey": {
+      "semantic_key": "localizationresources.txt.range_survey",
+      "module": "LocalizationResources",
+      "default_text": "Range Survey",
+      "source_hash": "f89c0cafa0b36548ff6e3aff70c21e22676786aafb43aab40334dcc50368c1bd",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Range Survey' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l332-range-survey-89f15f79",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 332,
+            "native_key": "Range Survey",
+            "usage": "resource_entry",
+            "source_text": "Range Survey",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-ilocalizable_en-l143-range-survey-bdc8e5c3",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 143,
+            "native_key": "Range Survey",
+            "usage": "resource_entry",
+            "source_text": "Range Survey",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-tasklistviewmodel-l109-range-survey-d5fbfb98",
+            "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+            "line_number": 109,
+            "native_key": "Range Survey",
+            "usage": "ui_text",
+            "source_text": "Range Survey",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": []
+      }
+    },
+    "localizationresources.txt.single_choice_question": {
+      "semantic_key": "localizationresources.txt.single_choice_question",
+      "module": "LocalizationResources",
+      "default_text": "Single Choice Question",
+      "source_hash": "737917b6fcf4827e953bd32a13a661bc7236fd0f859422fa4b861779434c9924",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Single Choice Question' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l344-single-choice-question-05210234",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 344,
+            "native_key": "Single Choice Question",
+            "usage": "resource_entry",
+            "source_text": "Single Choice Question",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-ilocalizable_en-l146-single-choice-question-8bf28c88",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 146,
+            "native_key": "Single Choice Question",
+            "usage": "resource_entry",
+            "source_text": "Single Choice Question",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-tasklistviewmodel-l112-single-choice-question-98c081aa",
+            "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+            "line_number": 112,
+            "native_key": "Single Choice Question",
+            "usage": "ui_text",
+            "source_text": "Single Choice Question",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": []
+      }
+    },
+    "localizationresources.txt.you_must_select_a": {
+      "semantic_key": "localizationresources.txt.you_must_select_a",
+      "module": "LocalizationResources",
+      "default_text": "You must select a single choice answer to complete this task.",
+      "source_hash": "f26fc3d34f15489b1ab1b99077a82ea1155cf69de44d2537081225d5dc7e9008",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'You must select a single choice answer to complete this task.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l470-you-must-select-a-single-c0815309",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 470,
+            "native_key": "You must select a single choice answer to complete this task.",
+            "usage": "resource_entry",
+            "source_text": "You must select a single choice answer to complete this task.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-ilocalizable_en-l193-you-must-select-a-single-2c6db5d5",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 193,
+            "native_key": "You must select a single choice answer to complete this task.",
+            "usage": "resource_entry",
+            "source_text": "You must select a single choice answer to complete this task.",
+            "source_type": "strings_resource"
+          }
+        ],
+        "android": []
+      }
+    },
+    "localizationresources.txt.multiple_choice_question": {
+      "semantic_key": "localizationresources.txt.multiple_choice_question",
+      "module": "LocalizationResources",
+      "default_text": "Multiple Choice Question",
+      "source_hash": "33606690de7f059cd9ea96813d75a460dc11badb346bbdd1326fe4f67fc61334",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Multiple Choice Question' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-ilocalizable_en-l225-multiple-choice-question-91d58edc",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 225,
+            "native_key": "Multiple Choice Question",
+            "usage": "resource_entry",
+            "source_text": "Multiple Choice Question",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-tasklistviewmodel-l115-multiple-choice-question-2496d55b",
+            "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+            "line_number": 115,
+            "native_key": "Multiple Choice Question",
+            "usage": "ui_text",
+            "source_text": "Multiple Choice Question",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": []
+      }
+    },
+    "localizationresources.txt.reccordingbody1text": {
+      "semantic_key": "localizationresources.txt.reccordingbody1text",
+      "module": "LocalizationResources",
+      "default_text": "While recording, speak loudly and clearly to explain your thoughts. To begin recording, Tap \"Start Recording\" at the bottom of this page (you may have to scroll down to see it).",
+      "source_hash": "ee48cf0edd7e12756837d3fb1bceca70c342adbd001410caa51318b20810e9f1",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'While recording, speak loudly and clearly to explain your thoughts. To begin recording, Tap \"Start Recording\" at the bottom of this page (you may have to scroll down to see it).' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-ilocalizable_en-l231-reccordingbody1text-83e2a7da",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 231,
+            "native_key": "reccordingBody1Text",
+            "usage": "resource_entry",
+            "source_text": "While recording, speak loudly and clearly to explain your thoughts.  To begin recording, Tap \"Start Recording\" at the bottom of this page (you may have to scroll down to see it).",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-recordinginstructionsviewcontroller-l77-reccordingbody1text-0286fb20",
+            "file_path": "EthOS/ViewController/Screen Recording/RecordingInstructionsViewController.swift",
+            "line_number": 77,
+            "native_key": "reccordingBody1Text",
+            "usage": "ui_text",
+            "source_text": "While recording, speak loudly and clearly to explain your thoughts.  To begin recording, Tap \"Start Recording\" at the bottom of this page (you may have to scroll down to see it).",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": []
+      }
+    },
+    "localizationresources.txt.reccordingbody3text": {
+      "semantic_key": "localizationresources.txt.reccordingbody3text",
+      "module": "LocalizationResources",
+      "default_text": "Once you are done Screen Recording, click the red bar on the top left. Then come back into EthOS. When you return, you will be asked to provide a brief description of your screen recording before you can start uploading the file.",
+      "source_hash": "90f1da91ce5e46a3eda3c8b0f732b74b5d2f1a746d8f68160250cefa6fe8a2c2",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Once you are done Screen Recording, click the red bar on the top left. Then come back into EthOS. When you return, you will be asked to provide a brief description of your screen recording before you can start uploading the file.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-ilocalizable_en-l233-reccordingbody3text-97f27921",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 233,
+            "native_key": "reccordingBody3Text",
+            "usage": "resource_entry",
+            "source_text": "Once you are done Screen Recording, click the red bar on the top left.  Then come back into EthOS.  When you return, you will be asked to provide a brief description of your screen recording before you can start uploading the file.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-recordinginstructionsviewcontroller-l79-reccordingbody3text-5fe57cc8",
+            "file_path": "EthOS/ViewController/Screen Recording/RecordingInstructionsViewController.swift",
+            "line_number": 79,
+            "native_key": "reccordingBody3Text",
+            "usage": "loading_status",
+            "source_text": "Once you are done Screen Recording, click the red bar on the top left.  Then come back into EthOS.  When you return, you will be asked to provide a brief description of your screen recording before you can start uploading the file.",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": []
+      }
+    },
+    "localizationresources.txt.notodotasksmessage": {
+      "semantic_key": "localizationresources.txt.notodotasksmessage",
+      "module": "LocalizationResources",
+      "default_text": "You’ve completed all tasks assigned by the moderator. Be sure to check the bell icon for any follow‑up questions or additional instructions.",
+      "source_hash": "4ddd41796382e2b098808b73cc338b77f42cbed87cded5a9dccaed859f4b87b1",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'You’ve completed all tasks assigned by the moderator. Be sure to check the bell icon for any follow‑up questions or additional instructions.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-ilocalizable_en-l293-notodotasksmessage-ee20f8f2",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 293,
+            "native_key": "NoTODOTasksMessage",
+            "usage": "resource_entry",
+            "source_text": "You’ve completed all tasks assigned by the moderator. Be sure to check the bell icon for any follow‑up questions or additional instructions.",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-tasklistviewmodel-l37-notodotasksmessage-1fe6399c",
+            "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+            "line_number": 37,
+            "native_key": "NoTODOTasksMessage",
+            "usage": "ui_text",
+            "source_text": "You’ve completed all tasks assigned by the moderator. Be sure to check the bell icon for any follow‑up questions or additional instructions.",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": []
+      }
+    },
+    "navigation.lbl.siamack_salary": {
+      "semantic_key": "navigation.lbl.siamack_salary",
+      "module": "Navigation",
+      "default_text": "Siamack Salary",
+      "source_hash": "03efe8b774731232d1cf23d7e9f4586507f4a6f59c74b9d147c6c2dc4e4083cb",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Siamack Salary' in module Navigation",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-main-l9-1lp-4b-qxu-text-d24e255e",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 9,
+            "native_key": "1lp-4b-qxu.text",
+            "usage": "label_text",
+            "source_text": "Siamack Salary",
+            "source_type": "strings_resource"
+          }
+        ],
+        "android": []
+      }
+    },
+    "navigation.lbl.the_food_project": {
+      "semantic_key": "navigation.lbl.the_food_project",
+      "module": "Navigation",
+      "default_text": "The Food Project",
+      "source_hash": "45cc4d99fd6c4f02fc6aad2140cc25ea36e81c80fdedc2454188ae92b51db26c",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'The Food Project' in module Navigation",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-main-l21-34q-ih-lcg-text-b94e537f",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 21,
+            "native_key": "34Q-Ih-Lcg.text",
+            "usage": "label_text",
+            "source_text": "The Food Project",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-main-l162-bam-dr-xmn-text-b3810df1",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 162,
+            "native_key": "baM-dR-Xmn.text",
+            "usage": "label_text",
+            "source_text": "The Food Project",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-main-l213-h3k-0m-e20-text-93514a32",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 213,
+            "native_key": "h3K-0m-E20.text",
+            "usage": "label_text",
+            "source_text": "The Food Project",
+            "source_type": "strings_resource"
+          }
+        ],
+        "android": []
+      }
+    },
+    "navigation.lbl.photo_video_audio_due": {
+      "semantic_key": "navigation.lbl.photo_video_audio_due",
+      "module": "Navigation",
+      "default_text": "Photo / Video / Audio / Due : 12/24/2018",
+      "source_hash": "5cb86e04e8672219e2276145f8d8fd81f51d321839eea687bacfc90a3128cdfc",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Photo / Video / Audio / Due : 12/24/2018' in module Navigation",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-main-l45-cx9-1q-pdr-text-cf331380",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 45,
+            "native_key": "CX9-1Q-PdR.text",
+            "usage": "label_text",
+            "source_text": "Photo / Video / Audio / Due : 12/24/2018",
+            "source_type": "strings_resource"
+          }
+        ],
+        "android": []
+      }
+    },
+    "navigation.lbl.project_owner_siamack": {
+      "semantic_key": "navigation.lbl.project_owner_siamack",
+      "module": "Navigation",
+      "default_text": "Project Owner: Siamack",
+      "source_hash": "db0596922fa2f7e109d9ebfc09800de61dad20fb76f58edb810541a1b1d71b44",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Project Owner: Siamack' in module Navigation",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-main-l192-fiy-9p-wv7-text-9f07454f",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 192,
+            "native_key": "fIY-9p-WV7.text",
+            "usage": "label_text",
+            "source_text": "Project Owner: Siamack",
+            "source_type": "strings_resource"
+          }
+        ],
+        "android": []
+      }
+    },
+    "navigation.lbl.it_will_uncover_how": {
+      "semantic_key": "navigation.lbl.it_will_uncover_how",
+      "module": "Navigation",
+      "default_text": "It will uncover how families & couples behave at mealtimes..",
+      "source_hash": "14b92ffc5bb8ca7d28951b81b56f19ceb5f5f062998f8544024f0761ccdfad65",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'It will uncover how families & couples behave at mealtimes..' in module Navigation",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-main-l228-ncq-r0-jvb-text-90838aff",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 228,
+            "native_key": "nCQ-R0-jVb.text",
+            "usage": "label_text",
+            "source_text": "It will uncover how families & couples behave at mealtimes..",
+            "source_type": "strings_resource"
+          }
+        ],
+        "android": []
+      }
+    },
+    "navigation.lbl.the_food_projectthe_food": {
+      "semantic_key": "navigation.lbl.the_food_projectthe_food",
+      "module": "Navigation",
+      "default_text": "The Food ProjectThe Food ProjectThe Food ProjectThe Food ProjectThe Food Project",
+      "source_hash": "d9cd6ffe2e43e78a2cf614ebea49df9ca06f2572f67eb98deb12bcb9bacf81cc",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'The Food ProjectThe Food ProjectThe Food ProjectThe Food ProjectThe Food Project' in module Navigation",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-main-l267-zmr-6y-hjz-text-c328f720",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 267,
+            "native_key": "zmR-6y-HJZ.text",
+            "usage": "label_text",
+            "source_text": "The Food ProjectThe Food ProjectThe Food ProjectThe Food ProjectThe Food Project",
+            "source_type": "strings_resource"
+          }
+        ],
+        "android": []
+      }
+    },
+    "tasks.lbl.multiple_choice_questions_due": {
+      "semantic_key": "tasks.lbl.multiple_choice_questions_due",
+      "module": "Tasks",
+      "default_text": "Multiple Choice Questions / Due: No time limit",
+      "source_hash": "e8ee758e422858fd025cb6f2dd59569285d79f83f1028d1c6e18a5eec204c052",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Multiple Choice Questions / Due: No time limit' in module Tasks",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-tasktableviewcell-l36-multiple-choice-questions-f9f4ca42",
+            "file_path": "EthOS/ViewController/Task List View/Cell/TaskTableViewCell.xib",
+            "line_number": 36,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "Multiple Choice Questions / Due: No time limit",
+            "source_type": "xib_resource"
+          }
+        ],
+        "android": []
+      }
+    },
+    "chat.dialog_msg.hi_i_ll_be": {
+      "semantic_key": "chat.dialog_msg.hi_i_ll_be",
+      "module": "Chat",
+      "default_text": "Hi! I’ll be your moderator for this study. Contact me here if you have a question related to the project (a deadline, a particular task, etc.). You can get started by clicking “My Tasks’. If you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.",
+      "source_hash": "ad73e3d1c0bfa85695a321e0671b1f5adcb6a6e057f530dda60adfcccc53b8b5",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Hi! I’ll be your moderator for this study. Contact me here if you have a question related to the project (a deadline, a particular task, etc.). You can get started by clicking “My Tasks’. If you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.' in module Chat",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-moderatorchatviewmodel-l879-hi-i-ll-be-your-moderator-8088cfc6",
+            "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewModel.swift",
+            "line_number": 879,
+            "native_key": null,
+            "usage": "dialog_message",
+            "source_text": "Hi! I’ll be your moderator for this study. Contact me here if you have a question related to the project (a deadline, a particular task, etc.). You can get started by clicking “My Tasks’. \n\nIf you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.",
+            "source_type": "swift_hardcoded"
+          }
+        ],
+        "android": []
+      }
+    },
+    "surveys.error.please_enter_another_option": {
+      "semantic_key": "surveys.error.please_enter_another_option",
+      "module": "Surveys",
+      "default_text": "Please enter another option",
+      "source_hash": "c17be4b4325b472f2c1a50db53914d39af08f41b716f722e18034f826d9145d9",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Please enter another option' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-matrixsurveyviewmodel-l77-please-enter-another-opti-10c4f5af",
+            "file_path": "EthOS/ViewController/Matrix/MatrixSurveyViewModel.swift",
+            "line_number": 77,
+            "native_key": "Please enter another option",
+            "usage": "error_message",
+            "source_text": "Please enter another option",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": []
+      }
+    },
+    "surveys.error.please_select_answers_for": {
+      "semantic_key": "surveys.error.please_select_answers_for",
+      "module": "Surveys",
+      "default_text": "Please select answers for all options",
+      "source_hash": "a5197b3ea8085f567bd8147b2af40482c09bf20c1c37784b756b5901c7200c1c",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Please select answers for all options' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-matrixsurveyviewmodel-l83-please-select-answers-for-e7647edc",
+            "file_path": "EthOS/ViewController/Matrix/MatrixSurveyViewModel.swift",
+            "line_number": 83,
+            "native_key": "Please select answers for all options",
+            "usage": "error_message",
+            "source_text": "Please select answers for all options",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": []
+      }
+    },
+    "tasks.title.survey_questions": {
+      "semantic_key": "tasks.title.survey_questions",
+      "module": "Tasks",
+      "default_text": "Survey Questions",
+      "source_hash": "a8df4030805d2494a6603d4ca5cda6821d57771e738c9cdabd4e45177f5469f5",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Survey Questions' in module Tasks",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-tasklistmultisurveyviewmodel-l11-survey-questions-6fe10f62",
+            "file_path": "EthOS/ViewController/Task List View/TaskListMultiSurveyViewModel.swift",
+            "line_number": 11,
+            "native_key": null,
+            "usage": "screen_title",
+            "source_text": "Survey Questions",
+            "source_type": "swift_hardcoded"
+          }
+        ],
+        "android": []
+      }
+    },
+    "tasks.lbl.multi_step_survey": {
+      "semantic_key": "tasks.lbl.multi_step_survey",
+      "module": "Tasks",
+      "default_text": "Multi Step Survey",
+      "source_hash": "d51c90985b2f4eebdcef343483d57c9780f358719eb50dd0f954443a4979b8b1",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Multi Step Survey' in module Tasks",
+      "placeholders": [],
+      "references": {
+        "ios": [
+          {
+            "reference_id": "ios-tasklistviewmodel-l118-multi-step-survey-0b12dfe3",
+            "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+            "line_number": 118,
+            "native_key": "Multi Step Survey",
+            "usage": "ui_text",
+            "source_text": "Multi Step Survey",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": []
+      }
+    },
+    "localizationresources.txt.matrixsurvey": {
+      "semantic_key": "localizationresources.txt.matrixsurvey",
+      "module": "LocalizationResources",
+      "default_text": "Matrix Survey",
+      "source_hash": "b0842a424492fce35cb0564ad26b466818faec06281a282d5a25d6e36bd4e531",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Matrix Survey' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l50-matrixsurvey-0a71f246",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 50,
+            "native_key": "MatrixSurvey",
+            "usage": "resource_entry",
+            "source_text": "Matrix Survey",
+            "source_type": "android_resource"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.describeentry": {
+      "semantic_key": "localizationresources.txt.describeentry",
+      "module": "LocalizationResources",
+      "default_text": "Please describe and explain your entry before adding any tags",
+      "source_hash": "1cb0302789144f126f0edc7900b82649cafa743a2e78b68d053eed2490983b94",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Please describe and explain your entry before adding any tags' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l117-describeentry-c4395a4b",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 117,
+            "native_key": "describeEntry",
+            "usage": "resource_entry",
+            "source_text": "Please describe and explain your entry before adding any tags",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-aftermedia-l94-describeentry-29cb2eb9",
+            "file_path": "app/src/main/res/layout/after_media.xml",
+            "line_number": 94,
+            "native_key": "describeEntry",
+            "usage": "field_placeholder",
+            "source_text": "Please describe and explain your entry before adding any tags",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.singlechoiceduestr": {
+      "semantic_key": "localizationresources.txt.singlechoiceduestr",
+      "module": "LocalizationResources",
+      "default_text": "\"Single Choice Question / Due: \"",
+      "source_hash": "3b7ba286fe748cbb2e5e7b1be274615a8554c5632bf661c64d434bcc175defbd",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '\"Single Choice Question / Due: \"' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l189-singlechoiceduestr-8671f396",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 189,
+            "native_key": "singleChoiceDueStr",
+            "usage": "resource_entry",
+            "source_text": "\"Single Choice Question / Due: \"",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l243-singlechoiceduestr-2ae1c8fc",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 243,
+            "native_key": "singleChoiceDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Single Choice Question / Due: \"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l245-singlechoiceduestr-dc736f0f",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 245,
+            "native_key": "singleChoiceDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Single Choice Question / Due: \"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l248-singlechoiceduestr-2519924b",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 248,
+            "native_key": "singleChoiceDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Single Choice Question / Due: \"",
+            "source_type": "java_source"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.multiplechoiceduestr": {
+      "semantic_key": "localizationresources.txt.multiplechoiceduestr",
+      "module": "LocalizationResources",
+      "default_text": "\"Multiple Choice Question / Due: \"",
+      "source_hash": "30e8fdb9964e5054ea260ccf2b2a59ff1f093aa5ed718757aec093a0a68e7863",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '\"Multiple Choice Question / Due: \"' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l190-multiplechoiceduestr-63f1cf38",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 190,
+            "native_key": "multipleChoiceDueStr",
+            "usage": "resource_entry",
+            "source_text": "\"Multiple Choice Question / Due: \"",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l232-multiplechoiceduestr-dc3d9c8d",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 232,
+            "native_key": "multipleChoiceDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Multiple Choice Question / Due: \"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l234-multiplechoiceduestr-97b54d66",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 234,
+            "native_key": "multipleChoiceDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Multiple Choice Question / Due: \"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l237-multiplechoiceduestr-61fd6272",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 237,
+            "native_key": "multipleChoiceDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Multiple Choice Question / Due: \"",
+            "source_type": "java_source"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.rangesurveyduestr": {
+      "semantic_key": "localizationresources.txt.rangesurveyduestr",
+      "module": "LocalizationResources",
+      "default_text": "\"Range Survey / Due: \"",
+      "source_hash": "515f753c8f63a07b6377590738d1995d4254caca7d33a8f4da0a5795d3387baf",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '\"Range Survey / Due: \"' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l191-rangesurveyduestr-b97264e6",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 191,
+            "native_key": "rangeSurveyDueStr",
+            "usage": "resource_entry",
+            "source_text": "\"Range Survey / Due: \"",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l254-rangesurveyduestr-c7980fa3",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 254,
+            "native_key": "rangeSurveyDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Range Survey / Due: \"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l256-rangesurveyduestr-3a300d3b",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 256,
+            "native_key": "rangeSurveyDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Range Survey / Due: \"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l259-rangesurveyduestr-6096bc4a",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 259,
+            "native_key": "rangeSurveyDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Range Survey / Due: \"",
+            "source_type": "java_source"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.screenrecordingduestr": {
+      "semantic_key": "localizationresources.txt.screenrecordingduestr",
+      "module": "LocalizationResources",
+      "default_text": "\"Screen Recording / Due: \"",
+      "source_hash": "e643d375fc4ca8ba99cae111287ab6b49ca55a76e675e17c725dece22aaead14",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '\"Screen Recording / Due: \"' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l192-screenrecordingduestr-ac137d7e",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 192,
+            "native_key": "screenRecordingDueStr",
+            "usage": "resource_entry",
+            "source_text": "\"Screen Recording / Due: \"",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l314-screenrecordingduestr-8fa53181",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 314,
+            "native_key": "screenRecordingDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Screen Recording / Due: \"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l316-screenrecordingduestr-57af7a62",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 316,
+            "native_key": "screenRecordingDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Screen Recording / Due: \"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l319-screenrecordingduestr-80134f17",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 319,
+            "native_key": "screenRecordingDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Screen Recording / Due: \"",
+            "source_type": "java_source"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.desktopscreenrecordingduestr": {
+      "semantic_key": "localizationresources.txt.desktopscreenrecordingduestr",
+      "module": "LocalizationResources",
+      "default_text": "\"Desktop Screen Recording / Due: \"",
+      "source_hash": "4c6c7b7aa225da1547c5b471d3b1b02257ca170693ee71ded44ef931961288d3",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '\"Desktop Screen Recording / Due: \"' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l193-desktopscreenrecordingdue-d397c7ee",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 193,
+            "native_key": "desktopScreenRecordingDueStr",
+            "usage": "resource_entry",
+            "source_text": "\"Desktop Screen Recording / Due: \"",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l334-desktopscreenrecordingdue-65cbc59a",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 334,
+            "native_key": "desktopScreenRecordingDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Desktop Screen Recording / Due: \"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l336-desktopscreenrecordingdue-aaa86d8c",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 336,
+            "native_key": "desktopScreenRecordingDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Desktop Screen Recording / Due: \"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l339-desktopscreenrecordingdue-999fc903",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 339,
+            "native_key": "desktopScreenRecordingDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Desktop Screen Recording / Due: \"",
+            "source_type": "java_source"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.multistepduestr": {
+      "semantic_key": "localizationresources.txt.multistepduestr",
+      "module": "LocalizationResources",
+      "default_text": "\"Multi Step Survey / Due: \"",
+      "source_hash": "7a24011650aaedb919c90d98e1312d31c4a5a384e8a51a18e7dfc68a38842fd4",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '\"Multi Step Survey / Due: \"' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l200-multistepduestr-0aaca7f8",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 200,
+            "native_key": "multiStepDueStr",
+            "usage": "resource_entry",
+            "source_text": "\"Multi Step Survey / Due: \"",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l324-multistepduestr-6e94dd79",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 324,
+            "native_key": "multiStepDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Multi Step Survey / Due: \"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l326-multistepduestr-612837ab",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 326,
+            "native_key": "multiStepDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Multi Step Survey / Due: \"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l329-multistepduestr-04fa825b",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 329,
+            "native_key": "multiStepDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Multi Step Survey / Due: \"",
+            "source_type": "java_source"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.multistepsurvey": {
+      "semantic_key": "localizationresources.txt.multistepsurvey",
+      "module": "LocalizationResources",
+      "default_text": "\"Multi Step Survey\"",
+      "source_hash": "c3c4a6006a1510ad4f10965076c5891a94d638c99a419d949cd05e0384436b8f",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '\"Multi Step Survey\"' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l201-multistepsurvey-394f0a08",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 201,
+            "native_key": "multiStepSurvey",
+            "usage": "resource_entry",
+            "source_text": "\"Multi Step Survey\"",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activitymultisu-l72-multistepsurvey-54e20cac",
+            "file_path": "app/src/main/res/layout/activity_multi_survey.xml",
+            "line_number": 72,
+            "native_key": "multiStepSurvey",
+            "usage": "label_text",
+            "source_text": "\"Multi Step Survey\"",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.allmediaduestr": {
+      "semantic_key": "localizationresources.txt.allmediaduestr",
+      "module": "LocalizationResources",
+      "default_text": "\"Picture / Audio / Video / Text / Screen Recording / Due: \"",
+      "source_hash": "7e432c742b47c87f2ba511fdb61e8942f43bb02ef1d0101f79e760c7fedd197f",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '\"Picture / Audio / Video / Text / Screen Recording / Due: \"' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l202-allmediaduestr-93345c0c",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 202,
+            "native_key": "allMediaDueStr",
+            "usage": "resource_entry",
+            "source_text": "\"Picture / Audio / Video / Text / Screen Recording / Due: \"",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l368-allmediaduestr-1412dfb0",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 368,
+            "native_key": "allMediaDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Picture / Audio / Video / Text / Screen Recording / Due: \"",
+            "source_type": "java_source"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.allmediaappdesktopprojectduestr": {
+      "semantic_key": "localizationresources.txt.allmediaappdesktopprojectduestr",
+      "module": "LocalizationResources",
+      "default_text": "\"Picture / Audio / Video / Text / Screen Recording / Desktop Screen Recording / Due: \"",
+      "source_hash": "f75366983f03b112f2bde31f9f4b41f45e64a6958790e1e6839d536bd738f7c1",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '\"Picture / Audio / Video / Text / Screen Recording / Desktop Screen Recording / Due: \"' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l203-allmediaappdesktopproject-71b59f12",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 203,
+            "native_key": "allMediaAppDesktopProjectDueStr",
+            "usage": "resource_entry",
+            "source_text": "\"Picture / Audio / Video / Text / Screen Recording / Desktop Screen Recording / Due: \"",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-newtasksadapter-l366-allmediaappdesktopproject-0ae0d749",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+            "line_number": 366,
+            "native_key": "allMediaAppDesktopProjectDueStr",
+            "usage": "ui_text",
+            "source_text": "\"Picture / Audio / Video / Text / Screen Recording / Desktop Screen Recording / Due: \"",
+            "source_type": "java_source"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.moderator_msg": {
+      "semantic_key": "localizationresources.txt.moderator_msg",
+      "module": "LocalizationResources",
+      "default_text": "\"Hi! I'll be your moderator for this study. Contact me here if you have a question related to the project (a deadline, a particular task, etc.). You can get started by clicking 'My Tasks'.<br/><br/>If you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.\"",
+      "source_hash": "26a05d8f9250268058e7ac7c48f52c6d67332b12b5c648b0e84f9dbd49e8aef3",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '\"Hi! I'll be your moderator for this study. Contact me here if you have a question related to the project (a deadline, a particular task, etc.). You can get started by clicking 'My Tasks'.<br/><br/>If you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.\"' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l237-moderator-msg-93e628fc",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 237,
+            "native_key": "moderator_msg",
+            "usage": "resource_entry",
+            "source_text": "\"Hi! I'll be your moderator for this study. Contact me here if you have a question related to the project (a deadline, a particular task, etc.). You can get started by clicking 'My Tasks'.<br/><br/>If you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.\"",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-moderatordefaul-l45-moderator-msg-b892de1b",
+            "file_path": "app/src/main/res/layout/moderator_default_msg.xml",
+            "line_number": 45,
+            "native_key": "moderator_msg",
+            "usage": "label_text",
+            "source_text": "\"Hi! I'll be your moderator for this study. Contact me here if you have a question related to the project (a deadline, a particular task, etc.). You can get started by clicking 'My Tasks'.<br/><br/>If you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.\"",
+            "source_type": "xml_layout"
+          },
+          {
+            "reference_id": "android-chatmessageutil-l499-moderator-msg-83568cde",
+            "file_path": "app/src/main/java/com/pcg/chatmessageview/util/ChatMessageUtils.java",
+            "line_number": 499,
+            "native_key": "moderator_msg",
+            "usage": "ui_text",
+            "source_text": "\"Hi! I'll be your moderator for this study. Contact me here if you have a question related to the project (a deadline, a particular task, etc.). You can get started by clicking 'My Tasks'.<br/><br/>If you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.\"",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-projectmoderato-l217-moderator-msg-f5a8208b",
+            "file_path": "app/src/main/java/com/pcg/ethos/ProjectModeratorFragment.java",
+            "line_number": 217,
+            "native_key": "moderator_msg",
+            "usage": "ui_text",
+            "source_text": "\"Hi! I'll be your moderator for this study. Contact me here if you have a question related to the project (a deadline, a particular task, etc.). You can get started by clicking 'My Tasks'.<br/><br/>If you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.\"",
+            "source_type": "java_source"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide1": {
+      "semantic_key": "localizationresources.txt.guide1",
+      "module": "LocalizationResources",
+      "default_text": "1. Click 'Open' to enter a project.",
+      "source_hash": "865796f9047321e1c2d8afb50205c57c5565104b357786b631a9f34d0221e4a3",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '1. Click 'Open' to enter a project.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l250-guide1-af62315c",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 250,
+            "native_key": "guide1",
+            "usage": "resource_entry",
+            "source_text": "1. Click 'Open' to enter a project.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l39-guide1-c074be46",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 39,
+            "native_key": "guide1",
+            "usage": "label_text",
+            "source_text": "1. Click 'Open' to enter a project.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide2": {
+      "semantic_key": "localizationresources.txt.guide2",
+      "module": "LocalizationResources",
+      "default_text": "2. Add a profile picture by clicking the humburger drop down in the upper right corner of your screen, then choose 'Profile' or tap the picture.",
+      "source_hash": "beb66b1d19516540175a7c0e36af431b669b5556233f2576eb88436f464cbb8f",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '2. Add a profile picture by clicking the humburger drop down in the upper right corner of your screen, then choose 'Profile' or tap the picture.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l251-guide2-97d6c9dc",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 251,
+            "native_key": "guide2",
+            "usage": "resource_entry",
+            "source_text": "2. Add a profile picture by clicking the humburger drop down in the upper right corner of your screen, then choose 'Profile' or tap the picture.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l58-guide2-c66e36ef",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 58,
+            "native_key": "guide2",
+            "usage": "label_text",
+            "source_text": "2. Add a profile picture by clicking the humburger drop down in the upper right corner of your screen, then choose 'Profile' or tap the picture.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide3": {
+      "semantic_key": "localizationresources.txt.guide3",
+      "module": "LocalizationResources",
+      "default_text": "3. Read the entire project description, it will contain all of the information you need to complete the project successfully.",
+      "source_hash": "d25f0db98dd64df5e34ab220a9a5904ade4d1c8a323e80ada7e1866a34571fd6",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '3. Read the entire project description, it will contain all of the information you need to complete the project successfully.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l252-guide3-a704f85d",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 252,
+            "native_key": "guide3",
+            "usage": "resource_entry",
+            "source_text": "3. Read the entire project description, it will contain all of the information you need to complete the project successfully.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l97-guide3-2db198fc",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 97,
+            "native_key": "guide3",
+            "usage": "label_text",
+            "source_text": "3. Read the entire project description, it will contain all of the information you need to complete the project successfully.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide4": {
+      "semantic_key": "localizationresources.txt.guide4",
+      "module": "LocalizationResources",
+      "default_text": "4. Click the 'My Tasks' icon on the bottom of your screen to view the tasks that have been assigned to you by the moderator.",
+      "source_hash": "f16077e8c0ba3a35a31bd254ce7cc71fc2d8af90278ca07345c1db1b6b36ed27",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '4. Click the 'My Tasks' icon on the bottom of your screen to view the tasks that have been assigned to you by the moderator.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l253-guide4-9423d5f9",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 253,
+            "native_key": "guide4",
+            "usage": "resource_entry",
+            "source_text": "4. Click the 'My Tasks' icon on the bottom of your screen to view the tasks that have been assigned to you by the moderator.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l117-guide4-8d813b98",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 117,
+            "native_key": "guide4",
+            "usage": "label_text",
+            "source_text": "4. Click the 'My Tasks' icon on the bottom of your screen to view the tasks that have been assigned to you by the moderator.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide5": {
+      "semantic_key": "localizationresources.txt.guide5",
+      "module": "LocalizationResources",
+      "default_text": "5. Click the down arrow to the right of a task to view the instructions and due date.",
+      "source_hash": "e5510458e9eb26255034ca12f3b51a5d918a7f8d181c27731c462a30ab46a185",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '5. Click the down arrow to the right of a task to view the instructions and due date.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l254-guide5-005639fb",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 254,
+            "native_key": "guide5",
+            "usage": "resource_entry",
+            "source_text": "5. Click the down arrow to the right of a task to view the instructions and due date.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l137-guide5-bf3f4978",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 137,
+            "native_key": "guide5",
+            "usage": "label_text",
+            "source_text": "5. Click the down arrow to the right of a task to view the instructions and due date.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide6": {
+      "semantic_key": "localizationresources.txt.guide6",
+      "module": "LocalizationResources",
+      "default_text": "6. Select 'New Entry' to enter a task. You can re-enter the task at any time by clicking 'New Entry' again. You may need to re-enter a task to respond to moderator questions or to submit additional entries.",
+      "source_hash": "272a114f7d91e99a73a8bed8abf93af4e40121ca54bec4ce3488499ed26cf7f8",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '6. Select 'New Entry' to enter a task. You can re-enter the task at any time by clicking 'New Entry' again. You may need to re-enter a task to respond to moderator questions or to submit additional entries.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l255-guide6-c875132c",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 255,
+            "native_key": "guide6",
+            "usage": "resource_entry",
+            "source_text": "6. Select 'New Entry' to enter a task. You can re-enter the task at any time by clicking 'New Entry' again. You may need to re-enter a task to respond to moderator questions or to submit additional entries.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l156-guide6-947f4940",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 156,
+            "native_key": "guide6",
+            "usage": "label_text",
+            "source_text": "6. Select 'New Entry' to enter a task. You can re-enter the task at any time by clicking 'New Entry' again. You may need to re-enter a task to respond to moderator questions or to submit additional entries.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide7": {
+      "semantic_key": "localizationresources.txt.guide7",
+      "module": "LocalizationResources",
+      "default_text": "7. A blue line indicates that you completed a task. You can also view how many entries have been submitted to a task.",
+      "source_hash": "d45c8e8d18b9217ae3a556537058a499e6b7d61b0c40d1a189ab2feed44fcebf",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '7. A blue line indicates that you completed a task. You can also view how many entries have been submitted to a task.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l256-guide7-a62296a5",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 256,
+            "native_key": "guide7",
+            "usage": "resource_entry",
+            "source_text": "7. A blue line indicates that you completed a task. You can also view how many entries have been submitted to a task.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l175-guide7-df3d2123",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 175,
+            "native_key": "guide7",
+            "usage": "label_text",
+            "source_text": "7. A blue line indicates that you completed a task. You can also view how many entries have been submitted to a task.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide8": {
+      "semantic_key": "localizationresources.txt.guide8",
+      "module": "LocalizationResources",
+      "default_text": "8. Click the + on the bottom of the screen to add a Video, Photo, Open Ended Text, or Audio entry.",
+      "source_hash": "b06db8275cf631c23fdb7333e3d52fa90aa220ad0def4e9845f547306f056876",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '8. Click the + on the bottom of the screen to add a Video, Photo, Open Ended Text, or Audio entry.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l257-guide8-28ea4327",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 257,
+            "native_key": "guide8",
+            "usage": "resource_entry",
+            "source_text": "8. Click the + on the bottom of the screen to add a Video, Photo, Open Ended Text, or Audio entry.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l195-guide8-b897c8a0",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 195,
+            "native_key": "guide8",
+            "usage": "label_text",
+            "source_text": "8. Click the + on the bottom of the screen to add a Video, Photo, Open Ended Text, or Audio entry.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide9": {
+      "semantic_key": "localizationresources.txt.guide9",
+      "module": "LocalizationResources",
+      "default_text": "9. Select whether you would like to add a Video, Photo, Open Ended Text, or Audio entry. Some tasks may only provide one option.",
+      "source_hash": "90cc4e1d966c2fd43925f90db721ef53758280d2bd0a3ae36101d4f411e728fd",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '9. Select whether you would like to add a Video, Photo, Open Ended Text, or Audio entry. Some tasks may only provide one option.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l258-guide9-28372a50",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 258,
+            "native_key": "guide9",
+            "usage": "resource_entry",
+            "source_text": "9. Select whether you would like to add a Video, Photo, Open Ended Text, or Audio entry. Some tasks may only provide one option.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l214-guide9-ee65bc13",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 214,
+            "native_key": "guide9",
+            "usage": "label_text",
+            "source_text": "9. Select whether you would like to add a Video, Photo, Open Ended Text, or Audio entry. Some tasks may only provide one option.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide10": {
+      "semantic_key": "localizationresources.txt.guide10",
+      "module": "LocalizationResources",
+      "default_text": "10. Video files can be large and may take a little while to upload, so please stay on the page until the process is completed.",
+      "source_hash": "574fddebc3b54a539e801e3fa963a522173855b6f0a53814e3b60eebc3ed89dd",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '10. Video files can be large and may take a little while to upload, so please stay on the page until the process is completed.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l259-guide10-e586cd0f",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 259,
+            "native_key": "guide10",
+            "usage": "resource_entry",
+            "source_text": "10. Video files can be large and may take a little while to upload, so please stay on the page until the process is completed.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l232-guide10-e674ed2d",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 232,
+            "native_key": "guide10",
+            "usage": "label_text",
+            "source_text": "10. Video files can be large and may take a little while to upload, so please stay on the page until the process is completed.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide11": {
+      "semantic_key": "localizationresources.txt.guide11",
+      "module": "LocalizationResources",
+      "default_text": "11. Add a description to explain your entry and enter or select a tag from the list. You can add your own tags by using a # in the description (ex. #black) or you can tap on a blue tag to add it to your description.",
+      "source_hash": "2815c8c95b5b4321f8ab8171c2980723c0040832d1a07fd41a033195c86c0675",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '11. Add a description to explain your entry and enter or select a tag from the list. You can add your own tags by using a # in the description (ex. #black) or you can tap on a blue tag to add it to your description.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l260-guide11-bb2ad1e2",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 260,
+            "native_key": "guide11",
+            "usage": "resource_entry",
+            "source_text": "11. Add a description to explain your entry and enter or select a tag from the list. You can add your own tags by using a # in the description (ex. #black) or you can tap on a blue tag to add it to your description.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l251-guide11-8887cd0b",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 251,
+            "native_key": "guide11",
+            "usage": "label_text",
+            "source_text": "11. Add a description to explain your entry and enter or select a tag from the list. You can add your own tags by using a # in the description (ex. #black) or you can tap on a blue tag to add it to your description.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide12": {
+      "semantic_key": "localizationresources.txt.guide12",
+      "module": "LocalizationResources",
+      "default_text": "12. If one of your files doesn't upload correctly, you can retrieve it from your phone's storage and add it to the entry again by selecting 'Choose from gallery'. All picture and video files that you take through the app are saved to your phone's internal storage in a folder called EthOS. On most phones, you will be able to see the file right after you select 'Choose from gallery'. If you don't see the media file you are looking for, you may need to take some additional steps. 1) Tap the three dots on the top right of your phone 2) Select 'Show internal storage' 3) Click the hamburger icon in the top left and select your phone's name (eg. Galaxy S10) 4) Navigate to the EthOS folder and locate your file",
+      "source_hash": "9bdd064f22cb756dbb99505d93b486348bb03048d60b71f93f7c416c3a4b1178",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '12. If one of your files doesn't upload correctly, you can retrieve it from your phone's storage and add it to the entry again by selecting 'Choose from gallery'. All picture and video files that you take through the app are saved to your phone's internal storage in a folder called EthOS. On most phones, you will be able to see the file right after you select 'Choose from gallery'. If you don't see the media file you are looking for, you may need to take some additional steps. 1) Tap the three dots on the top right of your phone 2) Select 'Show internal storage' 3) Click the hamburger icon in the top left and select your phone's name (eg. Galaxy S10) 4) Navigate to the EthOS folder and locate your file' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l261-guide12-04435f96",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 261,
+            "native_key": "guide12",
+            "usage": "resource_entry",
+            "source_text": "12. If one of your files doesn't upload correctly, you can retrieve it from your phone's storage and add it to the entry again by selecting 'Choose from gallery'. All picture and video files that you take through the app are saved to your phone's internal storage in a folder called EthOS. On most phones, you will be able to see the file right after you select 'Choose from gallery'. If you don't see the media file you are looking for, you may need to take some additional steps.\n\n1) Tap the three dots on the top right of your phone\n2) Select 'Show internal storage'\n3) Click the hamburger icon in the top left and select your phone's name (eg. Galaxy S10)\n4) Navigate to the EthOS folder and locate your file",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l270-guide12-cf956a84",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 270,
+            "native_key": "guide12",
+            "usage": "label_text",
+            "source_text": "12. If one of your files doesn't upload correctly, you can retrieve it from your phone's storage and add it to the entry again by selecting 'Choose from gallery'. All picture and video files that you take through the app are saved to your phone's internal storage in a folder called EthOS. On most phones, you will be able to see the file right after you select 'Choose from gallery'. If you don't see the media file you are looking for, you may need to take some additional steps.\n\n1) Tap the three dots on the top right of your phone\n2) Select 'Show internal storage'\n3) Click the hamburger icon in the top left and select your phone's name (eg. Galaxy S10)\n4) Navigate to the EthOS folder and locate your file",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide13": {
+      "semantic_key": "localizationresources.txt.guide13",
+      "module": "LocalizationResources",
+      "default_text": "13. After sending an entry you can chat with your moderator, they may have a few follow-up questions for you.",
+      "source_hash": "638ea3b222603ae4af7784b7061e69c22f2b5582a1c75220c873313176fb4ac9",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '13. After sending an entry you can chat with your moderator, they may have a few follow-up questions for you.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l262-guide13-a1fa739c",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 262,
+            "native_key": "guide13",
+            "usage": "resource_entry",
+            "source_text": "13. After sending an entry you can chat with your moderator, they may have a few follow-up questions for you.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l281-guide13-6c362165",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 281,
+            "native_key": "guide13",
+            "usage": "label_text",
+            "source_text": "13. After sending an entry you can chat with your moderator, they may have a few follow-up questions for you.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide14": {
+      "semantic_key": "localizationresources.txt.guide14",
+      "module": "LocalizationResources",
+      "default_text": "14. Use the moderator icon to contact your moderator. Feel free to reach out to them with questions if you run into any issues.",
+      "source_hash": "c571c2421ba5eca78d5b52d66215255ab1bbc807e6ee1f78e2db5fa554fb04fc",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '14. Use the moderator icon to contact your moderator. Feel free to reach out to them with questions if you run into any issues.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l263-guide14-d66bf5c5",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 263,
+            "native_key": "guide14",
+            "usage": "resource_entry",
+            "source_text": "14. Use the moderator icon to contact your moderator. Feel free to reach out to them with questions if you run into any issues.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l301-guide14-b4b25847",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 301,
+            "native_key": "guide14",
+            "usage": "label_text",
+            "source_text": "14. Use the moderator icon to contact your moderator. Feel free to reach out to them with questions if you run into any issues.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide15": {
+      "semantic_key": "localizationresources.txt.guide15",
+      "module": "LocalizationResources",
+      "default_text": "15. You will receive alerts to the 'Notifications' icon when you have new tasks, new messages from the moderator, or get added to a workspace.",
+      "source_hash": "7051662fbb2b6a9b93866cd92cfc29f049ad2960a556db23ce929a8eb79c7a4a",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '15. You will receive alerts to the 'Notifications' icon when you have new tasks, new messages from the moderator, or get added to a workspace.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l264-guide15-82ede835",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 264,
+            "native_key": "guide15",
+            "usage": "resource_entry",
+            "source_text": "15. You will receive alerts to the 'Notifications' icon when you have new tasks, new messages from the moderator, or get added to a workspace.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l337-guide15-f6f76b50",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 337,
+            "native_key": "guide15",
+            "usage": "label_text",
+            "source_text": "15. You will receive alerts to the 'Notifications' icon when you have new tasks, new messages from the moderator, or get added to a workspace.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide16": {
+      "semantic_key": "localizationresources.txt.guide16",
+      "module": "LocalizationResources",
+      "default_text": "16. Workspaces are break out sessions with a smaller group of participants. You may or may not be asked to join a workspace. When you join a workspace you can view and comment on other participants' entries.",
+      "source_hash": "f53d31aec34d6c33513d1a7aa4ce99d55e5217341a6a3bb2e6b6820952d9cc0d",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '16. Workspaces are break out sessions with a smaller group of participants. You may or may not be asked to join a workspace. When you join a workspace you can view and comment on other participants' entries.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l265-guide16-31aee6c0",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 265,
+            "native_key": "guide16",
+            "usage": "resource_entry",
+            "source_text": "16. Workspaces are break out sessions with a smaller group of participants. You may or may not be asked to join a workspace. When you join a workspace you can view and comment on other participants' entries.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l356-guide16-e05a7cf2",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 356,
+            "native_key": "guide16",
+            "usage": "label_text",
+            "source_text": "16. Workspaces are break out sessions with a smaller group of participants. You may or may not be asked to join a workspace. When you join a workspace you can view and comment on other participants' entries.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide17": {
+      "semantic_key": "localizationresources.txt.guide17",
+      "module": "LocalizationResources",
+      "default_text": "17. There are two main areas to Workspaces. 'View Entries' and 'Group Chat'.",
+      "source_hash": "afa9281fbf1581fb2a52c2142778c883c3838272e88ac435a396eec9cec1bb27",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '17. There are two main areas to Workspaces. 'View Entries' and 'Group Chat'.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l266-guide17-a704ee11",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 266,
+            "native_key": "guide17",
+            "usage": "resource_entry",
+            "source_text": "17. There are two main areas to Workspaces. 'View Entries' and 'Group Chat'.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l375-guide17-9d4f5ffb",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 375,
+            "native_key": "guide17",
+            "usage": "label_text",
+            "source_text": "17. There are two main areas to Workspaces. 'View Entries' and 'Group Chat'.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide18": {
+      "semantic_key": "localizationresources.txt.guide18",
+      "module": "LocalizationResources",
+      "default_text": "18. Within 'View Entries' you can review entries submitted by other participants and comment on them. This is a collaborative area so multiple people may be having a discussion.",
+      "source_hash": "19106bc72a4d3fae89e124245fe024689e48331f0c22b82dabe713486e3701bb",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '18. Within 'View Entries' you can review entries submitted by other participants and comment on them. This is a collaborative area so multiple people may be having a discussion.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l267-guide18-6a234145",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 267,
+            "native_key": "guide18",
+            "usage": "resource_entry",
+            "source_text": "18. Within 'View Entries' you can review entries submitted by other participants and comment on them. This is a collaborative area so multiple people may be having a discussion.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l394-guide18-f84055e6",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 394,
+            "native_key": "guide18",
+            "usage": "label_text",
+            "source_text": "18. Within 'View Entries' you can review entries submitted by other participants and comment on them. This is a collaborative area so multiple people may be having a discussion.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide19": {
+      "semantic_key": "localizationresources.txt.guide19",
+      "module": "LocalizationResources",
+      "default_text": "19. Group chat is an ongoing discussion with other participants and moderators.",
+      "source_hash": "16d954df831981b232423d4133efc504d0a1eb3f08dc0f9c50b3fea2d04e3d04",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '19. Group chat is an ongoing discussion with other participants and moderators.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l268-guide19-cebb59b6",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 268,
+            "native_key": "guide19",
+            "usage": "resource_entry",
+            "source_text": "19. Group chat is an ongoing discussion with other participants and moderators.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l413-guide19-b139fce6",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 413,
+            "native_key": "guide19",
+            "usage": "label_text",
+            "source_text": "19. Group chat is an ongoing discussion with other participants and moderators.",
+            "source_type": "xml_layout"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.guide20": {
+      "semantic_key": "localizationresources.txt.guide20",
+      "module": "LocalizationResources",
+      "default_text": "20. If you have any questions please reach out to your moderator through the 'Moderator' icon or 'Tech Support' from the hamburger dropdown. You can also contact support through the following email: support@ethosapp.com.P.S. our apps support iOS 13 / Android 7 and above. If you are not on one of these operating systems, the EthOS app may not work for you.",
+      "source_hash": "0d1c54ea16a63f2e59ec06763d9098f0113a5bde6c642b43df258589c97dc520",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '20. If you have any questions please reach out to your moderator through the 'Moderator' icon or 'Tech Support' from the hamburger dropdown. You can also contact support through the following email: support@ethosapp.com.P.S. our apps support iOS 13 / Android 7 and above. If you are not on one of these operating systems, the EthOS app may not work for you.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l269-guide20-621b235b",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 269,
+            "native_key": "guide20",
+            "usage": "resource_entry",
+            "source_text": "20. If you have any questions please reach out to your moderator through the 'Moderator' icon or 'Tech Support' from the hamburger dropdown. \n  You can also contact support through the following email: support@ethosapp.com.P.S. our apps support iOS 13 / Android 7 and above. If you are not on one of these operating systems, the EthOS app may not work for you.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhelp-l435-guide20-ad797585",
+            "file_path": "app/src/main/res/layout/activity_help.xml",
+            "line_number": 435,
+            "native_key": "guide20",
+            "usage": "label_text",
+            "source_text": "20. If you have any questions please reach out to your moderator through the 'Moderator' icon or 'Tech Support' from the hamburger dropdown. \n  You can also contact support through the following email: support@ethosapp.com.P.S. our apps support iOS 13 / Android 7 and above. If you are not on one of these operating systems, the EthOS app may not work for you.",
+            "source_type": "xml_layout"
+          },
+          {
+            "reference_id": "android-helpactivity-l64-guide20-31469475",
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/HelpActivity.java",
+            "line_number": 64,
+            "native_key": "guide20",
+            "usage": "ui_text",
+            "source_text": "20. If you have any questions please reach out to your moderator through the 'Moderator' icon or 'Tech Support' from the hamburger dropdown. \n  You can also contact support through the following email: support@ethosapp.com.P.S. our apps support iOS 13 / Android 7 and above. If you are not on one of these operating systems, the EthOS app may not work for you.",
+            "source_type": "java_source"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.nosurveytypeforactivity": {
+      "semantic_key": "localizationresources.txt.nosurveytypeforactivity",
+      "module": "LocalizationResources",
+      "default_text": "No Survey Type for this Activity.",
+      "source_hash": "ff6539943d083634a2a8f8c979691aeea8136a74d129c125f56f2add59c6ac8b",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'No Survey Type for this Activity.' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l289-nosurveytypeforactivity-0cbe3868",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 289,
+            "native_key": "noSurveyTypeForActivity",
+            "usage": "resource_entry",
+            "source_text": "No Survey Type for this Activity.",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-surveyactivity-l566-nosurveytypeforactivity-96c36888",
+            "file_path": "app/src/main/java/com/pcg/ethos/SurveyActivity.java",
+            "line_number": 566,
+            "native_key": "noSurveyTypeForActivity",
+            "usage": "dialog_message",
+            "source_text": "No Survey Type for this Activity.",
+            "source_type": "java_source"
+          }
+        ]
+      }
+    },
+    "localizationresources.txt.screenrecordinginfo1": {
+      "semantic_key": "localizationresources.txt.screenrecordinginfo1",
+      "module": "LocalizationResources",
+      "default_text": "While recording, speak loudly and clearly to explain your thoughts. To begin recording, click \"Start Screen Recording\" at the bottom of this page (you may need to scroll down to see it). After you click \"Start Screen Recording\", you will be taken to a new page. Click \"Start now\" to record your experience on the next page.<br/><br/><b><font color=#000000>Please note:</font></b> Depending on the operating system on your phone, you may not see the exact screenshot below when you click \"Start Screen Recording.\"",
+      "source_hash": "da7c6713d264b49b76fa509cb3e931c73d2455145071ccaaa7cb47917d80d3c5",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'While recording, speak loudly and clearly to explain your thoughts. To begin recording, click \"Start Screen Recording\" at the bottom of this page (you may need to scroll down to see it). After you click \"Start Screen Recording\", you will be taken to a new page. Click \"Start now\" to record your experience on the next page.<br/><br/><b><font color=#000000>Please note:</font></b> Depending on the operating system on your phone, you may not see the exact screenshot below when you click \"Start Screen Recording.\"' in module LocalizationResources",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-strings-l358-screenrecordinginfo1-2db4ef7d",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 358,
+            "native_key": "screenRecordingInfo1",
+            "usage": "resource_entry",
+            "source_text": "While recording, speak loudly and clearly to explain your thoughts. To begin recording, click \"Start Screen Recording\" at the bottom of this page (you may need to scroll down to see it). After you click \"Start Screen Recording\", you will be taken to a new page. Click \"Start now\" to record your experience on the next page.<br/><br/><b><font color=#000000>Please note:</font></b> Depending on the operating system on your phone, you may not see the exact screenshot below when you click \"Start Screen Recording.\"",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-screenrecording-l98-screenrecordinginfo1-d7f87ceb",
+            "file_path": "app/src/main/res/layout/screen_recording_info_activity.xml",
+            "line_number": 98,
+            "native_key": "screenRecordingInfo1",
+            "usage": "label_text",
+            "source_text": "While recording, speak loudly and clearly to explain your thoughts. To begin recording, click \"Start Screen Recording\" at the bottom of this page (you may need to scroll down to see it). After you click \"Start Screen Recording\", you will be taken to a new page. Click \"Start now\" to record your experience on the next page.<br/><br/><b><font color=#000000>Please note:</font></b> Depending on the operating system on your phone, you may not see the exact screenshot below when you click \"Start Screen Recording.\"",
+            "source_type": "xml_layout"
+          },
+          {
+            "reference_id": "android-screenrecording-l67-screenrecordinginfo1-a7567133",
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/ScreenRecordingInformationActivity.kt",
+            "line_number": 67,
+            "native_key": "screenRecordingInfo1",
+            "usage": "ui_text",
+            "source_text": "While recording, speak loudly and clearly to explain your thoughts. To begin recording, click \"Start Screen Recording\" at the bottom of this page (you may need to scroll down to see it). After you click \"Start Screen Recording\", you will be taken to a new page. Click \"Start now\" to record your experience on the next page.<br/><br/><b><font color=#000000>Please note:</font></b> Depending on the operating system on your phone, you may not see the exact screenshot below when you click \"Start Screen Recording.\"",
+            "source_type": "kotlin_source"
+          }
+        ]
+      }
+    },
+    "projectmanagement.lbl.food_project": {
+      "semantic_key": "projectmanagement.lbl.food_project",
+      "module": "ProjectManagement",
+      "default_text": "Food Project",
+      "source_hash": "03da3ea9ae57514b46ade67c70bbff676296d16f99dc7ea0a14503648c585eaf",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Food Project' in module ProjectManagement",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-customdescripti-l25-food-project-1796abf0",
+            "file_path": "app/src/main/res/layout/custom_description_projects.xml",
+            "line_number": 25,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "Food Project",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "projectmanagement.lbl.it_will_uncover_how": {
+      "semantic_key": "projectmanagement.lbl.it_will_uncover_how",
+      "module": "ProjectManagement",
+      "default_text": "It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise. It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.\\It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.",
+      "source_hash": "20d7450a4fef8a3584b1a60d0315745d58b65f1b913931bae5213f3ccb6d7d84",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise. It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.\\It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.' in module ProjectManagement",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-customdescripti-l66-it-will-uncover-how-famil-4e117cec",
+            "file_path": "app/src/main/res/layout/custom_description_projects.xml",
+            "line_number": 66,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.\nIt will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.\\It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "help.lbl.1_click_open_to": {
+      "semantic_key": "help.lbl.1_click_open_to",
+      "module": "Help",
+      "default_text": "1. Click 'Open' to enter the project.",
+      "source_hash": "445845c8ff8926b31ef97f59d1a0ab7cb3290b7864cc88da83a39311ea4c2f69",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for '1. Click 'Open' to enter the project.' in module Help",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-guidedtouradapt-l43-1-click-open-to-enter-the-9a4d16ab",
+            "file_path": "app/src/main/res/layout/guided_tour_adapter_view.xml",
+            "line_number": 43,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "1. Click 'Open' to enter the project.",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.question": {
+      "semantic_key": "surveys.lbl.question",
+      "module": "Surveys",
+      "default_text": "Question?",
+      "source_hash": "ff0cda13db18296df0c3c562f41b5c0ef04531a8f75c0128e316f038b2858fbe",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Question?' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-matrixquestion-l18-question-def7d70f",
+            "file_path": "app/src/main/res/layout/matrix_question.xml",
+            "line_number": 18,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "Question?",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.happy": {
+      "semantic_key": "surveys.lbl.happy",
+      "module": "Surveys",
+      "default_text": "happy",
+      "source_hash": "489f719cadf919094ddb38e7654de153ac33c02febb5de91e5345cbe372cf4a0",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'happy' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-surveymcqitemli-l21-happy-3ea267dd",
+            "file_path": "app/src/main/res/layout/survey_mcq_itemlist.xml",
+            "line_number": 21,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "happy",
+            "source_type": "xml_hardcoded"
+          },
+          {
+            "reference_id": "android-surveyoptions-l41-happy-0297422a",
+            "file_path": "app/src/main/res/layout/survey_options.xml",
+            "line_number": 41,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "happy",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.other_please_specify": {
+      "semantic_key": "surveys.lbl.other_please_specify",
+      "module": "Surveys",
+      "default_text": "Other (please specify)",
+      "source_hash": "e2849a478bb86adbb4aa3d516baecce62f3651abe42086f458ea4431a8f51d2d",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Other (please specify)' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-surveymultiplec-l114-other-please-specify-293b209d",
+            "file_path": "app/src/main/res/layout/survey_multiple_choice.xml",
+            "line_number": 114,
+            "native_key": null,
+            "usage": "ui_text",
+            "source_text": "Other (please specify)",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.none_of_the_above": {
+      "semantic_key": "surveys.lbl.none_of_the_above",
+      "module": "Surveys",
+      "default_text": "None of the above",
+      "source_hash": "4b69dd3676217eaced9815c1ff4521c8fbf1c2e8490a7facce2bc2b3ebf8e91e",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'None of the above' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-surveymultiplec-l159-none-of-the-above-8643b5cf",
+            "file_path": "app/src/main/res/layout/survey_multiple_choice.xml",
+            "line_number": 159,
+            "native_key": null,
+            "usage": "ui_text",
+            "source_text": "None of the above",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.sad": {
+      "semantic_key": "surveys.lbl.sad",
+      "module": "Surveys",
+      "default_text": "sad",
+      "source_hash": "45c9a6614fccd4f9592d8283a4f25bff84076fd43ee9f90eaa07746ebbed02ca",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'sad' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-surveyoptions-l83-sad-752ce7e8",
+            "file_path": "app/src/main/res/layout/survey_options.xml",
+            "line_number": 83,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "sad",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.bewildered": {
+      "semantic_key": "surveys.lbl.bewildered",
+      "module": "Surveys",
+      "default_text": "bewildered",
+      "source_hash": "98f00c1969b8c6f0e7c0355814f9531e301c8397f944941190889e4327bfd0b7",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'bewildered' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-surveyoptions-l126-bewildered-1bfdc2f5",
+            "file_path": "app/src/main/res/layout/survey_options.xml",
+            "line_number": 126,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "bewildered",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.angry": {
+      "semantic_key": "surveys.lbl.angry",
+      "module": "Surveys",
+      "default_text": "angry",
+      "source_hash": "0a96f1960786d85f9e1270916fbb29224da7fb649ef6adb322124ef7e5000a68",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'angry' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-surveyoptions-l170-angry-28e61913",
+            "file_path": "app/src/main/res/layout/survey_options.xml",
+            "line_number": 170,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "angry",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.shy": {
+      "semantic_key": "surveys.lbl.shy",
+      "module": "Surveys",
+      "default_text": "shy",
+      "source_hash": "9807eb6ec753a5173bda500e52497ef0c62b0dd7d51891731b39d6dafd9315ae",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'shy' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-surveyoptions-l213-shy-c8d3c77f",
+            "file_path": "app/src/main/res/layout/survey_options.xml",
+            "line_number": 213,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "shy",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.not_again": {
+      "semantic_key": "surveys.lbl.not_again",
+      "module": "Surveys",
+      "default_text": "not again",
+      "source_hash": "a5d483d3e12589d1753362fb4ac4934c6728e45e4d7d71130081722ceeffe4f6",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'not again' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-surveyoptions-l256-not-again-9579c195",
+            "file_path": "app/src/main/res/layout/survey_options.xml",
+            "line_number": 256,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "not again",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.hopeful": {
+      "semantic_key": "surveys.lbl.hopeful",
+      "module": "Surveys",
+      "default_text": "hopeful",
+      "source_hash": "0ad2e0351be5fbd48cac905da60f5acb31737190445561b96c4c85facdab649b",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'hopeful' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-surveyoptions-l299-hopeful-e1013817",
+            "file_path": "app/src/main/res/layout/survey_options.xml",
+            "line_number": 299,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "hopeful",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.lbl.sad_2": {
+      "semantic_key": "surveys.lbl.sad_2",
+      "module": "Surveys",
+      "default_text": "Sad",
+      "source_hash": "3ba6f1aeede102d36c0511309781ae5df4ee0f2cd43621942988fe186fb62bad",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Sad' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-surveyslider-l214-sad-57438677",
+            "file_path": "app/src/main/res/layout/surveyslider.xml",
+            "line_number": 214,
+            "native_key": null,
+            "usage": "label_text",
+            "source_text": "Sad",
+            "source_type": "xml_hardcoded"
+          }
+        ]
+      }
+    },
+    "chat.alert_msg.thank_you_for_completing": {
+      "semantic_key": "chat.alert_msg.thank_you_for_completing",
+      "module": "Chat",
+      "default_text": "Thank you for completing the survey.",
+      "source_hash": "30f7ea5aba0eae886bfbdd1bef13c217cf3f85491546c6fc48feefbe3ecef916",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Thank you for completing the survey.' in module Chat",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-entrychatactivi-l632-thank-you-for-completing--433211f5",
+            "file_path": "app/src/main/java/com/pcg/ethos/EntryChatActivity.java",
+            "line_number": 632,
+            "native_key": null,
+            "usage": "alert_message",
+            "source_text": "Thank you for completing the survey.",
+            "source_type": "java_hardcoded"
+          }
+        ]
+      }
+    },
+    "chat.alert_title.survey_completed": {
+      "semantic_key": "chat.alert_title.survey_completed",
+      "module": "Chat",
+      "default_text": "Survey Completed",
+      "source_hash": "1fbd9fa5fc225b0f9858e3e53b9a649e86a27649f3a4bf1f9d44468a7d4a76f4",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Survey Completed' in module Chat",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-entrychatactivi-l634-survey-completed-2353d8bf",
+            "file_path": "app/src/main/java/com/pcg/ethos/EntryChatActivity.java",
+            "line_number": 634,
+            "native_key": null,
+            "usage": "alert_title",
+            "source_text": "Survey Completed",
+            "source_type": "java_hardcoded"
+          }
+        ]
+      }
+    },
+    "surveys.dialog_msg.please_enter_another_option": {
+      "semantic_key": "surveys.dialog_msg.please_enter_another_option",
+      "module": "Surveys",
+      "default_text": "Please enter another option first",
+      "source_hash": "e1c48fcd5cfbf098edb1be295deeeeeb5fa3016c674a21b2eb7d14150cc14fa5",
+      "classification": "RESEARCHER_CONTENT",
+      "description": "Approved localization key for 'Please enter another option first' in module Surveys",
+      "placeholders": [],
+      "references": {
+        "ios": [],
+        "android": [
+          {
+            "reference_id": "android-matrixadapter-l72-please-enter-another-opti-ffddf566",
+            "file_path": "app/src/main/java/com/pcg/ethos/adapters/MatrixAdapter.kt",
+            "line_number": 72,
+            "native_key": null,
+            "usage": "dialog_message",
+            "source_text": "Please enter another option first",
+            "source_type": "kotlin_hardcoded"
+          }
+        ]
+      }
+    }
+  }
+}

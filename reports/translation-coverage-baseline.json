@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-11-06T22:45:00Z",
+  "master_catalog_hash": "26da2a657d1cdf991a7a36cdebae35daf7a66a253e24126df1542889d4f0a495",
+  "catalog_total_keys": 604,
+  "eligible_global_ui_keys": 509,
+  "locales": {
+    "en": {
+      "name": "English",
+      "role": "source",
+      "total_keys": 509,
+      "approved_keys": 509,
+      "untranslated_keys": 0,
+      "coverage_percent": 100.0,
+      "bundle_sha256": "e03c4ed9192ac189091c6112a0557eccdb08eb55ad5c73bac99780664bc4f894"
+    },
+    "id": {
+      "name": "Indonesian",
+      "role": "target",
+      "total_keys": 509,
+      "approved_keys": 0,
+      "untranslated_keys": 509,
+      "coverage_percent": 0.0,
+      "bundle_sha256": "44bdb492410a3da0e9ab017cc3ef77c1ae7ae16c0041d307b49c4c38c92b553d"
+    },
+    "vi": {
+      "name": "Vietnamese",
+      "role": "target",
+      "total_keys": 509,
+      "approved_keys": 0,
+      "untranslated_keys": 509,
+      "coverage_percent": 0.0,
+      "bundle_sha256": "e87e6af78da94a43fbfc1b2c66b57946d89716f476d460595f7fe152c44a2574"
+    },
+    "th": {
+      "name": "Thai",
+      "role": "target",
+      "total_keys": 509,
+      "approved_keys": 0,
+      "untranslated_keys": 509,
+      "coverage_percent": 0.0,
+      "bundle_sha256": "441ab2d6aaa1f80b1fb2c932fadfcf5319cf75a95406d12c950eae0ec35b8bef"
+    },
+    "pl": {
+      "name": "Polish",
+      "role": "target",
+      "total_keys": 509,
+      "approved_keys": 0,
+      "untranslated_keys": 509,
+      "coverage_percent": 0.0,
+      "bundle_sha256": "108c72f796726c858a3932136913767831198458da64f8cbd6bd32176b8412ef"
+    }
+  }
+}

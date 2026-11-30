@@ -29,7 +29,15 @@ def load_catalog(catalog_path_or_url: str) -> dict:
             raise FileNotFoundError(f"Catalog file not found at {catalog_path_or_url}")
         with open(catalog_path_or_url, "r", encoding="utf-8") as f:
             catalog = json.load(f)
-    return catalog.get("keys", {})
+    keys_data = catalog.get("keys", {})
+    if isinstance(keys_data, list):
+        out = {}
+        for item in keys_data:
+            key_id = item.get("semantic_key") or item.get("key")
+            if key_id:
+                out[key_id] = item
+        return out
+    return keys_data
 
 def load_catalog_keys(catalog_path_or_url: str) -> set:
     return set(load_catalog(catalog_path_or_url).keys())

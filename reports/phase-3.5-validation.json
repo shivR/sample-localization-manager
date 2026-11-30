@@ -1,0 +1,119 @@
+{
+  "phase": "3.5",
+  "phase_name": "Mobile Localization Integration Readiness & Implementation Planning",
+  "generated_at": "2026-11-10T11:18:00Z",
+  "status": "PASSED",
+  "verdict": "READY_FOR_MOBILE_INTEGRATION",
+  "operational_compliance": {
+    "git_mutations_by_antigravity": 0,
+    "firebase_deployments_by_antigravity": 0,
+    "mobile_source_files_modified": 0,
+    "ai_translations_generated": 0,
+    "master_catalog_modified": false
+  },
+  "firebase_architecture_update": {
+    "environment_isolation_model": "PROJECT_BOUNDARY_ONLY",
+    "rtdb_path": "/localization",
+    "storage_path": "localization/locales/{locale}/{version}/bundle.json",
+    "projects": {
+      "development": "ethos-dev-cb87f",
+      "staging": "ethos-chat",
+      "production": "ethosapp-11363"
+    }
+  },
+  "deliverables": [
+    {
+      "file": "docs/mobile-localization-integration-contract.md",
+      "status": "COMPLETED",
+      "description": "Platform-independent contract for language resolution, 3-tier fallback, bundle lifecycle, and cache policy"
+    },
+    {
+      "file": "docs/ios-localization-integration-plan.md",
+      "status": "COMPLETED",
+      "description": "Technical integration architecture and phased implementation plan for iOS 14+ Swift codebase"
+    },
+    {
+      "file": "docs/android-localization-integration-plan.md",
+      "status": "COMPLETED",
+      "description": "Technical integration architecture and phased implementation plan for Android API 24+ Kotlin codebase"
+    },
+    {
+      "file": "docs/cross-platform-localization-test-matrix.md",
+      "status": "COMPLETED",
+      "description": "Shared 17-scenario verification test matrix covering offline, fallback, rollback, and concurrency"
+    },
+    {
+      "file": "docs/firebase-manual-operations-guide.md",
+      "status": "COMPLETED",
+      "description": "Comprehensive manual step-by-step guide for Firebase Console, rules deploy, App Check, and release promotion"
+    },
+    {
+      "file": "docs/git-manual-operations-guide.md",
+      "status": "COMPLETED",
+      "description": "Step-by-step manual Git governance guide for staging, committing, branching, and tagging"
+    },
+    {
+      "file": "docs/phase-3.5-readiness-audit.md",
+      "status": "COMPLETED",
+      "description": "Full integration readiness audit, 3-way verification breakdown, and risk assessment"
+    },
+    {
+      "file": "reports/phase-3.5-validation.json",
+      "status": "COMPLETED",
+      "description": "Machine-readable verification and audit report"
+    }
+  ],
+  "master_catalog": {
+    "sha256": "26da2a657d1cdf991a7a36cdebae35daf7a66a253e24126df1542889d4f0a495",
+    "total_keys": 604,
+    "eligible_global_ui_keys": 509,
+    "segregated_researcher_keys": 80,
+    "runtime_parameter_keys": 11,
+    "technical_keys": 4
+  },
+  "translation_store_coverage": {
+    "en": { "approved_keys": 509, "coverage_percent": 100.0, "status": "APPROVED" },
+    "id": { "approved_keys": 0, "coverage_percent": 0.0, "status": "PENDING_TRANSLATION", "existing_legacy_quarantined": 3 },
+    "vi": { "approved_keys": 0, "coverage_percent": 0.0, "status": "PENDING_TRANSLATION", "existing_legacy_quarantined": 3 },
+    "th": { "approved_keys": 0, "coverage_percent": 0.0, "status": "PENDING_TRANSLATION", "existing_legacy_quarantined": 48 },
+    "pl": { "approved_keys": 0, "coverage_percent": 0.0, "status": "PENDING_TRANSLATION", "existing_legacy_quarantined": 48 }
+  },
+  "verification_breakdown": {
+    "category_a_source_inspection": {
+      "schemas_draft07_valid": true,
+      "path_spec_valid": true,
+      "security_rules_valid": true,
+      "ios_codebase_inspected": true,
+      "android_codebase_inspected": true
+    },
+    "category_b_automated_local_tests": {
+      "publishing_test_suite_passed": "12/12",
+      "source_hash_parity_passed": "2625/2625",
+      "bundle_validation_passed": true,
+      "live_firebase_mutations": 0
+    },
+    "category_c_pending_manual_firebase": {
+      "database_rules_live_deployment": "MANUAL_ACTION_REQUIRED",
+      "storage_rules_live_deployment": "MANUAL_ACTION_REQUIRED",
+      "app_check_enforcement": "MANUAL_ACTION_REQUIRED",
+      "iam_service_account_provisioning": "MANUAL_ACTION_REQUIRED"
+    }
+  },
+  "target_platforms": {
+    "ios": {
+      "repository": "iosv2",
+      "deployment_target": "14.0",
+      "swift_version": "5.0",
+      "architecture": "UIKit with Swift / Objective-C legacy",
+      "firebase_sdks_linked": ["FirebaseAuth", "FirebaseDatabaseSwift", "FirebaseStorage", "FirebaseMessaging", "FirebaseCrashlytics"]
+    },
+    "android": {
+      "repository": "androidv2",
+      "min_sdk": 24,
+      "compile_sdk": 36,
+      "target_sdk": 36,
+      "architecture": "Kotlin Coroutines / Java BaseActivity",
+      "firebase_sdks_linked": ["firebase-database", "firebase-storage", "firebase-auth", "firebase-messaging", "firebase-analytics"]
+    }
+  }
+}

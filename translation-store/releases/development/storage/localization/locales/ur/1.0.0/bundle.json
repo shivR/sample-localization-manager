@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "bundle_id": "bundle-ur-v1.0.0",
+  "locale": "ur",
+  "version": "1.0.0",
+  "environment": "development",
+  "source_catalog_version": "1.0.0",
+  "source_catalog_sha256": "0ca9cc52f5deffe1e8691165b1bc6bebef48e2fcef365f0fc9ea4a2c2eb9c3f1",
+  "generated_at": "2026-11-29T06:56:40Z",
+  "target_platform": "all",
+  "fallback_locale": "en",
+  "payload_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "bundle_checksum": "375be04b932e20bf7fb43bcfa26f72c028ddb28399a4b16d2201dcde08e2d0b9",
+  "translation_coverage": {
+    "total_catalog_keys": 511,
+    "approved_keys_count": 0,
+    "coverage_percent": 0.0,
+    "is_complete": false,
+    "status": "PENDING_TRANSLATION"
+  },
+  "approved_revision_metadata": {
+    "bundle_revision": 1,
+    "last_updated": "2026-11-29T12:00:00Z",
+    "approver": "ci_publisher"
+  },
+  "strings": {},
+  "plurals": {}
+}

@@ -1,0 +1,476 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ethos.pcg.com/schemas/translation-bundle.schema.json",
+  "title": "EthOS Central Translation Bundle Schema",
+  "description": "Defines the authoritative structure of a language translation bundle in the ethos-localization translation store",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "bundle_id",
+    "locale",
+    "language_name",
+    "bundle_version",
+    "revision",
+    "target_platform",
+    "fallback_locale",
+    "generated_at",
+    "total_keys",
+    "approved_keys_count",
+    "translated_keys_count",
+    "untranslated_keys_count",
+    "stale_keys_count",
+    "payload_hash",
+    "translations"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": ["1.0.0"],
+      "description": "Semantic schema version"
+    },
+    "bundle_id": {
+      "type": "string",
+      "pattern": "^bundle-[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?-v[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "description": "Unique bundle identifier, e.g. bundle-en-v1.0.0"
+    },
+    "locale": {
+      "type": "string",
+      "pattern": "^[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?$",
+      "description": "BCP 47 language/locale code (e.g. en, id, vi, th, pl)"
+    },
+    "language_name": {
+      "type": "string",
+      "description": "Canonical English name of the language"
+    },
+    "native_language_name": {
+      "type": "string",
+      "description": "Endonym/native name of the language"
+    },
+    "bundle_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "description": "Semantic version of the translation bundle release"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Monotonically increasing bundle build revision counter"
+    },
+    "target_platform": {
+      "type": "string",
+      "enum": ["all", "ios", "android", "web"],
+      "default": "all",
+      "description": "Target platform deployment scope"
+    },
+    "fallback_locale": {
+      "type": "string",
+      "default": "en",
+      "description": "Fallback locale if a key lookup misses"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 generation timestamp"
+    },
+    "total_keys": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total number of semantic keys in this bundle"
+    },
+    "approved_keys_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of keys with APPROVED translation status"
+    },
+    "translated_keys_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of keys with non-null translated_text or completed plural forms"
+    },
+    "untranslated_keys_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of keys currently NOT_TRANSLATED"
+    },
+    "stale_keys_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of keys marked STALE due to source text drift"
+    },
+    "payload_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{64}$",
+      "description": "SHA-256 hash of the canonical normalized translations payload"
+    },
+    "delivery_metadata": {
+      "type": "object",
+      "required": ["storage_path", "content_type", "immutable"],
+      "properties": {
+        "storage_path": {
+          "type": "string",
+          "description": "Relative path for immutable Firebase Storage distribution"
+        },
+        "content_type": {
+          "type": "string",
+          "default": "application/json"
+        },
+        "immutable": {
+          "type": "boolean",
+          "default": true
+        },
+        "cache_control": {
+          "type": "string",
+          "default": "public, max-age=31536000, immutable"
+        }
+      },
+      "additionalProperties": false,
+      "description": "Metadata for remote distribution via Firebase Storage and Realtime Database"
+    },
+    "translations": {
+      "type": "object",
+      "description": "Map of canonical semantic key to TranslationRecord",
+      "additionalProperties": {
+        "$ref": "#/definitions/TranslationRecord"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "TranslationRecord": {
+      "type": "object",
+      "required": [
+        "semantic_key",
+        "locale",
+        "source_text",
+        "translated_text",
+        "source_hash",
+        "translation_status",
+        "key_lifecycle",
+        "translator_type",
+        "reviewer_status",
+        "last_updated",
+        "revision"
+      ],
+      "properties": {
+        "semantic_key": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+(\\.[a-z0-9_]+)+$",
+          "description": "Canonical cross-platform semantic key"
+        },
+        "locale": {
+          "type": "string",
+          "pattern": "^[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?$",
+          "description": "Target locale code"
+        },
+        "source_text": {
+          "type": "string",
+          "description": "Canonical approved English source text from master catalog"
+        },
+        "translated_text": {
+          "type": ["string", "null"],
+          "description": "Localized text string in target language, or null if pending translation"
+        },
+        "source_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{64}$",
+          "description": "SHA-256 hash of canonical English source text at time of translation"
+        },
+        "translation_status": {
+          "type": "string",
+          "enum": [
+            "NOT_TRANSLATED",
+            "DRAFT",
+            "IN_REVIEW",
+            "AI_TRANSLATED",
+            "EXISTING_TRANSLATION",
+            "SOURCE_AVAILABLE",
+            "NEEDS_REVIEW",
+            "APPROVED",
+            "PUBLISHED",
+            "STALE",
+            "REJECTED"
+          ],
+          "description": "Lifecycle state of the translation"
+        },
+        "key_lifecycle": {
+          "type": "string",
+          "enum": ["draft", "reviewed", "approved", "deprecated"],
+          "description": "Catalog lifecycle of the key independent of translation state"
+        },
+        "translator_type": {
+          "type": ["string", "null"],
+          "enum": [
+            "SOURCE_BASELINE",
+            "CATALOG_BASELINE",
+            "EXISTING_RESOURCE",
+            "MOBILE_REPO",
+            "HUMAN",
+            "AI_LLM",
+            "SYSTEM",
+            "NONE",
+            null
+          ],
+          "description": "Entity or model type responsible for translation generation"
+        },
+        "translator_metadata": {
+          "type": ["object", "null"],
+          "properties": {
+            "name": { "type": "string" },
+            "service": { "type": "string" },
+            "platform": { "type": "string" },
+            "file_path": { "type": "string" },
+            "native_key": { "type": "string" },
+            "provider": { "type": "string" },
+            "model": { "type": "string" },
+            "model_version": { "type": "string" },
+            "prompt_version": { "type": "string" },
+            "prompt_hash": { "type": "string" },
+            "generated_at": { "type": "string", "format": "date-time" },
+            "imported_at": { "type": "string", "format": "date-time" }
+          },
+          "additionalProperties": false
+        },
+        "provider": {
+          "type": ["string", "null"],
+          "description": "AI provider service (e.g. openai, gemini, offline)"
+        },
+        "model": {
+          "type": ["string", "null"],
+          "description": "Specific model identifier used for translation"
+        },
+        "prompt_version": {
+          "type": ["string", "null"],
+          "description": "Version identifier of the translation prompt template"
+        },
+        "generated_at": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "ISO 8601 timestamp when translation was generated"
+        },
+        "contextual_notes": {
+          "type": ["string", "null"],
+          "description": "Linguistic or contextual rationale for translation choices"
+        },
+        "reviewer_status": {
+          "type": "string",
+          "enum": ["APPROVED", "REJECTED", "PENDING", "IN_REVIEW", "NOT_REVIEWED"],
+          "description": "Linguistic review status"
+        },
+        "reviewer_metadata": {
+          "type": ["object", "null"],
+          "properties": {
+            "reviewer_id": { "type": "string" },
+            "reviewer_name": { "type": "string" },
+            "reviewer_role": { "type": "string" },
+            "reviewed_at": { "type": "string", "format": "date-time" },
+            "notes": { "type": "string" },
+            "rejection_reason": { "type": ["string", "null"] },
+            "review_comments": { "type": ["string", "null"] }
+          },
+          "additionalProperties": false
+        },
+        "last_updated": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO 8601 timestamp of last record update"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Record-level revision counter"
+        },
+        "module": {
+          "type": "string",
+          "description": "Functional subsystem/module (e.g. Chat, Tasks, Authentication)"
+        },
+        "description": {
+          "type": "string",
+          "description": "Contextual description from master catalog"
+        },
+        "placeholders": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Placeholder"
+          },
+          "description": "Declared dynamic format placeholders"
+        },
+        "runtime_arguments": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "List of dynamic runtime arguments injected by app logic (must not be translated)"
+        },
+        "pluralization": {
+          "$ref": "#/definitions/Pluralization",
+          "description": "Pluralization specifications and forms"
+        },
+        "content_classification": {
+          "$ref": "#/definitions/ContentClassification",
+          "description": "Content domain, high-impact flag, and study-content separation"
+        },
+        "references_summary": {
+          "type": "object",
+          "properties": {
+            "ios_count": { "type": "integer", "minimum": 0 },
+            "android_count": { "type": "integer", "minimum": 0 }
+          },
+          "additionalProperties": false,
+          "description": "Count of native source references mapped to this semantic key"
+        },
+        "provenance": {
+          "type": ["object", "null"],
+          "properties": {
+            "platform": { "type": "string", "enum": ["ios", "android", "dual"] },
+            "source_file": { "type": "string" },
+            "native_key": { "type": "string" },
+            "original_source_text": { "type": "string" },
+            "source_hash": { "type": "string" },
+            "imported_at": { "type": "string", "format": "date-time" },
+            "conflict_notes": { "type": ["string", "null"] }
+          },
+          "additionalProperties": false,
+          "description": "Originating platform, file, and key provenance for existing mobile repo translations"
+        },
+        "screen_context": {
+          "type": ["string", "null"],
+          "description": "UI screen or view where this string appears"
+        },
+        "glossary_references": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Glossary terms relevant to this string"
+        },
+        "translator_identity": {
+          "type": ["object", "null"],
+          "properties": {
+            "id": { "type": "string" },
+            "name": { "type": "string" },
+            "role": { "type": "string", "enum": ["translator", "reviewer", "administrator"] }
+          },
+          "additionalProperties": false,
+          "description": "Identity of the human translator"
+        },
+        "reviewer_identity": {
+          "type": ["object", "null"],
+          "properties": {
+            "id": { "type": "string" },
+            "name": { "type": "string" },
+            "role": { "type": "string", "enum": ["reviewer", "administrator"] }
+          },
+          "additionalProperties": false,
+          "description": "Identity of the human reviewer/approver"
+        },
+        "approval_timestamp": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "ISO 8601 timestamp when translation was approved"
+        },
+        "publication_version": {
+          "type": ["string", "null"],
+          "description": "Release bundle version when published"
+        },
+        "rejection_reason": {
+          "type": ["string", "null"],
+          "description": "Reason provided by reviewer when rejecting a translation"
+        },
+        "review_comments": {
+          "type": ["string", "null"],
+          "description": "Feedback or guidance from linguistic reviewer"
+        },
+        "created_at": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "ISO 8601 creation timestamp of initial draft"
+        },
+        "updated_at": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "ISO 8601 timestamp of latest edit"
+        },
+        "change_history": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ChangeHistoryEntry"
+          },
+          "description": "Audit history tracking previous translations and reasons"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Placeholder": {
+      "type": "object",
+      "required": ["name", "type", "position"],
+      "properties": {
+        "name": { "type": "string" },
+        "type": { "type": "string", "enum": ["string", "int", "float", "number", "custom"] },
+        "position": { "type": "integer", "minimum": 1 },
+        "ios_specifier": { "type": ["string", "null"] },
+        "android_specifier": { "type": ["string", "null"] },
+        "example_value": { "type": ["string", "number", "null"] }
+      },
+      "additionalProperties": false
+    },
+    "Pluralization": {
+      "type": "object",
+      "required": ["enabled"],
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "forms": {
+          "type": ["object", "null"],
+          "properties": {
+            "zero": { "type": ["string", "null"] },
+            "one": { "type": ["string", "null"] },
+            "two": { "type": ["string", "null"] },
+            "few": { "type": ["string", "null"] },
+            "many": { "type": ["string", "null"] },
+            "other": { "type": ["string", "null"] }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "ContentClassification": {
+      "type": "object",
+      "required": ["category", "high_impact", "researcher_study_content"],
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": [
+            "ui_string",
+            "accessibility",
+            "legal_consent",
+            "task_instruction",
+            "error_alert",
+            "dialog_modal",
+            "navigation",
+            "study_template"
+          ]
+        },
+        "high_impact": {
+          "type": "boolean",
+          "description": "Flag indicating content requiring mandatory human review (legal, privacy, consent, safety)"
+        },
+        "researcher_study_content": {
+          "type": "boolean",
+          "description": "Flag separating study/survey templates from core mobile UI chrome"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ChangeHistoryEntry": {
+      "type": "object",
+      "required": ["revision", "timestamp", "changed_by", "reason"],
+      "properties": {
+        "revision": { "type": "integer", "minimum": 0 },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "previous_translated_text": { "type": ["string", "null"] },
+        "previous_status": { "type": ["string", "null"] },
+        "changed_by": { "type": "string" },
+        "reason": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

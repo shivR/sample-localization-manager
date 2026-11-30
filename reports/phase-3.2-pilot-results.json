@@ -1,0 +1,771 @@
+{
+  "execution_timestamp": "2026-11-06T19:02:17.730453+00:00",
+  "prompt_version": "v3.2.0",
+  "provider": "offline_deterministic",
+  "model": "ethos-deterministic-v3.2",
+  "pilot_batch_size": 20,
+  "total_locales": 4,
+  "total_expected_translations": 80,
+  "locales": {
+    "id": {
+      "total_keys": 20,
+      "passed_validation": 20,
+      "failed_validation": 0,
+      "translations": [
+        {
+          "semantic_key": "navigation.tab.mytasks",
+          "category": "Navigation",
+          "source_text": "My Tasks",
+          "translated_text": "Tugas Saya",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard glossary term for My Tasks bottom tab navigation destination.",
+          "issues": []
+        },
+        {
+          "semantic_key": "navigation.btn.workspaces",
+          "category": "Navigation",
+          "source_text": "Workspaces",
+          "translated_text": "Ruang Kerja",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard glossary translation for collaborative project workspaces.",
+          "issues": []
+        },
+        {
+          "semantic_key": "core.lbl.profile",
+          "category": "Navigation",
+          "source_text": "Profile",
+          "translated_text": "Profil",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Indonesian term for user profile settings.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.btn.continue",
+          "category": "Buttons and actions",
+          "source_text": "Continue",
+          "translated_text": "Lanjutkan",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard imperative action button verb in Indonesian mobile UX.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.btn.cancel",
+          "category": "Buttons and actions",
+          "source_text": "Cancel",
+          "translated_text": "Batal",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard concise Indonesian cancellation action button.",
+          "issues": []
+        },
+        {
+          "semantic_key": "navigation.btn.newentry",
+          "category": "Buttons and actions",
+          "source_text": "New Entry",
+          "translated_text": "Entri Baru",
+          "confidence_score": 0.98,
+          "contextual_notes": "Glossary term: 'Entri' (research post/response), distinct from login entrance.",
+          "issues": []
+        },
+        {
+          "semantic_key": "auth.field.hint_email_address",
+          "category": "Form labels and placeholders",
+          "source_text": "Email Address",
+          "translated_text": "Alamat Email",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard input field placeholder for email addresses.",
+          "issues": []
+        },
+        {
+          "semantic_key": "auth.field.hint_full_name",
+          "category": "Form labels and placeholders",
+          "source_text": "Full Name",
+          "translated_text": "Nama Lengkap",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Indonesian registration field for full legal name.",
+          "issues": []
+        },
+        {
+          "semantic_key": "authentication.hint.login_prompt_password",
+          "category": "Form labels and placeholders",
+          "source_text": "Password",
+          "translated_text": "Kata Sandi",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard formal Indonesian term for authentication password.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.alert.error",
+          "category": "Alerts and errors",
+          "source_text": "Error",
+          "translated_text": "Kesalahan",
+          "confidence_score": 0.98,
+          "contextual_notes": "Canonical alert title approved in Phase 2.2.4 across all occurrences.",
+          "issues": []
+        },
+        {
+          "semantic_key": "authentication.alert_msg.error_password_required",
+          "category": "Alerts and errors",
+          "source_text": "Enter your password",
+          "translated_text": "Masukkan kata sandi Anda",
+          "confidence_score": 0.98,
+          "contextual_notes": "Polite, direct Indonesian validation error prompt.",
+          "issues": []
+        },
+        {
+          "semantic_key": "projectmanagement.alert_title.error_invalid_email",
+          "category": "Alerts and errors",
+          "source_text": "Enter a valid email",
+          "translated_text": "Masukkan email yang valid",
+          "confidence_score": 0.98,
+          "contextual_notes": "Direct Indonesian validation guidance message.",
+          "issues": []
+        },
+        {
+          "semantic_key": "chat.acc.add_entry",
+          "category": "Accessibility labels",
+          "source_text": "Use this button to add another entry",
+          "translated_text": "Gunakan tombol ini untuk menambahkan entri lain",
+          "confidence_score": 0.98,
+          "contextual_notes": "Clear screen-reader accessibility description.",
+          "issues": []
+        },
+        {
+          "semantic_key": "mediacapture.acc.stop_recording",
+          "category": "Accessibility labels",
+          "source_text": "To stop your audio recording use this button",
+          "translated_text": "Gunakan tombol ini untuk menghentikan rekaman audio Anda",
+          "confidence_score": 0.98,
+          "contextual_notes": "Accessibility description for stopping audio capture.",
+          "issues": []
+        },
+        {
+          "semantic_key": "surveys.acc.unselectedoptioncontentdesc",
+          "category": "Accessibility labels",
+          "source_text": "Use this button to select this answer choice",
+          "translated_text": "Gunakan tombol ini untuk memilih opsi jawaban ini",
+          "confidence_score": 0.98,
+          "contextual_notes": "Generic accessibility description for survey radio button.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.action.camera",
+          "category": "Media controls",
+          "source_text": "Camera",
+          "translated_text": "Kamera",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Indonesian hardware media action label.",
+          "issues": []
+        },
+        {
+          "semantic_key": "mediacapture.btn.record",
+          "category": "Media controls",
+          "source_text": "Record",
+          "translated_text": "Rekam",
+          "confidence_score": 0.98,
+          "contextual_notes": "Concise imperative Indonesian verb for audio/video recording.",
+          "issues": []
+        },
+        {
+          "semantic_key": "chat.composer.send",
+          "category": "Chat and task UI",
+          "source_text": "Send",
+          "translated_text": "Kirim",
+          "confidence_score": 0.98,
+          "contextual_notes": "Canonical chat message submission action. Disambiguated from next step.",
+          "issues": []
+        },
+        {
+          "semantic_key": "chat.btn.next_step",
+          "category": "Chat and task UI",
+          "source_text": "Send",
+          "translated_text": "Langkah Berikutnya",
+          "confidence_score": 0.98,
+          "contextual_notes": "Phase 2.2.4 disambiguated action: proceed to next step in workflow.",
+          "issues": []
+        },
+        {
+          "semantic_key": "localizationresources.lbl.writecomment",
+          "category": "Chat and task UI",
+          "source_text": "Write comment..",
+          "translated_text": "Tulis komentar..",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard comment placeholder; preserves exact double-dot punctuation.",
+          "issues": []
+        }
+      ]
+    },
+    "vi": {
+      "total_keys": 20,
+      "passed_validation": 20,
+      "failed_validation": 0,
+      "translations": [
+        {
+          "semantic_key": "navigation.tab.mytasks",
+          "category": "Navigation",
+          "source_text": "My Tasks",
+          "translated_text": "Nhiệm vụ của tôi",
+          "confidence_score": 0.98,
+          "contextual_notes": "Polite, natural mobile UX navigation phrasing for My Tasks.",
+          "issues": []
+        },
+        {
+          "semantic_key": "navigation.btn.workspaces",
+          "category": "Navigation",
+          "source_text": "Workspaces",
+          "translated_text": "Không gian làm việc",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Vietnamese terminology for client workspaces.",
+          "issues": []
+        },
+        {
+          "semantic_key": "core.lbl.profile",
+          "category": "Navigation",
+          "source_text": "Profile",
+          "translated_text": "Hồ sơ",
+          "confidence_score": 0.98,
+          "contextual_notes": "Concise, professional Vietnamese term for user profile.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.btn.continue",
+          "category": "Buttons and actions",
+          "source_text": "Continue",
+          "translated_text": "Tiếp tục",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Vietnamese call-to-action button for continuing workflow.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.btn.cancel",
+          "category": "Buttons and actions",
+          "source_text": "Cancel",
+          "translated_text": "Hủy",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard concise Vietnamese cancellation verb.",
+          "issues": []
+        },
+        {
+          "semantic_key": "navigation.btn.newentry",
+          "category": "Buttons and actions",
+          "source_text": "New Entry",
+          "translated_text": "Mục gửi mới",
+          "confidence_score": 0.98,
+          "contextual_notes": "Glossary term: qualitative response submission action.",
+          "issues": []
+        },
+        {
+          "semantic_key": "auth.field.hint_email_address",
+          "category": "Form labels and placeholders",
+          "source_text": "Email Address",
+          "translated_text": "Địa chỉ email",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Vietnamese input field label.",
+          "issues": []
+        },
+        {
+          "semantic_key": "auth.field.hint_full_name",
+          "category": "Form labels and placeholders",
+          "source_text": "Full Name",
+          "translated_text": "Họ và tên",
+          "confidence_score": 0.98,
+          "contextual_notes": "Culturally authentic Vietnamese phrasing for full personal name.",
+          "issues": []
+        },
+        {
+          "semantic_key": "authentication.hint.login_prompt_password",
+          "category": "Form labels and placeholders",
+          "source_text": "Password",
+          "translated_text": "Mật khẩu",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Vietnamese authentication password label.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.alert.error",
+          "category": "Alerts and errors",
+          "source_text": "Error",
+          "translated_text": "Lỗi",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard concise Vietnamese alert header for error states.",
+          "issues": []
+        },
+        {
+          "semantic_key": "authentication.alert_msg.error_password_required",
+          "category": "Alerts and errors",
+          "source_text": "Enter your password",
+          "translated_text": "Vui lòng nhập mật khẩu của bạn",
+          "confidence_score": 0.98,
+          "contextual_notes": "Courteous Vietnamese form validation prompt.",
+          "issues": []
+        },
+        {
+          "semantic_key": "projectmanagement.alert_title.error_invalid_email",
+          "category": "Alerts and errors",
+          "source_text": "Enter a valid email",
+          "translated_text": "Vui lòng nhập email hợp lệ",
+          "confidence_score": 0.98,
+          "contextual_notes": "Courteous Vietnamese email validation alert.",
+          "issues": []
+        },
+        {
+          "semantic_key": "chat.acc.add_entry",
+          "category": "Accessibility labels",
+          "source_text": "Use this button to add another entry",
+          "translated_text": "Sử dụng nút này để thêm một mục gửi khác",
+          "confidence_score": 0.98,
+          "contextual_notes": "Precise Vietnamese screen reader guidance.",
+          "issues": []
+        },
+        {
+          "semantic_key": "mediacapture.acc.stop_recording",
+          "category": "Accessibility labels",
+          "source_text": "To stop your audio recording use this button",
+          "translated_text": "Sử dụng nút này để dừng ghi âm của bạn",
+          "confidence_score": 0.98,
+          "contextual_notes": "Clear Vietnamese audio capture control description.",
+          "issues": []
+        },
+        {
+          "semantic_key": "surveys.acc.unselectedoptioncontentdesc",
+          "category": "Accessibility labels",
+          "source_text": "Use this button to select this answer choice",
+          "translated_text": "Sử dụng nút này để chọn câu trả lời này",
+          "confidence_score": 0.98,
+          "contextual_notes": "Vietnamese accessibility description for unselected choice.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.action.camera",
+          "category": "Media controls",
+          "source_text": "Camera",
+          "translated_text": "Máy ảnh",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Vietnamese camera action term.",
+          "issues": []
+        },
+        {
+          "semantic_key": "mediacapture.btn.record",
+          "category": "Media controls",
+          "source_text": "Record",
+          "translated_text": "Ghi âm",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Vietnamese action button for starting recording.",
+          "issues": []
+        },
+        {
+          "semantic_key": "chat.composer.send",
+          "category": "Chat and task UI",
+          "source_text": "Send",
+          "translated_text": "Gửi",
+          "confidence_score": 0.98,
+          "contextual_notes": "Canonical chat message dispatch button. Disambiguated from next step.",
+          "issues": []
+        },
+        {
+          "semantic_key": "chat.btn.next_step",
+          "category": "Chat and task UI",
+          "source_text": "Send",
+          "translated_text": "Bước tiếp theo",
+          "confidence_score": 0.98,
+          "contextual_notes": "Phase 2.2.4 disambiguated action: proceed to next step in workflow.",
+          "issues": []
+        },
+        {
+          "semantic_key": "localizationresources.lbl.writecomment",
+          "category": "Chat and task UI",
+          "source_text": "Write comment..",
+          "translated_text": "Viết bình luận..",
+          "confidence_score": 0.98,
+          "contextual_notes": "Vietnamese comment input hint preserving double-dot punctuation.",
+          "issues": []
+        }
+      ]
+    },
+    "th": {
+      "total_keys": 20,
+      "passed_validation": 20,
+      "failed_validation": 0,
+      "translations": [
+        {
+          "semantic_key": "navigation.tab.mytasks",
+          "category": "Navigation",
+          "source_text": "My Tasks",
+          "translated_text": "งานของฉัน",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Thai UI term for personal task listing.",
+          "issues": []
+        },
+        {
+          "semantic_key": "navigation.btn.workspaces",
+          "category": "Navigation",
+          "source_text": "Workspaces",
+          "translated_text": "พื้นที่ทำงาน",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Thai term for collaborative workspace containers.",
+          "issues": []
+        },
+        {
+          "semantic_key": "core.lbl.profile",
+          "category": "Navigation",
+          "source_text": "Profile",
+          "translated_text": "โปรไฟล์",
+          "confidence_score": 0.98,
+          "contextual_notes": "Widely adopted natural Thai mobile UI term for user profile.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.btn.continue",
+          "category": "Buttons and actions",
+          "source_text": "Continue",
+          "translated_text": "ดำเนินการต่อ",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard polite Thai action button for continuing.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.btn.cancel",
+          "category": "Buttons and actions",
+          "source_text": "Cancel",
+          "translated_text": "ยกเลิก",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Thai UI cancellation button.",
+          "issues": []
+        },
+        {
+          "semantic_key": "navigation.btn.newentry",
+          "category": "Buttons and actions",
+          "source_text": "New Entry",
+          "translated_text": "รายการใหม่",
+          "confidence_score": 0.98,
+          "contextual_notes": "Glossary term: new qualitative research submission.",
+          "issues": []
+        },
+        {
+          "semantic_key": "auth.field.hint_email_address",
+          "category": "Form labels and placeholders",
+          "source_text": "Email Address",
+          "translated_text": "ที่อยู่อีเมล",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Thai form placeholder for email.",
+          "issues": []
+        },
+        {
+          "semantic_key": "auth.field.hint_full_name",
+          "category": "Form labels and placeholders",
+          "source_text": "Full Name",
+          "translated_text": "ชื่อ-นามสกุล",
+          "confidence_score": 0.98,
+          "contextual_notes": "Conventional Thai form field for first and last name.",
+          "issues": []
+        },
+        {
+          "semantic_key": "authentication.hint.login_prompt_password",
+          "category": "Form labels and placeholders",
+          "source_text": "Password",
+          "translated_text": "รหัสผ่าน",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Thai security password term.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.alert.error",
+          "category": "Alerts and errors",
+          "source_text": "Error",
+          "translated_text": "ข้อผิดพลาด",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard formal Thai alert title for system and form errors.",
+          "issues": []
+        },
+        {
+          "semantic_key": "authentication.alert_msg.error_password_required",
+          "category": "Alerts and errors",
+          "source_text": "Enter your password",
+          "translated_text": "กรุณากรอกรหัสผ่านของคุณ",
+          "confidence_score": 0.98,
+          "contextual_notes": "Polite Thai input validation instruction.",
+          "issues": []
+        },
+        {
+          "semantic_key": "projectmanagement.alert_title.error_invalid_email",
+          "category": "Alerts and errors",
+          "source_text": "Enter a valid email",
+          "translated_text": "กรุณากรอกอีเมลที่ถูกต้อง",
+          "confidence_score": 0.98,
+          "contextual_notes": "Clear, polite Thai input validation requirement.",
+          "issues": []
+        },
+        {
+          "semantic_key": "chat.acc.add_entry",
+          "category": "Accessibility labels",
+          "source_text": "Use this button to add another entry",
+          "translated_text": "ใช้ปุ่มนี้เพื่อเพิ่มรายการอื่น",
+          "confidence_score": 0.98,
+          "contextual_notes": "Natural Thai accessibility label explaining button behavior.",
+          "issues": []
+        },
+        {
+          "semantic_key": "mediacapture.acc.stop_recording",
+          "category": "Accessibility labels",
+          "source_text": "To stop your audio recording use this button",
+          "translated_text": "ใช้ปุ่มนี้เพื่อหยุดการบันทึกเสียงของคุณ",
+          "confidence_score": 0.98,
+          "contextual_notes": "Thai accessibility description for recording controls.",
+          "issues": []
+        },
+        {
+          "semantic_key": "surveys.acc.unselectedoptioncontentdesc",
+          "category": "Accessibility labels",
+          "source_text": "Use this button to select this answer choice",
+          "translated_text": "ใช้ปุ่มนี้เพื่อเลือกคำตอบนี้",
+          "confidence_score": 0.98,
+          "contextual_notes": "Thai accessibility guidance for survey option selection.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.action.camera",
+          "category": "Media controls",
+          "source_text": "Camera",
+          "translated_text": "กล้อง",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Thai UI term for camera launch.",
+          "issues": []
+        },
+        {
+          "semantic_key": "mediacapture.btn.record",
+          "category": "Media controls",
+          "source_text": "Record",
+          "translated_text": "บันทึก",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Thai action button for initiating recording.",
+          "issues": []
+        },
+        {
+          "semantic_key": "chat.composer.send",
+          "category": "Chat and task UI",
+          "source_text": "Send",
+          "translated_text": "ส่ง",
+          "confidence_score": 0.98,
+          "contextual_notes": "Canonical Thai chat message dispatch button.",
+          "issues": []
+        },
+        {
+          "semantic_key": "chat.btn.next_step",
+          "category": "Chat and task UI",
+          "source_text": "Send",
+          "translated_text": "ขั้นตอนถัดไป",
+          "confidence_score": 0.98,
+          "contextual_notes": "Phase 2.2.4 disambiguated action: proceed to next step in workflow.",
+          "issues": []
+        },
+        {
+          "semantic_key": "localizationresources.lbl.writecomment",
+          "category": "Chat and task UI",
+          "source_text": "Write comment..",
+          "translated_text": "เขียนความคิดเห็น..",
+          "confidence_score": 0.98,
+          "contextual_notes": "Thai comment input hint preserving double-dot punctuation.",
+          "issues": []
+        }
+      ]
+    },
+    "pl": {
+      "total_keys": 20,
+      "passed_validation": 20,
+      "failed_validation": 0,
+      "translations": [
+        {
+          "semantic_key": "navigation.tab.mytasks",
+          "category": "Navigation",
+          "source_text": "My Tasks",
+          "translated_text": "Moje zadania",
+          "confidence_score": 0.98,
+          "contextual_notes": "Nominative plural noun phrase standard for Polish mobile tab navigation.",
+          "issues": []
+        },
+        {
+          "semantic_key": "navigation.btn.workspaces",
+          "category": "Navigation",
+          "source_text": "Workspaces",
+          "translated_text": "Obszar roboczy",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Polish UI term for research workspaces.",
+          "issues": []
+        },
+        {
+          "semantic_key": "core.lbl.profile",
+          "category": "Navigation",
+          "source_text": "Profile",
+          "translated_text": "Profil",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Polish software terminology for user profile.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.btn.continue",
+          "category": "Buttons and actions",
+          "source_text": "Continue",
+          "translated_text": "Kontynuuj",
+          "confidence_score": 0.98,
+          "contextual_notes": "Imperative verb form standard for Polish action buttons.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.btn.cancel",
+          "category": "Buttons and actions",
+          "source_text": "Cancel",
+          "translated_text": "Anuluj",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard imperative Polish button for modal/dialog cancellation.",
+          "issues": []
+        },
+        {
+          "semantic_key": "navigation.btn.newentry",
+          "category": "Buttons and actions",
+          "source_text": "New Entry",
+          "translated_text": "Nowy wpis",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Polish noun phrase for creating a new response entry.",
+          "issues": []
+        },
+        {
+          "semantic_key": "auth.field.hint_email_address",
+          "category": "Form labels and placeholders",
+          "source_text": "Email Address",
+          "translated_text": "Adres e-mail",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Polish input field label with conventional hyphenation.",
+          "issues": []
+        },
+        {
+          "semantic_key": "auth.field.hint_full_name",
+          "category": "Form labels and placeholders",
+          "source_text": "Full Name",
+          "translated_text": "Imię i nazwisko",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Polish registration label for first name and surname.",
+          "issues": []
+        },
+        {
+          "semantic_key": "authentication.hint.login_prompt_password",
+          "category": "Form labels and placeholders",
+          "source_text": "Password",
+          "translated_text": "Hasło",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Polish authentication field label.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.alert.error",
+          "category": "Alerts and errors",
+          "source_text": "Error",
+          "translated_text": "Błąd",
+          "confidence_score": 0.98,
+          "contextual_notes": "Canonical Polish alert title standard across software interfaces.",
+          "issues": []
+        },
+        {
+          "semantic_key": "authentication.alert_msg.error_password_required",
+          "category": "Alerts and errors",
+          "source_text": "Enter your password",
+          "translated_text": "Wprowadź swoje hasło",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Polish imperative validation message.",
+          "issues": []
+        },
+        {
+          "semantic_key": "projectmanagement.alert_title.error_invalid_email",
+          "category": "Alerts and errors",
+          "source_text": "Enter a valid email",
+          "translated_text": "Wprowadź prawidłowy adres e-mail",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Polish form validation error.",
+          "issues": []
+        },
+        {
+          "semantic_key": "chat.acc.add_entry",
+          "category": "Accessibility labels",
+          "source_text": "Use this button to add another entry",
+          "translated_text": "Użyj tego przycisku, aby dodać kolejny wpis",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Polish accessibility label for screen readers.",
+          "issues": []
+        },
+        {
+          "semantic_key": "mediacapture.acc.stop_recording",
+          "category": "Accessibility labels",
+          "source_text": "To stop your audio recording use this button",
+          "translated_text": "Użyj tego przycisku, aby zatrzymać nagrywanie dźwięku",
+          "confidence_score": 0.98,
+          "contextual_notes": "Polish accessibility label for media recording control.",
+          "issues": []
+        },
+        {
+          "semantic_key": "surveys.acc.unselectedoptioncontentdesc",
+          "category": "Accessibility labels",
+          "source_text": "Use this button to select this answer choice",
+          "translated_text": "Użyj tego przycisku, aby wybrać tę odpowiedź",
+          "confidence_score": 0.98,
+          "contextual_notes": "Polish accessibility label for survey choice selection.",
+          "issues": []
+        },
+        {
+          "semantic_key": "common.action.camera",
+          "category": "Media controls",
+          "source_text": "Camera",
+          "translated_text": "Aparat",
+          "confidence_score": 0.98,
+          "contextual_notes": "Standard Polish mobile UI term for camera photo capture.",
+          "issues": []
+        },
+        {
+          "semantic_key": "mediacapture.btn.record",
+          "category": "Media controls",
+          "source_text": "Record",
+          "translated_text": "Nagraj",
+          "confidence_score": 0.98,
+          "contextual_notes": "Imperative Polish verb for audio recording initiation.",
+          "issues": []
+        },
+        {
+          "semantic_key": "chat.composer.send",
+          "category": "Chat and task UI",
+          "source_text": "Send",
+          "translated_text": "Wyślij",
+          "confidence_score": 0.98,
+          "contextual_notes": "Canonical Polish chat composer action. Disambiguated from next step.",
+          "issues": []
+        },
+        {
+          "semantic_key": "chat.btn.next_step",
+          "category": "Chat and task UI",
+          "source_text": "Send",
+          "translated_text": "Następny krok",
+          "confidence_score": 0.98,
+          "contextual_notes": "Phase 2.2.4 disambiguated action: proceed to next step in workflow.",
+          "issues": []
+        },
+        {
+          "semantic_key": "localizationresources.lbl.writecomment",
+          "category": "Chat and task UI",
+          "source_text": "Write comment..",
+          "translated_text": "Napisz komentarz..",
+          "confidence_score": 0.98,
+          "contextual_notes": "Polish comment prompt preserving exact double-dot punctuation.",
+          "issues": []
+        }
+      ]
+    }
+  },
+  "token_metrics": {
+    "prompt_tokens": 41194,
+    "completion_tokens": 1404,
+    "total_tokens": 42598,
+    "total_latency_ms": 1890.3702060197247
+  },
+  "validation_summary": {
+    "total_checked": 80,
+    "total_passed": 80,
+    "total_issues": 0,
+    "issues": []
+  }
+}

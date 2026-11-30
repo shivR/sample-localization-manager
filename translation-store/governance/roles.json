@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-09T19:00:00Z",
+  "roles": {
+    "translator": {
+      "role": "translator",
+      "display_name": "Linguist / Translator",
+      "description": "Enters drafts, reads contextual notes, and submits translations for review",
+      "capabilities": [
+        "queue.view_assigned",
+        "translation.draft",
+        "translation.submit",
+        "export.assignments",
+        "import.translations"
+      ],
+      "prohibitions": [
+        "translation.approve",
+        "translation.publish",
+        "self_approval"
+      ]
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "display_name": "Linguistic Reviewer / QA Lead",
+      "description": "Conducts side-by-side linguistic comparison, placeholder validation, and approves/rejects",
+      "capabilities": [
+        "queue.view_assigned",
+        "queue.view_all",
+        "translation.review",
+        "translation.approve",
+        "translation.reject",
+        "export.assignments",
+        "import.translations",
+        "governance.audit_log"
+      ],
+      "prohibitions": [
+        "self_approval",
+        "bundle.publish"
+      ]
+    },
+    "administrator": {
+      "role": "administrator",
+      "display_name": "Localization Platform Administrator",
+      "description": "Full platform administration, user assignments, glossary governance, and publication gating",
+      "capabilities": [
+        "queue.view_all",
+        "translation.draft",
+        "translation.submit",
+        "translation.review",
+        "translation.approve",
+        "translation.reject",
+        "translation.edit_approved",
+        "export.assignments",
+        "import.translations",
+        "governance.assign",
+        "governance.glossary",
+        "governance.audit_log",
+        "bundle.publish"
+      ],
+      "prohibitions": [
+        "bypass_deterministic_validation"
+      ]
+    }
+  }
+}

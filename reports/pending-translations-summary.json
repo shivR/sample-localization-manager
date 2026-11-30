@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-11-29T12:00:00Z",
+  "total_global_ui_keys": 511,
+  "locales": {
+    "de": {
+      "language_name": "German",
+      "pending_count": 131
+    },
+    "es": {
+      "language_name": "Spanish",
+      "pending_count": 131
+    },
+    "es-419": {
+      "language_name": "Spanish (Latin America)",
+      "pending_count": 301
+    },
+    "fr": {
+      "language_name": "French",
+      "pending_count": 132
+    },
+    "hi": {
+      "language_name": "Hindi",
+      "pending_count": 137
+    },
+    "it": {
+      "language_name": "Italian",
+      "pending_count": 135
+    },
+    "ja": {
+      "language_name": "Japanese",
+      "pending_count": 136
+    },
+    "ko": {
+      "language_name": "Korean",
+      "pending_count": 136
+    },
+    "nl": {
+      "language_name": "Dutch",
+      "pending_count": 133
+    },
+    "pt": {
+      "language_name": "Portuguese",
+      "pending_count": 135
+    },
+    "zh": {
+      "language_name": "Chinese (Simplified)",
+      "pending_count": 140
+    },
+    "id": {
+      "language_name": "Indonesian",
+      "pending_count": 508
+    },
+    "vi": {
+      "language_name": "Vietnamese",
+      "pending_count": 508
+    },
+    "th": {
+      "language_name": "Thai",
+      "pending_count": 463
+    },
+    "pl": {
+      "language_name": "Polish",
+      "pending_count": 463
+    },
+    "ar": {
+      "language_name": "Arabic",
+      "pending_count": 463
+    },
+    "nb": {
+      "language_name": "Norwegian Bokmål",
+      "pending_count": 460
+    },
+    "ru": {
+      "language_name": "Russian",
+      "pending_count": 463
+    },
+    "sv": {
+      "language_name": "Swedish",
+      "pending_count": 463
+    },
+    "ur": {
+      "language_name": "Urdu",
+      "pending_count": 466
+    }
+  }
+}

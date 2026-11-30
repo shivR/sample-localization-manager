@@ -1,0 +1,38 @@
+name: Scheduled Drift Detection & Store Health
+
+on:
+  schedule:
+    # Run every Monday at 06:00 UTC
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+jobs:
+  detect-drift:
+    name: Detect Translation Drift
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Source Hash Parity Audit
+        run: |
+          python3 scripts/translation/check_source_hashes.py
+
+      - name: Validate Translation Store Consistency
+        run: |
+          python3 scripts/translation/validate_bundles.py
+
+      - name: Generate Coverage & Status Summary
+        run: |
+          python3 scripts/publish/inspect_releases.py status

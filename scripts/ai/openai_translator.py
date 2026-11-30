@@ -25,16 +25,26 @@ LOCALES_DIR = os.path.join(WORKSPACE_DIR, "translation-store", "locales")
 
 LOCALE_NAMES = {
     "en": "English",
+    "de": "German",
     "es": "Spanish",
-    "th": "Thai",
+    "es-419": "Spanish (Latin America)",
+    "fr": "French",
+    "hi": "Hindi",
+    "it": "Italian",
+    "ja": "Japanese",
+    "ko": "Korean",
+    "nl": "Dutch",
+    "pt": "Portuguese",
+    "zh": "Chinese (Simplified)",
     "id": "Indonesian",
     "vi": "Vietnamese",
+    "th": "Thai",
     "pl": "Polish",
-    "fr": "French",
-    "de": "German",
-    "ja": "Japanese",
-    "hi": "Hindi",
-    "pt": "Portuguese"
+    "ar": "Arabic",
+    "nb": "Norwegian Bokmål",
+    "ru": "Russian",
+    "sv": "Swedish",
+    "ur": "Urdu"
 }
 
 def extract_placeholders(text: str) -> set:

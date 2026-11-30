@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-09T19:30:00Z",
+  "phase": "3.3",
+  "phase_name": "Human Translation Management and Review Workflow",
+  "status": "PASSED",
+  "catalog_baseline": {
+    "sha256": "26da2a657d1cdf991a7a36cdebae35daf7a66a253e24126df1542889d4f0a495",
+    "total_semantic_keys": 604,
+    "global_ui_keys": 509,
+    "researcher_content_keys": 80,
+    "runtime_parameters": 11,
+    "technical_keys": 4
+  },
+  "schema_validation": {
+    "total_schemas": 11,
+    "draft07_conformance": "100%",
+    "schemas": [
+      {"name": "translation-bundle.schema.json", "status": "PASSED"},
+      {"name": "language-metadata.schema.json", "status": "PASSED"},
+      {"name": "translation-memory.schema.json", "status": "PASSED"},
+      {"name": "manifest.schema.json", "status": "PASSED"},
+      {"name": "translation-lifecycle.schema.json", "status": "PASSED"},
+      {"name": "translation-assignment.schema.json", "status": "PASSED"},
+      {"name": "translation-exchange.schema.json", "status": "PASSED"},
+      {"name": "semantic-key.schema.json", "status": "PASSED"},
+      {"name": "source-reference.schema.json", "status": "PASSED"},
+      {"name": "translation.schema.json", "status": "PASSED"},
+      {"name": "bundle.schema.json", "status": "PASSED"}
+    ]
+  },
+  "governance_validation": {
+    "lifecycle_config": {
+      "path": "translation-store/governance/lifecycle-config.json",
+      "states_count": 9,
+      "transitions_count": 11,
+      "status": "PASSED"
+    },
+    "translator_assignments": {
+      "path": "translation-store/governance/assignments.json",
+      "total_assignments": 4,
+      "status": "PASSED"
+    },
+    "reviewer_assignments": {
+      "path": "translation-store/governance/reviewer-assignments.json",
+      "total_assignments": 4,
+      "status": "PASSED"
+    },
+    "roles": {
+      "path": "translation-store/governance/roles.json",
+      "roles_count": 3,
+      "status": "PASSED"
+    },
+    "audit_log": {
+      "path": "translation-store/governance/audit-log.json",
+      "total_entries": 5,
+      "status": "PASSED"
+    }
+  },
+  "exchange_samples_validation": {
+    "pending_export_sample_json": {
+      "path": "translation-store/exchange/samples/pending-export-sample.json",
+      "total_records": 461,
+      "status": "PASSED"
+    },
+    "pending_export_sample_csv": {
+      "path": "translation-store/exchange/samples/pending-export-sample.csv",
+      "total_records": 461,
+      "status": "PASSED"
+    },
+    "human_import_sample_json": {
+      "path": "translation-store/exchange/samples/human-import-sample.json",
+      "total_records": 5,
+      "status": "PASSED"
+    },
+    "human_import_sample_csv": {
+      "path": "translation-store/exchange/samples/human-import-sample.csv",
+      "total_records": 5,
+      "status": "PASSED"
+    }
+  },
+  "translation_bundles_validation": {
+    "locales": {
+      "en": {
+        "total_keys": 509,
+        "approved_keys": 509,
+        "translated_keys": 509,
+        "untranslated_keys": 0,
+        "payload_hash": "b5aa283dfa219d23124eb552149a6e3a4569a43c675f2f6b4cc54b1f96c831b2",
+        "status": "PASSED"
+      },
+      "id": {
+        "total_keys": 509,
+        "approved_keys": 0,
+        "translated_keys": 3,
+        "untranslated_keys": 506,
+        "payload_hash": "ea66e865565ed7b5025d43e04b2b989f46d92fa550fb21f9a80dfafc4e123b9b",
+        "status": "PASSED"
+      },
+      "vi": {
+        "total_keys": 509,
+        "approved_keys": 0,
+        "translated_keys": 3,
+        "untranslated_keys": 506,
+        "payload_hash": "87612c15b3a7e4b2165b99f6abc6ed61d258c6803ecefa9955cfcad4777d76e1",
+        "status": "PASSED"
+      },
+      "th": {
+        "total_keys": 509,
+        "approved_keys": 0,
+        "translated_keys": 48,
+        "untranslated_keys": 461,
+        "payload_hash": "2eff8bf938b5437e55a793f587f40a550d0b4bffe039252b5047bfa6e79e59da",
+        "status": "PASSED"
+      },
+      "pl": {
+        "total_keys": 509,
+        "approved_keys": 0,
+        "translated_keys": 48,
+        "untranslated_keys": 461,
+        "payload_hash": "b2b51375dcabbc7b33f30c45b9866c730022b2b37913310f64f30e8c0ff11daa",
+        "status": "PASSED"
+      }
+    }
+  },
+  "source_hash_parity": {
+    "total_records_checked": 2625,
+    "hash_mismatches": 0,
+    "parity_rate": "100.0%"
+  },
+  "invariant_checks": {
+    "self_approval_prohibited": "VERIFIED_ENFORCED",
+    "unauthorized_ai_drafts_quarantined": "VERIFIED_ENFORCED",
+    "unreviewed_records_approval_prohibited": "VERIFIED_ENFORCED",
+    "placeholder_integrity_enforced": "VERIFIED_ENFORCED",
+    "glossary_compliance_enforced": "VERIFIED_ENFORCED"
+  }
+}

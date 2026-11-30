@@ -1,0 +1,388 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-06T22:30:00Z",
+  "title": "EthOS Central Localization Glossary",
+  "description": "Standardized domain terminology, preferred locale translations, and prohibited terms across EthOS mobile and web platforms",
+  "terms": [
+    {
+      "term_id": "ethos-brand",
+      "category": "EthOS-specific",
+      "english_term": "EthOS",
+      "context": "Brand name of the qualitative research platform and mobile application",
+      "preferred_translations": {
+        "id": "EthOS",
+        "vi": "EthOS",
+        "th": "EthOS",
+        "pl": "EthOS"
+      },
+      "prohibited_alternatives": {
+        "id": ["Etos", "Sistem EthOS"],
+        "vi": ["Hệ thống Ethos", "Et-ốt"],
+        "th": ["อีธอส"],
+        "pl": ["Etos"]
+      },
+      "notes": "Protected proper noun and registered trademark. Must remain in Latin script unchanged across all languages."
+    },
+    {
+      "term_id": "workspace",
+      "category": "Project and workspace",
+      "english_term": "Workspace",
+      "context": "Organizational container for multiple client research projects",
+      "preferred_translations": {
+        "id": "Ruang Kerja",
+        "vi": "Không gian làm việc",
+        "th": "พื้นที่ทำงาน",
+        "pl": "Obszar roboczy"
+      },
+      "prohibited_alternatives": {
+        "id": ["Tempat kerja", "Biro"],
+        "vi": ["Phòng làm việc"],
+        "th": ["ที่ทำงาน"],
+        "pl": ["Przestrzeń pracy"]
+      },
+      "notes": "Use consistent terminology for client workspaces."
+    },
+    {
+      "term_id": "project",
+      "category": "Project and workspace",
+      "english_term": "Project",
+      "context": "A specific research study or initiative in which participants enroll",
+      "preferred_translations": {
+        "id": "Proyek",
+        "vi": "Dự án",
+        "th": "โครงการ",
+        "pl": "Projekt"
+      },
+      "prohibited_alternatives": {
+        "id": ["Rencana", "Program"],
+        "vi": ["Đề án", "Kế hoạch"],
+        "th": ["โปรเจกต์"],
+        "pl": ["Zadanie badawcze"]
+      },
+      "notes": "Refers to the overarching research project."
+    },
+    {
+      "term_id": "entry",
+      "category": "Task and study",
+      "english_term": "Entry",
+      "context": "A submitted qualitative research response or post submitted by a participant",
+      "preferred_translations": {
+        "id": "Entri",
+        "vi": "Mục gửi",
+        "th": "รายการ",
+        "pl": "Wpis"
+      },
+      "prohibited_alternatives": {
+        "id": ["Masukan", "Pintu masuk"],
+        "vi": ["Lối vào", "Bài đăng"],
+        "th": ["ทางเข้า"],
+        "pl": ["Wejście", "Zgłoszenie"]
+      },
+      "notes": "Crucial distinction: 'Entry' is an artifact/post created by the participant, not a physical entrance or login action."
+    },
+    {
+      "term_id": "new-entry",
+      "category": "Task and study",
+      "english_term": "New Entry",
+      "context": "Primary call-to-action button allowing participants to record and submit a response",
+      "preferred_translations": {
+        "id": "Entri Baru",
+        "vi": "Mục gửi mới",
+        "th": "รายการใหม่",
+        "pl": "Nowy wpis"
+      },
+      "prohibited_alternatives": {
+        "id": ["Masuk Baru"],
+        "vi": ["Vào mới"],
+        "th": ["เข้าใหม่"],
+        "pl": ["Nowe wejście"]
+      },
+      "notes": "Common button action in Task and Chat screens."
+    },
+    {
+      "term_id": "task",
+      "category": "Task and study",
+      "english_term": "Task",
+      "context": "An assigned research activity that a participant must complete",
+      "preferred_translations": {
+        "id": "Tugas",
+        "vi": "Nhiệm vụ",
+        "th": "งาน",
+        "pl": "Zadanie"
+      },
+      "prohibited_alternatives": {
+        "id": ["Pekerjaan"],
+        "vi": ["Việc"],
+        "th": ["ภารกิจ"],
+        "pl": ["Obowiązek"]
+      },
+      "notes": "Standard research task."
+    },
+    {
+      "term_id": "my-tasks",
+      "category": "Task and study",
+      "english_term": "My Tasks",
+      "context": "Navigation tab or screen title displaying tasks assigned to the participant",
+      "preferred_translations": {
+        "id": "Tugas Saya",
+        "vi": "Nhiệm vụ của tôi",
+        "th": "งานของฉัน",
+        "pl": "Moje zadania"
+      },
+      "prohibited_alternatives": {
+        "id": ["Tugasku"],
+        "vi": ["Nhiệm vụ tôi"],
+        "th": ["งานฉัน"],
+        "pl": ["Zadania moje"]
+      },
+      "notes": "Top-level application navigation destination."
+    },
+    {
+      "term_id": "participant",
+      "category": "Participant and researcher",
+      "english_term": "Participant",
+      "context": "End user participating in a qualitative study",
+      "preferred_translations": {
+        "id": "Peserta",
+        "vi": "Người tham gia",
+        "th": "ผู้เข้าร่วม",
+        "pl": "Uczestnik"
+      },
+      "prohibited_alternatives": {
+        "id": ["Anggota", "Partisipan"],
+        "vi": ["Thành viên"],
+        "th": ["สมาชิก"],
+        "pl": ["Członek", "Badany"]
+      },
+      "notes": "Polite and respectful term for end-users."
+    },
+    {
+      "term_id": "moderator",
+      "category": "Participant and researcher",
+      "english_term": "Moderator",
+      "context": "Researcher guiding the participant, posting tasks, and asking follow-up questions",
+      "preferred_translations": {
+        "id": "Moderator",
+        "vi": "Người điều phối",
+        "th": "ผู้ดำเนินรายการ",
+        "pl": "Moderator"
+      },
+      "prohibited_alternatives": {
+        "id": ["Pemandu", "Pengatur"],
+        "vi": ["Trọng tài", "Người giám sát"],
+        "th": ["ผู้คุม"],
+        "pl": ["Prowadzący", "Nadzorca"]
+      },
+      "notes": "Used in greeting dialogs and chat messaging."
+    },
+    {
+      "term_id": "researcher",
+      "category": "Participant and researcher",
+      "english_term": "Researcher",
+      "context": "Research team member analyzing submitted entries and location data",
+      "preferred_translations": {
+        "id": "Peneliti",
+        "vi": "Nhà nghiên cứu",
+        "th": "นักวิจัย",
+        "pl": "Badacz"
+      },
+      "prohibited_alternatives": {
+        "id": ["Riset"],
+        "vi": ["Người khảo sát"],
+        "th": ["ผู้ทำวิจัย"],
+        "pl": ["Naukowiec"]
+      },
+      "notes": "Used in permission disclosure notices (e.g. location permission)."
+    },
+    {
+      "term_id": "heat-map",
+      "category": "Task and study",
+      "english_term": "Heat Map",
+      "context": "Desktop-based interactive research task type analyzing visual attention",
+      "preferred_translations": {
+        "id": "Peta Panas (Heat Map)",
+        "vi": "Bản đồ nhiệt",
+        "th": "ฮีตแมป (Heat Map)",
+        "pl": "Mapa cieplna"
+      },
+      "prohibited_alternatives": {
+        "id": ["Peta temperatur"],
+        "vi": ["Bản đồ độ nóng"],
+        "th": ["แผนที่ความร้อน"],
+        "pl": ["Pomiary temperatury"]
+      },
+      "notes": "Specialized UX research methodology. Retain English term in parentheses where necessary for clarity."
+    },
+    {
+      "term_id": "screen-recording",
+      "category": "Media capture and recording",
+      "english_term": "Screen Recording",
+      "context": "Task type capturing digital activity or screen interactions",
+      "preferred_translations": {
+        "id": "Perekaman Layar",
+        "vi": "Ghi màn hình",
+        "th": "การบันทึกหน้าจอ",
+        "pl": "Nagrywanie ekranu"
+      },
+      "prohibited_alternatives": {
+        "id": ["Tangkap layar"],
+        "vi": ["Chụp màn hình"],
+        "th": ["จับภาพหน้าจอ"],
+        "pl": ["Zrzut ekranu"]
+      },
+      "notes": "Must distinguish video screen recording from a static screenshot/screen capture."
+    },
+    {
+      "term_id": "multi-step-survey",
+      "category": "Task and study",
+      "english_term": "Multi-step Survey",
+      "context": "Survey comprising sequential questions across multiple screens",
+      "preferred_translations": {
+        "id": "Survei Multilangkah",
+        "vi": "Khảo sát nhiều bước",
+        "th": "แบบสำรวจแบบหลายขั้นตอน",
+        "pl": "Ankieta wieloetapowa"
+      },
+      "prohibited_alternatives": {
+        "id": ["Kuesioner banyak langkah"],
+        "vi": ["Thăm dò"],
+        "th": ["โพล"],
+        "pl": ["Kwestionariusz schodkowy"]
+      },
+      "notes": "Survey task configuration."
+    },
+    {
+      "term_id": "matrix-question",
+      "category": "Task and study",
+      "english_term": "Matrix Question",
+      "context": "Grid of survey rating questions sharing a common scale",
+      "preferred_translations": {
+        "id": "Pertanyaan Matriks",
+        "vi": "Câu hỏi ma trận",
+        "th": "คำถามแบบเมทริกซ์",
+        "pl": "Pytanie macierzowe"
+      },
+      "prohibited_alternatives": {
+        "id": ["Tabel soal"],
+        "vi": ["Bảng hỏi"],
+        "th": ["ตารางคำถาม"],
+        "pl": ["Siatka pytań"]
+      },
+      "notes": "Standard survey methodology term."
+    },
+    {
+      "term_id": "log-in",
+      "category": "Authentication",
+      "english_term": "Log In",
+      "context": "Action to authenticate and enter the application",
+      "preferred_translations": {
+        "id": "Masuk",
+        "vi": "Đăng nhập",
+        "th": "เข้าสู่ระบบ",
+        "pl": "Zaloguj się"
+      },
+      "prohibited_alternatives": {
+        "id": ["Login", "Sign In"],
+        "vi": ["Vào"],
+        "th": ["ล็อกอิน"],
+        "pl": ["Wejdź", "Autoryzuj"]
+      },
+      "notes": "Standard authentication verb."
+    },
+    {
+      "term_id": "sign-out",
+      "category": "Authentication",
+      "english_term": "Sign Out",
+      "context": "Action to terminate session and exit account",
+      "preferred_translations": {
+        "id": "Keluar",
+        "vi": "Đăng xuất",
+        "th": "ออกจากระบบ",
+        "pl": "Wyloguj się"
+      },
+      "prohibited_alternatives": {
+        "id": ["Cabut"],
+        "vi": ["Thoát"],
+        "th": ["ออก"],
+        "pl": ["Wyjdź"]
+      },
+      "notes": "Consistent across drawer and settings menus."
+    },
+    {
+      "term_id": "next-step",
+      "category": "Common Actions & Alerts",
+      "english_term": "Next Step",
+      "context": "Action button in Chat screens to proceed with workflow",
+      "preferred_translations": {
+        "id": "Langkah Berikutnya",
+        "vi": "Bước tiếp theo",
+        "th": "ขั้นตอนถัดไป",
+        "pl": "Następny krok"
+      },
+      "prohibited_alternatives": {
+        "id": ["Kirim", "Kirim Pesan"],
+        "vi": ["Gửi tin"],
+        "th": ["ส่ง"],
+        "pl": ["Wyślij", "Wyślij wiadomość"]
+      },
+      "notes": "Governed by authoritative Phase 2.2.4 decision: Must not be conflated with chat message Send action."
+    },
+    {
+      "term_id": "send-chat-message",
+      "category": "Common Actions & Alerts",
+      "english_term": "Send",
+      "context": "Chat composer button to dispatch typed text to moderator",
+      "preferred_translations": {
+        "id": "Kirim",
+        "vi": "Gửi",
+        "th": "ส่ง",
+        "pl": "Wyślij"
+      },
+      "prohibited_alternatives": {
+        "id": ["Langkah Berikutnya"],
+        "vi": ["Tiếp theo"],
+        "th": ["ถัดไป"],
+        "pl": ["Następny"]
+      },
+      "notes": "Canonical chat message submission action."
+    },
+    {
+      "term_id": "notification-bell",
+      "category": "Accessibility",
+      "english_term": "Notification bell",
+      "context": "Visual bell icon alerting participants to new activities and messages",
+      "preferred_translations": {
+        "id": "Lonceng notifikasi",
+        "vi": "Chuông thông báo",
+        "th": "กระดิ่งแจ้งเตือน",
+        "pl": "Dzwonek powiadomień"
+      },
+      "prohibited_alternatives": {
+        "id": ["Bel"],
+        "vi": ["Còi"],
+        "th": ["ระฆัง"],
+        "pl": ["Alarm"]
+      },
+      "notes": "Appears in accessibility content descriptions and moderator guidance strings."
+    },
+    {
+      "term_id": "tech-support",
+      "category": "Common Actions & Alerts",
+      "english_term": "Contact Tech Support",
+      "context": "Assistance link for participants encountering mobile app or device problems",
+      "preferred_translations": {
+        "id": "Hubungi Dukungan Teknis",
+        "vi": "Liên hệ hỗ trợ kỹ thuật",
+        "th": "ติดต่อฝ่ายสนับสนุนด้านเทคนิค",
+        "pl": "Skontaktuj się z pomocą techniczną"
+      },
+      "prohibited_alternatives": {
+        "id": ["Bantuan Komputer"],
+        "vi": ["Trợ giúp"],
+        "th": ["ฝ่ายไอที"],
+        "pl": ["Obsługa klienta"]
+      },
+      "notes": "Top-level help and contact drawer item."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ethos.pcg.com/schemas/manifest.schema.json",
+  "title": "EthOS Workspace Manifest Schema",
+  "description": "Defines workspace manifests for ingestion tracking, catalog generation, and release distributions",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "manifest_type",
+    "summary"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "description": "Schema version of the manifest format"
+    },
+    "manifest_type": {
+      "type": "string",
+      "enum": ["ingestion", "catalog", "distribution", "audit"],
+      "description": "Type and role of this manifest document"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 generation timestamp"
+    },
+    "ingested_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 ingestion timestamp if applicable"
+    },
+    "manifest_purpose": {
+      "type": "string",
+      "description": "Descriptive context of the manifest contents"
+    },
+    "environment": {
+      "type": "string",
+      "enum": ["development", "staging", "production"],
+      "description": "Deployment environment tier"
+    },
+    "master_catalog": {
+      "type": "object",
+      "description": "Master catalog reference for distribution manifests"
+    },
+    "distribution_delivery": {
+      "type": "object",
+      "description": "Firebase delivery configuration and security parameters"
+    },
+    "locales": {
+      "type": "object",
+      "description": "Locales included in the distribution manifest"
+    },
+    "sources": {
+      "type": "object",
+      "description": "Detailed source breakdown by platform or module",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["repository_name", "commit_sha", "artifacts"],
+        "properties": {
+          "repository_name": { "type": "string" },
+          "repository_git_origin": { "type": "string" },
+          "commit_sha": { "type": "string" },
+          "branch": { "type": "string" },
+          "extraction_tool": { "type": "string" },
+          "extraction_version": { "type": "string" },
+          "source_language": { "type": "string" },
+          "total_inventory_records": { "type": "integer" },
+          "total_files_scanned": { "type": "integer" },
+          "total_artifacts": { "type": "integer" },
+          "artifacts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["filename", "size_bytes", "sha256", "checksum_verified"],
+              "properties": {
+                "filename": { "type": "string" },
+                "source_path": { "type": "string" },
+                "destination_path": { "type": "string" },
+                "size_bytes": { "type": "integer" },
+                "sha256": { "type": "string" },
+                "checksum_verified": { "type": "boolean" },
+                "overwritten": { "type": "boolean" }
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "total_artifacts_ingested": { "type": "integer" },
+        "checksum_mismatches": { "type": "integer" },
+        "unverified_artifacts": { "type": "integer" },
+        "overwritten_existing_artifacts": { "type": "integer" },
+        "inventory_validation_status": { "type": "string" },
+        "total_locales": { "type": "integer" },
+        "source_locale": { "type": "string" },
+        "total_keys": { "type": "integer" },
+        "approved_bundles": { "type": "integer" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

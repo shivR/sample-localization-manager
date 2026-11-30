@@ -1,0 +1,136 @@
+{
+  "phase": "3.4",
+  "phase_name": "Firebase Localization Distribution and Publishing Infrastructure",
+  "generated_at": "2026-11-09T20:07:00Z",
+  "status": "PASSED",
+  "master_catalog": {
+    "path": "catalog/master-catalog.json",
+    "sha256": "26da2a657d1cdf991a7a36cdebae35daf7a66a253e24126df1542889d4f0a495",
+    "total_keys": 604,
+    "eligible_global_ui_keys": 509,
+    "segregated_researcher_keys": 80,
+    "excluded_runtime_keys": 11,
+    "excluded_technical_keys": 4
+  },
+  "environments": {
+    "development": {
+      "project_id": "ethos-dev-cb87f",
+      "storage_bucket": "ethos-dev-cb87f.appspot.com",
+      "database_url": "https://ethos-dev-cb87f.firebaseio.com",
+      "manifest_path": "translation-store/releases/development/manifest.json",
+      "status": "INITIALIZED_AND_ACTIVE"
+    },
+    "staging": {
+      "project_id": "ethos-chat",
+      "storage_bucket": "ethos-chat.appspot.com",
+      "database_url": "https://ethos-chat.firebaseio.com",
+      "manifest_path": "translation-store/releases/staging/manifest.json",
+      "status": "READY_FOR_DEPLOYMENT"
+    },
+    "production": {
+      "project_id": "ethosapp-11363",
+      "storage_bucket": "ethosapp-11363.appspot.com",
+      "database_url": "https://ethosapp-11363.firebaseio.com",
+      "manifest_path": "translation-store/releases/production/manifest.json",
+      "status": "READY_FOR_DEPLOYMENT"
+    }
+  },
+  "schemas_validated": [
+    "schemas/published-bundle.schema.json",
+    "schemas/database-manifest.schema.json",
+    "schemas/release-metadata.schema.json",
+    "schemas/translation-bundle.schema.json",
+    "schemas/translation-lifecycle.schema.json",
+    "schemas/translation-assignment.schema.json",
+    "schemas/translation-exchange.schema.json",
+    "schemas/language-metadata.schema.json",
+    "schemas/manifest.schema.json",
+    "schemas/translation-memory.schema.json"
+  ],
+  "published_releases": {
+    "development": {
+      "en": {
+        "version": "1.0.0",
+        "path": "localization/development/locales/en/1.0.0/bundle.json",
+        "checksum": "cebaf2fe4fe95f480392ec844b20a76f284bc2845c479e0a02cb4bfbb3e18585",
+        "payload_hash": "e1f1d1bc5087d0e8e6e5db8b0ca9623e5a329d2f2d908e2f89bbffaf76d91da3",
+        "status": "ACTIVE",
+        "coverage_percent": 100.0,
+        "approved_keys_count": 509,
+        "total_catalog_keys": 509
+      },
+      "id": {
+        "version": "1.0.0",
+        "path": "localization/development/locales/id/1.0.0/bundle.json",
+        "checksum": "c1c1f6891f23d37119ff38cfefea343a42eb6c109cb3298cb3d21c320875bc0c",
+        "payload_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "ACTIVE",
+        "coverage_percent": 0.0,
+        "approved_keys_count": 0,
+        "total_catalog_keys": 509
+      },
+      "vi": {
+        "version": "1.0.0",
+        "path": "localization/development/locales/vi/1.0.0/bundle.json",
+        "checksum": "1c66eb46f047205e94b22c7a36a7139164627beeb52042845f8f3066444e235e",
+        "payload_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "ACTIVE",
+        "coverage_percent": 0.0,
+        "approved_keys_count": 0,
+        "total_catalog_keys": 509
+      },
+      "th": {
+        "version": "1.0.0",
+        "path": "localization/development/locales/th/1.0.0/bundle.json",
+        "checksum": "c4b2303659a63e589df68903ba868170c4ad09559c5d1aeaeeb93cfa39a8c6e2",
+        "payload_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "ACTIVE",
+        "coverage_percent": 0.0,
+        "approved_keys_count": 0,
+        "total_catalog_keys": 509
+      },
+      "pl": {
+        "version": "1.0.0",
+        "path": "localization/development/locales/pl/1.0.0/bundle.json",
+        "checksum": "629856c382f0be50b6a224baea0fa8eb309e3e9d8e5e347ad6498bece42eb3c6",
+        "payload_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "ACTIVE",
+        "coverage_percent": 0.0,
+        "approved_keys_count": 0,
+        "total_catalog_keys": 509
+      }
+    }
+  },
+  "test_suite_results": {
+    "test_file": "tests/test_publishing_pipeline.py",
+    "total_tests": 12,
+    "passed": 12,
+    "failed": 0,
+    "scenarios_verified": [
+      "test_01_successful_bundle_generation",
+      "test_02_schema_rejection",
+      "test_03_placeholder_mismatch",
+      "test_04_missing_checksum",
+      "test_05_upload_failure",
+      "test_06_manifest_update_failure_on_readback",
+      "test_07_rollback",
+      "test_08_invalid_version",
+      "test_09_unauthorized_publishing",
+      "test_10_cross_environment_access_rejection",
+      "test_11_partial_locale_coverage",
+      "test_12_no_approval_leakage"
+    ]
+  },
+  "security_rules": {
+    "realtime_database": "database.rules.json",
+    "cloud_storage": "storage.rules",
+    "cloud_firestore": "firestore.rules"
+  },
+  "developer_tooling": [
+    "scripts/publish/generate_release_bundle.py",
+    "scripts/publish/firebase_publisher.py",
+    "scripts/publish/rollback_locale.py",
+    "scripts/publish/inspect_releases.py",
+    "scripts/publish/run_emulator_tests.sh"
+  ]
+}

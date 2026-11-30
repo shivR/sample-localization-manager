@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "decision": "REJECT_ALL",
+    "total_excluded_candidates": 16,
+    "review_timestamp": "2026-11-06T22:00:00Z",
+    "reviewer_identifier": "Human Localization Reviewer"
+  },
+  "candidates": [
+    {
+      "semantic_key": "localizationresources.txt.popmenudict_constants_keyname_kmenutitle",
+      "decision": "EXTRACTION_DEFECT",
+      "default_text": "\\((popMenuDict[Constants.KeyName.kMenuTitle] as? String)!)",
+      "reason": "Malformed code or dynamic interpolation syntax extracted into inventory",
+      "platforms": [
+        "ios"
+      ],
+      "source_files": [
+        "en.lproj/Localizable.strings"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "localizationresources.txt.file_provider_name",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": ".fileProvider",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/values/strings.xml",
+        "app/src/main/java/com/pcg/ethos/utils/FileUtils1.java",
+        "app/src/main/java/com/pcg/ethos/utils/ScalingUtils.kt",
+        "app/src/main/java/com/pcg/ethos/utils/ScalingUtils.kt",
+        "app/src/main/java/com/pcg/ethos/utils/ScalingUtils.kt"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "localizationresources.txt.textt",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "text/plain",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/values/strings.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "surveys.lbl.this_is_question",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "This is question",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/layout/activity_multi_survey.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "core.lbl.knklnnn",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "knklnnn",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/layout/activity_notific_test.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "chat.lbl.media_label",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "media label",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/layout/chat_media_layout.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "core.lbl.coffee",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "Coffee",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/layout/chips_ediitext.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "projectmanagement.lbl.caksnklcnak",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "caksnklcnak",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/layout/content_project_details.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "chat.lbl.acjasc",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "acjasc",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/layout/message_mcq_scale_left.xml",
+        "app/src/main/res/layout/message_mcq_scale_right.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "chat.lbl.asclmlsac",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "asclmlsac",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/layout/message_reply_layout.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "chat.lbl.asckamc",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "#asckamc",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/layout/message_reply_layout.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "core.lbl.test",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "test",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/layout/notification_list_items.xml",
+        "app/src/main/res/layout/notification_list_items.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "core.lbl.textview",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "TextView",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/layout/tag_item_details.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "navigation.acc.nonotificationcontentdesc",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "noNotificationContentDesc",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/menu/home_menu.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "navigation.menu.home_menu",
+      "decision": "EXCLUDE_NON_USER_FACING",
+      "default_text": "Home_Menu",
+      "reason": "Design-time mock copy, developer test string, or technical manifest token",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/res/menu/home_menu.xml"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    },
+    {
+      "semantic_key": "core.alert_msg.html_fromhtml_font_color",
+      "decision": "EXTRACTION_DEFECT",
+      "default_text": "Html.fromHtml(\\\"<font color='#000000'>Your user role is currently set to view only. To change your user role, please contact the project owner or moderator.</font>",
+      "reason": "Malformed code or dynamic interpolation syntax extracted into inventory",
+      "platforms": [
+        "android"
+      ],
+      "source_files": [
+        "app/src/main/java/com/pcg/ethos/utils/EthosAuthenticationUtils.java"
+      ],
+      "decision_status": "REJECT",
+      "reviewer_rationale": "Explicit human reviewer decision rejecting non-user-facing dummy content, design-time mock copy, test keystrokes, technical identifiers, and malformed extraction code expressions.",
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer"
+    }
+  ]
+}

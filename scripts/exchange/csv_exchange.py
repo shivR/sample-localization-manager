@@ -24,7 +24,9 @@ EXCHANGE_DIR = os.path.join(WORKSPACE_DIR, "translation-store", "exchange")
 def extract_placeholders(text: str) -> set:
     if not text:
         return set()
-    return set(re.findall(r"\{([a-zA-Z0-9_]+)\}", text))
+    named = set(re.findall(r"\{([a-zA-Z0-9_]+)\}", text))
+    printf = set(re.findall(r"(%[0-9]*\$?[a-zA-Z@])", text))
+    return named.union(printf)
 
 def export_locale_csv(locale: str, output_path: str = None) -> str:
     """Exports master catalog strings and existing locale translations to RFC 4180 CSV."""
@@ -35,6 +37,15 @@ def export_locale_csv(locale: str, output_path: str = None) -> str:
         catalog = json.load(f)
 
     catalog_keys = catalog.get("keys", {})
+    if isinstance(catalog_keys, list):
+        catalog_keys = {
+            (item.get("semantic_key") or item.get("key")): {
+                "source_text": item.get("default_text") or item.get("source_text", ""),
+                "description": item.get("description", ""),
+                "category": item.get("category", "GLOBAL_UI")
+            }
+            for item in catalog_keys if isinstance(item, dict) and (item.get("semantic_key") or item.get("key"))
+        }
     bundle_path = os.path.join(LOCALES_DIR, locale, "bundle.json")
     existing_translations = {}
     lang_name = locale.upper()
@@ -94,6 +105,15 @@ def import_locale_csv(
         catalog = json.load(f)
 
     catalog_keys = catalog.get("keys", {})
+    if isinstance(catalog_keys, list):
+        catalog_keys = {
+            (item.get("semantic_key") or item.get("key")): {
+                "source_text": item.get("default_text") or item.get("source_text", ""),
+                "description": item.get("description", ""),
+                "category": item.get("category", "GLOBAL_UI")
+            }
+            for item in catalog_keys if isinstance(item, dict) and (item.get("semantic_key") or item.get("key"))
+        }
     all_catalog_key_set = set(catalog_keys.keys())
 
     imported_rows = {}

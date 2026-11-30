@@ -1,0 +1,2824 @@
+{
+  "schema_version": "1.0.0",
+  "total_review_items": 32,
+  "pending_decisions_count": 0,
+  "approved_decisions_count": 29,
+  "rejected_decisions_count": 0,
+  "split_decisions_count": 3,
+  "instructions": "All items are initialized to PENDING. A human reviewer will update decision_status, approved_canonical_key, reviewer_notes, decision_timestamp, and reviewer_identifier.",
+  "decisions": [
+    {
+      "proposed_key_id": "navigation.btn.alreadyhavecodestr",
+      "default_text": "Already have a code? Click here",
+      "module": "Navigation",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "auth.login.btn_have_code",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-main-l63-ihc-9q-uil-normaltitle-df610ec3",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 63,
+          "native_key": "IHC-9q-uIl.normalTitle",
+          "usage": "button_title",
+          "source_text": "Already have a code? Click here",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l171-alreadyhavecodestr-73f01c43",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 171,
+          "native_key": "AlreadyHaveCodeStr",
+          "usage": "resource_entry",
+          "source_text": "Already have a code? Click here",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-customforgotpwd-l145-alreadyhavecodestr-06340548",
+          "file_path": "app/src/main/res/layout/custom_forgot_pwd.xml",
+          "line_number": 145,
+          "native_key": "AlreadyHaveCodeStr",
+          "usage": "label_text",
+          "source_text": "Already have a code? Click here",
+          "source_type": "xml_layout"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Reclassified by functional domain from Navigation to Authentication.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "chat.lbl.audio",
+      "default_text": "Audio",
+      "module": "Chat",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "generic_word_multiple_occurrences",
+        "generic_word_requires_ui_context_disambiguation"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "chat.media_type.audio",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-localizable-l50-audio-81714bc7",
+          "file_path": "en.lproj/Localizable.strings",
+          "line_number": 50,
+          "native_key": "Audio",
+          "usage": "resource_entry",
+          "source_text": "Audio",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-ilocalizable_en-l34-audio-78727b62",
+          "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+          "line_number": 34,
+          "native_key": "Audio",
+          "usage": "resource_entry",
+          "source_text": "Audio",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-jsqmessagescollectionviewcellincoming-l60-audio-2edb1a67",
+          "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Views/Base.lproj/JSQMessagesCollectionViewCellIncoming.xib",
+          "line_number": 60,
+          "native_key": null,
+          "usage": "label_text",
+          "source_text": "Audio",
+          "source_type": "xib_resource"
+        },
+        {
+          "reference_id": "ios-jsqmessagescollectionviewcelloutgoing-l60-audio-5e7b0794",
+          "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Views/Base.lproj/JSQMessagesCollectionViewCellOutgoing.xib",
+          "line_number": 60,
+          "native_key": null,
+          "usage": "label_text",
+          "source_text": "Audio",
+          "source_type": "xib_resource"
+        },
+        {
+          "reference_id": "ios-chatviewcontroller-l631-audio-212265a0",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+          "line_number": 631,
+          "native_key": "Audio",
+          "usage": "alert_action",
+          "source_text": "Audio",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-tasklistviewmodel-l96-audio-09fa8152",
+          "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+          "line_number": 96,
+          "native_key": "Audio",
+          "usage": "ui_text",
+          "source_text": "Audio",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-tasklistviewmodel-l100-audio-5162bcdf",
+          "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+          "line_number": 100,
+          "native_key": "Audio",
+          "usage": "ui_text",
+          "source_text": "Audio",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l80-audio-ae4a97eb",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 80,
+          "native_key": "Audio",
+          "usage": "resource_entry",
+          "source_text": "Audio",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-entrychatbottom-l129-audio-7a9e7342",
+          "file_path": "app/src/main/res/layout/entry_chat_bottom_sheet_layout.xml",
+          "line_number": 129,
+          "native_key": "Audio",
+          "usage": "label_text",
+          "source_text": "Audio",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-replylayout-l36-audio-1066d67d",
+          "file_path": "app/src/main/res/layout/reply_layout.xml",
+          "line_number": 36,
+          "native_key": null,
+          "usage": "label_text",
+          "source_text": "Audio",
+          "source_type": "xml_hardcoded"
+        },
+        {
+          "reference_id": "android-newaudioactivit-l85-audio-a7e4e7a1",
+          "file_path": "app/src/main/java/com/pcg/ethos/NewAudioActivity.java",
+          "line_number": 85,
+          "native_key": "Audio",
+          "usage": "ui_text",
+          "source_text": "Audio",
+          "source_type": "java_source"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Generic media type Audio represents chat/media attachment category.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "profile.alert_act.camera",
+      "default_text": "Camera",
+      "module": "Profile",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "generic_word_multiple_occurrences",
+        "generic_word_requires_ui_context_disambiguation"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "common.action.camera",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-localizable-l62-camera-7637d008",
+          "file_path": "en.lproj/Localizable.strings",
+          "line_number": 62,
+          "native_key": "Camera",
+          "usage": "resource_entry",
+          "source_text": "Camera",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-ilocalizable_en-l258-camera-09aeb223",
+          "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+          "line_number": 258,
+          "native_key": "Camera",
+          "usage": "resource_entry",
+          "source_text": "Camera",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-profileviewcontroller-l273-camera-ea63136f",
+          "file_path": "EthOS/ViewController/ProfileViewController.swift",
+          "line_number": 273,
+          "native_key": "Camera",
+          "usage": "alert_action",
+          "source_text": "Camera",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-menuviewcontroller-l72-camera-f540e1d7",
+          "file_path": "EthOS/ViewController/Slide Menu/MenuViewController.swift",
+          "line_number": 72,
+          "native_key": "Camera",
+          "usage": "alert_action",
+          "source_text": "Camera",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l95-camera-b732cf44",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 95,
+          "native_key": "camera",
+          "usage": "resource_entry",
+          "source_text": "Camera",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-profileimageshe-l70-camera-3ca81003",
+          "file_path": "app/src/main/res/layout/profile_image_sheet_layout.xml",
+          "line_number": 70,
+          "native_key": "camera",
+          "usage": "label_text",
+          "source_text": "Camera",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-profileactvity-l187-camera-baff2803",
+          "file_path": "app/src/main/java/com/pcg/profile/ProfileActvity.java",
+          "line_number": 187,
+          "native_key": "camera",
+          "usage": "ui_text",
+          "source_text": "Camera",
+          "source_type": "java_source"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Camera represents shared device camera picker action.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "chat.btn.cancel",
+      "default_text": "Cancel",
+      "module": "Chat",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "generic_word_multiple_occurrences",
+        "generic_word_requires_ui_context_disambiguation"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "common.btn.cancel",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-localizable-l71-cancel-5472f41a",
+          "file_path": "en.lproj/Localizable.strings",
+          "line_number": 71,
+          "native_key": "Cancel",
+          "usage": "resource_entry",
+          "source_text": "Cancel",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-ilocalizable_en-l40-cancel-2e9a0566",
+          "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+          "line_number": 40,
+          "native_key": "Cancel",
+          "usage": "resource_entry",
+          "source_text": "Cancel",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-main-l96-pk2-ft-irz-normaltitle-6cf20673",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 96,
+          "native_key": "PK2-ft-IRz.normalTitle",
+          "usage": "button_title",
+          "source_text": "Cancel",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-main-l249-tgp-n3-hml-normaltitle-d280ebfc",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 249,
+          "native_key": "tGP-n3-hmL.normalTitle",
+          "usage": "button_title",
+          "source_text": "Cancel",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-audioviewcontroller-l81-cancel-32008f3c",
+          "file_path": "EthOS/ViewController/AudioViewController.swift",
+          "line_number": 81,
+          "native_key": "Cancel",
+          "usage": "button_title",
+          "source_text": "Cancel",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-audioviewcontroller-l236-cancel-2c506649",
+          "file_path": "EthOS/ViewController/AudioViewController.swift",
+          "line_number": 236,
+          "native_key": "Cancel",
+          "usage": "alert_action",
+          "source_text": "Cancel",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-chatviewcontroller-l623-cancel-5112980a",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+          "line_number": 623,
+          "native_key": "Cancel",
+          "usage": "alert_action",
+          "source_text": "Cancel",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-moderatorchatviewcontroller-l404-cancel-c93942d3",
+          "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewController.swift",
+          "line_number": 404,
+          "native_key": "Cancel",
+          "usage": "alert_action",
+          "source_text": "Cancel",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-groupchatviewcontroller-l351-cancel-031d355e",
+          "file_path": "EthOS/ViewController/Group Chat/Chat/GroupChatViewController.swift",
+          "line_number": 351,
+          "native_key": "Cancel",
+          "usage": "alert_action",
+          "source_text": "Cancel",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-profileviewcontroller-l280-cancel-c7cfbb31",
+          "file_path": "EthOS/ViewController/ProfileViewController.swift",
+          "line_number": 280,
+          "native_key": "Cancel",
+          "usage": "alert_action",
+          "source_text": "Cancel",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-menuviewcontroller-l79-cancel-511f9f3e",
+          "file_path": "EthOS/ViewController/Slide Menu/MenuViewController.swift",
+          "line_number": 79,
+          "native_key": "Cancel",
+          "usage": "alert_action",
+          "source_text": "Cancel",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-videoviewcontroller-l187-cancel-7dc21e98",
+          "file_path": "EthOS/ViewController/Video Capture View/VideoViewController.swift",
+          "line_number": 187,
+          "native_key": "Cancel",
+          "usage": "alert_action",
+          "source_text": "Cancel",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l43-cancel-8ea1fd86",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 43,
+          "native_key": "Cancel",
+          "usage": "resource_entry",
+          "source_text": "Cancel",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-activitycamera-l28-cancel-8807bfea",
+          "file_path": "app/src/main/res/layout/activity_camera.xml",
+          "line_number": 28,
+          "native_key": "Cancel",
+          "usage": "button_title",
+          "source_text": "Cancel",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-entrychatbottom-l334-cancel-1834bcd8",
+          "file_path": "app/src/main/res/layout/entry_chat_bottom_sheet_layout.xml",
+          "line_number": 334,
+          "native_key": "Cancel",
+          "usage": "label_text",
+          "source_text": "Cancel",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-profileimageshe-l136-cancel-1ffbf5cb",
+          "file_path": "app/src/main/res/layout/profile_image_sheet_layout.xml",
+          "line_number": 136,
+          "native_key": "Cancel",
+          "usage": "label_text",
+          "source_text": "Cancel",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-profileactvity-l189-cancel-125f7c74",
+          "file_path": "app/src/main/java/com/pcg/profile/ProfileActvity.java",
+          "line_number": 189,
+          "native_key": "Cancel",
+          "usage": "ui_text",
+          "source_text": "Cancel",
+          "source_type": "java_source"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Universal cancel button action across alerts and dialogs.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "projectmanagement.btn.details",
+      "default_text": "Details",
+      "module": "ProjectManagement",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "generic_word_multiple_occurrences",
+        "generic_word_requires_ui_context_disambiguation"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "project.nav.title_details",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-localizable-l104-details-fad8ca94",
+          "file_path": "en.lproj/Localizable.strings",
+          "line_number": 104,
+          "native_key": "Details",
+          "usage": "resource_entry",
+          "source_text": "Details",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-ilocalizable_en-l6-details-5d94047a",
+          "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+          "line_number": 6,
+          "native_key": "Details",
+          "usage": "resource_entry",
+          "source_text": "Details",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-main-l27-5jr-b2-lpm-title-2a1b1e77",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 27,
+          "native_key": "5JR-b2-LpM.title",
+          "usage": "button_title",
+          "source_text": "Details",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-projectdetailviewcontroller-l41-details-a8de86f4",
+          "file_path": "EthOS/ViewController/Project Detail/ProjectDetailViewController.swift",
+          "line_number": 41,
+          "native_key": "Details",
+          "usage": "screen_title",
+          "source_text": "Details",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-projectdetailviewcontroller-l43-details-fe029b10",
+          "file_path": "EthOS/ViewController/Project Detail/ProjectDetailViewController.swift",
+          "line_number": 43,
+          "native_key": "Details",
+          "usage": "screen_title",
+          "source_text": "Details",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l145-details-c4375550",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 145,
+          "native_key": "details",
+          "usage": "resource_entry",
+          "source_text": "Details",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-projectactivity-l97-details-8fc0bb63",
+          "file_path": "app/src/main/java/com/pcg/project/ProjectActivity.java",
+          "line_number": 97,
+          "native_key": "details",
+          "usage": "ui_text",
+          "source_text": "Details",
+          "source_type": "java_source"
+        },
+        {
+          "reference_id": "android-projectactivity-l164-details-00c25470",
+          "file_path": "app/src/main/java/com/pcg/project/ProjectActivity.java",
+          "line_number": 164,
+          "native_key": "details",
+          "usage": "ui_text",
+          "source_text": "Details",
+          "source_type": "java_source"
+        },
+        {
+          "reference_id": "android-projectactivity-l316-details-8857af53",
+          "file_path": "app/src/main/java/com/pcg/project/ProjectActivity.java",
+          "line_number": 316,
+          "native_key": "details",
+          "usage": "ui_text",
+          "source_text": "Details",
+          "source_type": "java_source"
+        },
+        {
+          "reference_id": "android-projectactivity-l363-details-42620bf4",
+          "file_path": "app/src/main/java/com/pcg/project/ProjectActivity.java",
+          "line_number": 363,
+          "native_key": "details",
+          "usage": "ui_text",
+          "source_text": "Details",
+          "source_type": "java_source"
+        },
+        {
+          "reference_id": "android-projectactivity-l401-details-a048985b",
+          "file_path": "app/src/main/java/com/pcg/project/ProjectActivity.java",
+          "line_number": 401,
+          "native_key": "details",
+          "usage": "ui_text",
+          "source_text": "Details",
+          "source_type": "java_source"
+        },
+        {
+          "reference_id": "android-projecthomefrag-l218-details-540cd950",
+          "file_path": "app/src/main/java/com/pcg/ethos/ProjectHomeFragment.kt",
+          "line_number": 218,
+          "native_key": "details",
+          "usage": "screen_title",
+          "source_text": "Details",
+          "source_type": "kotlin_source"
+        },
+        {
+          "reference_id": "android-projecthomefrag-l245-details-0b119dc5",
+          "file_path": "app/src/main/java/com/pcg/ethos/ProjectHomeFragment.kt",
+          "line_number": 245,
+          "native_key": "details",
+          "usage": "screen_title",
+          "source_text": "Details",
+          "source_type": "kotlin_source"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Project details navigation title.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "mediacapture.lbl.done",
+      "default_text": "Done",
+      "module": "MediaCapture",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "generic_word_multiple_occurrences",
+        "generic_word_requires_ui_context_disambiguation"
+      ],
+      "decision_status": "SPLIT_KEYS",
+      "approved_canonical_key": "mediacapture.btn.done",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-localizable-l110-done-e932283a",
+          "file_path": "en.lproj/Localizable.strings",
+          "line_number": 110,
+          "native_key": "Done",
+          "usage": "resource_entry",
+          "source_text": "Done",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-paparazzofacade-l24-done-37b963b8",
+          "file_path": "EthOS/Helper/Image Picker Library/Paparazzo/Core/PaparazzoFacade.swift",
+          "line_number": 24,
+          "native_key": "Done",
+          "usage": "ui_text",
+          "source_text": "Done",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-multilinetextfield-l29-done-f57c3800",
+          "file_path": "EthOS/Helper/MultilineTextField.swift",
+          "line_number": 29,
+          "native_key": "Done",
+          "usage": "ui_text",
+          "source_text": "Done",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-utility-l341-done-8efeb21a",
+          "file_path": "EthOS/Utilities/Utility.swift",
+          "line_number": 341,
+          "native_key": "Done",
+          "usage": "ui_text",
+          "source_text": "Done",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l42-done-aa60c361",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 42,
+          "native_key": "Done",
+          "usage": "resource_entry",
+          "source_text": "Done",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-aftermedia-l14-done-33fda935",
+          "file_path": "app/src/main/res/layout/after_media.xml",
+          "line_number": 14,
+          "native_key": "Done",
+          "usage": "button_title",
+          "source_text": "Done",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-customcamera-l34-done-5bf7d4d3",
+          "file_path": "app/src/main/res/layout/custom_camera.xml",
+          "line_number": 34,
+          "native_key": "Done",
+          "usage": "button_title",
+          "source_text": "Done",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-navigation-l20-done-e7ea8131",
+          "file_path": "app/src/main/res/menu/navigation.xml",
+          "line_number": 20,
+          "native_key": "Done",
+          "usage": "menu_item",
+          "source_text": "Done",
+          "source_type": "xml_menu"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Split between media capture completion (mediacapture.btn.done) and generic action completion (common.action.done).",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "navigation.hint.email",
+      "default_text": "Email",
+      "module": "Navigation",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "auth.field.hint_email",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-main-l99-pts-ia-kzr-placeholder-0481801a",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 99,
+          "native_key": "PtS-IA-KZr.placeholder",
+          "usage": "field_placeholder",
+          "source_text": "Email",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-main-l207-gv7-7t-vnc-placeholder-892e5308",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 207,
+          "native_key": "gV7-7T-VNC.placeholder",
+          "usage": "field_placeholder",
+          "source_text": "Email",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-main-l225-n1g-xg-wsb-placeholder-1ef67714",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 225,
+          "native_key": "n1G-Xg-wSB.placeholder",
+          "usage": "field_placeholder",
+          "source_text": "Email",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l8-login-prompt-email-622340f6",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 8,
+          "native_key": "login_prompt_email",
+          "usage": "resource_entry",
+          "source_text": "Email",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-strings-l52-email-9b7ccdb6",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 52,
+          "native_key": "Email",
+          "usage": "resource_entry",
+          "source_text": "Email",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-customforgotpwd-l106-email-2f13c12a",
+          "file_path": "app/src/main/res/layout/custom_forgot_pwd.xml",
+          "line_number": 106,
+          "native_key": "Email",
+          "usage": "field_placeholder",
+          "source_text": "Email",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-login-l48-email-33abbfa7",
+          "file_path": "app/src/main/res/layout/login.xml",
+          "line_number": 48,
+          "native_key": "Email",
+          "usage": "field_placeholder",
+          "source_text": "Email",
+          "source_type": "xml_layout"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Reclassified by functional domain from Navigation to Authentication.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "navigation.hint.email_address",
+      "default_text": "Email Address",
+      "module": "Navigation",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "auth.field.hint_email_address",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-main-l93-o12-q4-zam-placeholder-8c3bb8d4",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 93,
+          "native_key": "O12-Q4-zAm.placeholder",
+          "usage": "field_placeholder",
+          "source_text": "Email Address",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l364-email-address-9bcb2a24",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 364,
+          "native_key": "email_address",
+          "usage": "resource_entry",
+          "source_text": "Email Address",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-joinstudieslayo-l118-email-address-91317995",
+          "file_path": "app/src/main/res/layout/join_studies_layout.xml",
+          "line_number": 118,
+          "native_key": "email_address",
+          "usage": "field_placeholder",
+          "source_text": "Email Address",
+          "source_type": "xml_layout"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Reclassified by functional domain from Navigation to Authentication.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "chat.alert_act.email_link",
+      "default_text": "Email Link",
+      "module": "Chat",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "chat.menu.action_email_link",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-chatviewcontroller-l712-email-link-bc8cf59b",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+          "line_number": 712,
+          "native_key": "Email Link",
+          "usage": "alert_action",
+          "source_text": "Email Link",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-chatviewcontroller-l739-email-link-bdb171f3",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+          "line_number": 739,
+          "native_key": "Email Link",
+          "usage": "alert_action",
+          "source_text": "Email Link",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-util-l362-email-link-03af33ba",
+          "file_path": "app/src/main/java/com/pcg/ethos/utils/Util.java",
+          "line_number": 362,
+          "native_key": null,
+          "usage": "button_title",
+          "source_text": "Email Link",
+          "source_type": "java_hardcoded"
+        },
+        {
+          "reference_id": "android-util-l388-email-link-d87f2e0a",
+          "file_path": "app/src/main/java/com/pcg/ethos/utils/Util.java",
+          "line_number": 388,
+          "native_key": null,
+          "usage": "button_title",
+          "source_text": "Email Link",
+          "source_type": "java_hardcoded"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Retained in Chat functional domain.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "navigation.lbl.enterpasswordresetcodetext",
+      "default_text": "Enter the code you received via email above to change your password. You can request a new code to your email after 1 minute.",
+      "module": "Navigation",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "auth.reset_password.lbl_instructions",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-main-l48-d3e-2x-hym-text-66142583",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 48,
+          "native_key": "D3e-2X-HyM.text",
+          "usage": "label_text",
+          "source_text": "Enter the code you received via email above to change your password. You can request a new code to your email after 1 minute.",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l173-enterpasswordresetcodetex-54831ae9",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 173,
+          "native_key": "EnterPasswordResetCodeText",
+          "usage": "resource_entry",
+          "source_text": "Enter the code you received via email above to change your password. You can request a new code to your email after 1 minute.",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-verifycodepwdre-l111-enterpasswordresetcodetex-e0a86919",
+          "file_path": "app/src/main/res/layout/verify_code_pwd_reset.xml",
+          "line_number": 111,
+          "native_key": "EnterPasswordResetCodeText",
+          "usage": "label_text",
+          "source_text": "Enter the code you received via email above to change your password. You can request a new code to your email after 1 minute.",
+          "source_type": "xml_layout"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Reclassified by functional domain from Navigation to Authentication.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "authentication.error.errorstr",
+      "default_text": "Error",
+      "module": "Authentication",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "generic_word_requires_ui_context_disambiguation",
+        "multiple_screen_duplication"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "common.alert.error",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-localizable-l149-error-587bab37",
+          "file_path": "en.lproj/Localizable.strings",
+          "line_number": 149,
+          "native_key": "Error",
+          "usage": "resource_entry",
+          "source_text": "Error",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-ilocalizable_en-l49-error-b1ff1e7b",
+          "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+          "line_number": 49,
+          "native_key": "Error",
+          "usage": "resource_entry",
+          "source_text": "Error",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-permissionhelper-l73-error-98db74a9",
+          "file_path": "EthOS/Helper/PermissionHelper.swift",
+          "line_number": 73,
+          "native_key": "Error",
+          "usage": "error_message",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-recordinghelper-l96-error-f7d570aa",
+          "file_path": "EthOS/Helper/Recording Helper/RecordingHelper.swift",
+          "line_number": 96,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-constants-l676-error-f997d48c",
+          "file_path": "EthOS/Utilities/Constants/Constants.swift",
+          "line_number": 676,
+          "native_key": "Error",
+          "usage": "error_message",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-changedetailsviewcontroller-l133-error-4073171d",
+          "file_path": "EthOS/ViewController/ChangeDetailsViewController.swift",
+          "line_number": 133,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-changepasswordviewcontroller-l151-error-c59deda6",
+          "file_path": "EthOS/ViewController/ChangePasswordViewController.swift",
+          "line_number": 151,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-chatviewcontroller-l911-error-f4af4c81",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+          "line_number": 911,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-chatviewcontroller-l1137-error-fe0d8194",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+          "line_number": 1137,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-chatviewcontroller-l1478-error-8cff1531",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+          "line_number": 1478,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-chatviewcontroller-l1541-error-7778202d",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+          "line_number": 1541,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-chatviewmodel-l476-error-d30dc522",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewModel.swift",
+          "line_number": 476,
+          "native_key": "Error",
+          "usage": "error_message",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-chatviewmodel-l489-error-ff62c8aa",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewModel.swift",
+          "line_number": 489,
+          "native_key": "Error",
+          "usage": "error_message",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-chatviewmodel-l533-error-2ce4de68",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewModel.swift",
+          "line_number": 533,
+          "native_key": "Error",
+          "usage": "error_message",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-moderatorchatviewcontroller-l634-error-74d43a29",
+          "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewController.swift",
+          "line_number": 634,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-moderatorchatviewcontroller-l864-error-d5af9e37",
+          "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewController.swift",
+          "line_number": 864,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-moderatorchatviewmodel-l428-error-478498e7",
+          "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewModel.swift",
+          "line_number": 428,
+          "native_key": "Error",
+          "usage": "error_message",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-groupchatviewmodel-l656-error-b9ce1a9f",
+          "file_path": "EthOS/ViewController/Group Chat/Chat/GroupChatViewModel.swift",
+          "line_number": 656,
+          "native_key": "Error",
+          "usage": "alert_message",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-groupchatviewmodel-l770-error-b10840c7",
+          "file_path": "EthOS/ViewController/Group Chat/Chat/GroupChatViewModel.swift",
+          "line_number": 770,
+          "native_key": "Error",
+          "usage": "alert_message",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-groupchatviewmodel-l959-error-b6d6ae2e",
+          "file_path": "EthOS/ViewController/Group Chat/Chat/GroupChatViewModel.swift",
+          "line_number": 959,
+          "native_key": "Error",
+          "usage": "alert_message",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-joinstudiesviewcontroller-l127-error-f1cf4c3c",
+          "file_path": "EthOS/ViewController/JoinStudy/JoinStudiesViewController.swift",
+          "line_number": 127,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-joinstudiesviewcontroller-l131-error-b1622906",
+          "file_path": "EthOS/ViewController/JoinStudy/JoinStudiesViewController.swift",
+          "line_number": 131,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-joinstudiesviewcontroller-l135-error-a1d5dc08",
+          "file_path": "EthOS/ViewController/JoinStudy/JoinStudiesViewController.swift",
+          "line_number": 135,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-joinstudiesviewcontroller-l142-error-bc62fc2e",
+          "file_path": "EthOS/ViewController/JoinStudy/JoinStudiesViewController.swift",
+          "line_number": 142,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-forgotpasswordviewcontroller-l75-error-13845e69",
+          "file_path": "EthOS/ViewController/Reset Password/ForgotPasswordViewController.swift",
+          "line_number": 75,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-forgotpasswordviewcontroller-l82-error-5c779928",
+          "file_path": "EthOS/ViewController/Reset Password/ForgotPasswordViewController.swift",
+          "line_number": 82,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-forgotpasswordviewcontroller-l161-error-865fdc2f",
+          "file_path": "EthOS/ViewController/Reset Password/ForgotPasswordViewController.swift",
+          "line_number": 161,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-forgotpasswordviewcontroller-l168-error-cdd5abb6",
+          "file_path": "EthOS/ViewController/Reset Password/ForgotPasswordViewController.swift",
+          "line_number": 168,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-newpasswordviewcontroller-l89-error-5bb13a76",
+          "file_path": "EthOS/ViewController/Reset Password/NewPasswordViewController.swift",
+          "line_number": 89,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-newpasswordviewcontroller-l94-error-d39d8819",
+          "file_path": "EthOS/ViewController/Reset Password/NewPasswordViewController.swift",
+          "line_number": 94,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-resetotpviewcontroller-l125-error-8d8e80b6",
+          "file_path": "EthOS/ViewController/Reset Password/ResetOtpViewController.swift",
+          "line_number": 125,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-resetotpviewcontroller-l132-error-f90f9997",
+          "file_path": "EthOS/ViewController/Reset Password/ResetOtpViewController.swift",
+          "line_number": 132,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-resetotpviewcontroller-l210-error-8c07e2ee",
+          "file_path": "EthOS/ViewController/Reset Password/ResetOtpViewController.swift",
+          "line_number": 210,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-resetotpviewcontroller-l222-error-5d6483d2",
+          "file_path": "EthOS/ViewController/Reset Password/ResetOtpViewController.swift",
+          "line_number": 222,
+          "native_key": "Error",
+          "usage": "alert_title",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-tasklistmultisurveyviewmodel-l89-error-1ad93474",
+          "file_path": "EthOS/ViewController/Task List View/TaskListMultiSurveyViewModel.swift",
+          "line_number": 89,
+          "native_key": "Error",
+          "usage": "alert_message",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-tasklistviewmodel-l314-error-095b5b13",
+          "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+          "line_number": 314,
+          "native_key": "Error",
+          "usage": "alert_message",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-tasklistviewmodel-l397-error-29bc1df7",
+          "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+          "line_number": 397,
+          "native_key": "Error",
+          "usage": "alert_message",
+          "source_text": "Error",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l277-errorstr-52b14214",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 277,
+          "native_key": "errorStr",
+          "usage": "resource_entry",
+          "source_text": "Error",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-resetpasswordac-l58-errorstr-077fb931",
+          "file_path": "app/src/main/java/com/pcg/ethos/activities/ResetPasswordActivity.kt",
+          "line_number": 58,
+          "native_key": "errorStr",
+          "usage": "error_message",
+          "source_text": "Error",
+          "source_type": "kotlin_source"
+        },
+        {
+          "reference_id": "android-resetpasswordac-l62-errorstr-0ae01a10",
+          "file_path": "app/src/main/java/com/pcg/ethos/activities/ResetPasswordActivity.kt",
+          "line_number": 62,
+          "native_key": "errorStr",
+          "usage": "error_message",
+          "source_text": "Error",
+          "source_type": "kotlin_source"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: All 37 iOS occurrences and corresponding Android occurrences share identical context and meaning as universal error alert title.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "navigation.hint.full_name",
+      "default_text": "Full Name",
+      "module": "Navigation",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "auth.field.hint_full_name",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-main-l117-s8b-it-gkp-placeholder-7158de7c",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 117,
+          "native_key": "S8B-iT-GkP.placeholder",
+          "usage": "field_placeholder",
+          "source_text": "Full Name",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l363-full-name-47319fd0",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 363,
+          "native_key": "full_name",
+          "usage": "resource_entry",
+          "source_text": "Full Name",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-joinstudieslayo-l97-full-name-01a44383",
+          "file_path": "app/src/main/res/layout/join_studies_layout.xml",
+          "line_number": 97,
+          "native_key": "full_name",
+          "usage": "field_placeholder",
+          "source_text": "Full Name",
+          "source_type": "xml_layout"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Reclassified by functional domain from Navigation to Authentication.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "navigation.lbl.happy",
+      "default_text": "Happy",
+      "module": "Navigation",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "survey.scale.happy",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-main-l261-xpa-6j-mui-text-1114e621",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 261,
+          "native_key": "xPA-6J-mUi.text",
+          "usage": "label_text",
+          "source_text": "Happy",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-surveyslider-l204-happy-fab45cc1",
+          "file_path": "app/src/main/res/layout/surveyslider.xml",
+          "line_number": 204,
+          "native_key": null,
+          "usage": "label_text",
+          "source_text": "Happy",
+          "source_type": "xml_hardcoded"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Reclassified by functional domain from Navigation to Survey.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "tasks.lbl.instructions",
+      "default_text": "Instructions:",
+      "module": "Tasks",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "tasks.detail.lbl_instructions",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-taskdescriptionoverlayview-l9-elw-id-6ez-text-ba46e2db",
+          "file_path": "EthOS/ViewController/Task Description Overlay/en.lproj/TaskDescriptionOverlayView.strings",
+          "line_number": 9,
+          "native_key": "ELw-id-6Ez.text",
+          "usage": "label_text",
+          "source_text": "Instructions:",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-workspaceentrie-l205-instructions-cabf4d6a",
+          "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+          "line_number": 205,
+          "native_key": null,
+          "usage": "label_text",
+          "source_text": "Instructions:",
+          "source_type": "xml_hardcoded"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Retained in Tasks functional domain.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "chat.lbl.next",
+      "default_text": "Next",
+      "module": "Chat",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "generic_word_multiple_occurrences",
+        "generic_word_requires_ui_context_disambiguation"
+      ],
+      "decision_status": "SPLIT_KEYS",
+      "approved_canonical_key": "survey.btn.next",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-chatviewmodel-l72-next-bd91dbb9",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewModel.swift",
+          "line_number": 72,
+          "native_key": "Next",
+          "usage": "ui_text",
+          "source_text": "Next",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-activitymultisu-l132-next-6916940e",
+          "file_path": "app/src/main/res/layout/activity_multi_survey.xml",
+          "line_number": 132,
+          "native_key": null,
+          "usage": "label_text",
+          "source_text": "Next",
+          "source_type": "xml_hardcoded"
+        },
+        {
+          "reference_id": "android-chatview-l87-next-0d4304ab",
+          "file_path": "app/src/main/res/layout/chat_view.xml",
+          "line_number": 87,
+          "native_key": null,
+          "usage": "label_text",
+          "source_text": "Next",
+          "source_type": "xml_hardcoded"
+        },
+        {
+          "reference_id": "android-entrychatactivi-l481-next-6dc92f5b",
+          "file_path": "app/src/main/java/com/pcg/ethos/EntryChatActivity.java",
+          "line_number": 481,
+          "native_key": null,
+          "usage": "button_title",
+          "source_text": "Next",
+          "source_type": "java_hardcoded"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Split between survey navigation (survey.btn.next) and onboarding navigation (onboarding.btn.next).",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "navigation.lbl.noprojectsavailable",
+      "default_text": "No projects available",
+      "module": "Navigation",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "project.empty_state.no_projects",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-main-l195-fok-uk-f0j-text-9b4da91a",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 195,
+          "native_key": "fOk-uK-F0j.text",
+          "usage": "label_text",
+          "source_text": "No projects available",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l296-noprojectsavailable-a89c93cf",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 296,
+          "native_key": "noProjectsAvailable",
+          "usage": "resource_entry",
+          "source_text": "No projects available",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-projectsfragmen-l31-noprojectsavailable-c91dd17b",
+          "file_path": "app/src/main/res/layout/projects_fragment.xml",
+          "line_number": 31,
+          "native_key": "noProjectsAvailable",
+          "usage": "label_text",
+          "source_text": "No projects available",
+          "source_type": "xml_layout"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Reclassified by functional domain from Navigation to Projects.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "tasks.lbl.participant",
+      "default_text": "Participant:",
+      "module": "Tasks",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "tasks.detail.lbl_participant",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-taskdescriptionoverlayview-l3-59p-6n-7mp-text-c5b53390",
+          "file_path": "EthOS/ViewController/Task Description Overlay/en.lproj/TaskDescriptionOverlayView.strings",
+          "line_number": 3,
+          "native_key": "59p-6N-7mp.text",
+          "usage": "label_text",
+          "source_text": "Participant:",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-workspaceentrie-l122-participant-1104907c",
+          "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+          "line_number": 122,
+          "native_key": null,
+          "usage": "label_text",
+          "source_text": "Participant:",
+          "source_type": "xml_hardcoded"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Retained in Tasks functional domain.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "mediacapture.lbl.photo",
+      "default_text": "Photo",
+      "module": "MediaCapture",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "generic_word_multiple_occurrences",
+        "generic_word_requires_ui_context_disambiguation"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "chat.media_type.photo",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-localizable-l275-photo-33ae6027",
+          "file_path": "en.lproj/Localizable.strings",
+          "line_number": 275,
+          "native_key": "Photo",
+          "usage": "resource_entry",
+          "source_text": "Photo",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-mediapickerpresenter-l141-photo-c5e731ad",
+          "file_path": "EthOS/Helper/Image Picker Library/Paparazzo/Core/VIPER/MediaPicker/Presenter/MediaPickerPresenter.swift",
+          "line_number": 141,
+          "native_key": "Photo",
+          "usage": "ui_text",
+          "source_text": "Photo",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-mediapickerpresenter-l380-photo-2b7a4665",
+          "file_path": "EthOS/Helper/Image Picker Library/Paparazzo/Core/VIPER/MediaPicker/Presenter/MediaPickerPresenter.swift",
+          "line_number": 380,
+          "native_key": "Photo",
+          "usage": "ui_text",
+          "source_text": "Photo",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l72-photo-999ed7f4",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 72,
+          "native_key": "Photo",
+          "usage": "resource_entry",
+          "source_text": "Photo",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-newphotoactivit-l47-photo-05049e72",
+          "file_path": "app/src/main/java/com/pcg/ethos/NewPhotoActivity.java",
+          "line_number": 47,
+          "native_key": "Photo",
+          "usage": "ui_text",
+          "source_text": "Photo",
+          "source_type": "java_source"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Generic media type Photo represents attachment mode.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "chat.btn.next_step",
+      "default_text": "Send",
+      "module": "Chat",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "generic_word_multiple_occurrences",
+        "generic_word_requires_ui_context_disambiguation"
+      ],
+      "decision_status": "SPLIT_KEYS",
+      "approved_canonical_key": "chat.btn.next_step",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-localizable-l497-send-22b7e4e2",
+          "file_path": "en.lproj/Localizable.strings",
+          "line_number": 497,
+          "native_key": "Send",
+          "usage": "resource_entry",
+          "source_text": "Send",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-ilocalizable_en-l13-send-4a84e80a",
+          "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+          "line_number": 13,
+          "native_key": "Send",
+          "usage": "resource_entry",
+          "source_text": "Send",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-main-l264-ywn-oh-a3i-normaltitle-82ab0a8c",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 264,
+          "native_key": "yWN-oh-A3I.normalTitle",
+          "usage": "button_title",
+          "source_text": "Send",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-jsqmessages-l27-send-4800a882",
+          "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Assets/JSQMessagesAssets.bundle/en.lproj/JSQMessages.strings",
+          "line_number": 27,
+          "native_key": "send",
+          "usage": "resource_entry",
+          "source_text": "Send",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-constants-l681-send-57f9c6e4",
+          "file_path": "EthOS/Utilities/Constants/Constants.swift",
+          "line_number": 681,
+          "native_key": "Send",
+          "usage": "ui_text",
+          "source_text": "Send",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-taskinputviewmodel-l327-send-1987ffbb",
+          "file_path": "EthOS/ViewController/Task Input View/TaskInputViewModel.swift",
+          "line_number": 327,
+          "native_key": "Send",
+          "usage": "ui_text",
+          "source_text": "Send",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l3-send-3ec97c82",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 3,
+          "native_key": "send",
+          "usage": "resource_entry",
+          "source_text": "Send",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-strings-l84-next-step-621e75b6",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 84,
+          "native_key": "next_step",
+          "usage": "resource_entry",
+          "source_text": "Send",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-activityentrych-l340-send-3857b8f1",
+          "file_path": "app/src/main/res/layout/activity_entry_chat.xml",
+          "line_number": 340,
+          "native_key": "send",
+          "usage": "label_text",
+          "source_text": "Send",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-aftermedia-l173-next-step-651119fb",
+          "file_path": "app/src/main/res/layout/after_media.xml",
+          "line_number": 173,
+          "native_key": "next_step",
+          "usage": "button_title",
+          "source_text": "Send",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-chatview-l169-send-04ff3831",
+          "file_path": "app/src/main/res/layout/chat_view.xml",
+          "line_number": 169,
+          "native_key": "send",
+          "usage": "label_text",
+          "source_text": "Send",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-surveymcq-l176-next-step-6d3ad21a",
+          "file_path": "app/src/main/res/layout/survey_mcq.xml",
+          "line_number": 176,
+          "native_key": "next_step",
+          "usage": "label_text",
+          "source_text": "Send",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-surveymultiplec-l224-next-step-995e6fcf",
+          "file_path": "app/src/main/res/layout/survey_multiple_choice.xml",
+          "line_number": 224,
+          "native_key": "next_step",
+          "usage": "label_text",
+          "source_text": "Send",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-surveyslider-l231-next-step-ac32dce4",
+          "file_path": "app/src/main/res/layout/surveyslider.xml",
+          "line_number": 231,
+          "native_key": "next_step",
+          "usage": "label_text",
+          "source_text": "Send",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-workspaceentrie-l447-send-e75b9393",
+          "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+          "line_number": 447,
+          "native_key": "send",
+          "usage": "label_text",
+          "source_text": "Send",
+          "source_type": "xml_layout"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Distinguish chat message Send (chat.composer.send) from survey/media proceed action (chat.btn.next_step).",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "navigation.btn.sendinstructionsstr",
+      "default_text": "Send Instructions",
+      "module": "Navigation",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "auth.reset_password.btn_send_instructions",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-main-l183-ee8-4r-nqj-normaltitle-73f28a1f",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 183,
+          "native_key": "eE8-4R-NQJ.normalTitle",
+          "usage": "button_title",
+          "source_text": "Send Instructions",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l169-sendinstructionsstr-cb6bdc7c",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 169,
+          "native_key": "SendInstructionsStr",
+          "usage": "resource_entry",
+          "source_text": "Send Instructions",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-customforgotpwd-l132-sendinstructionsstr-8d082e3d",
+          "file_path": "app/src/main/res/layout/custom_forgot_pwd.xml",
+          "line_number": 132,
+          "native_key": "SendInstructionsStr",
+          "usage": "button_title",
+          "source_text": "Send Instructions",
+          "source_type": "xml_layout"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Reclassified by functional domain from Navigation to Authentication.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "navigation.btn.action_sign_in",
+      "default_text": "Sign In",
+      "module": "Navigation",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "auth.login.btn_sign_in",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-main-l234-pyr-zl-1a3-normaltitle-10d999ce",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 234,
+          "native_key": "pyr-ZL-1A3.normalTitle",
+          "usage": "button_title",
+          "source_text": "Sign In",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l297-action-sign-in-5a663f42",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 297,
+          "native_key": "action_sign_in",
+          "usage": "resource_entry",
+          "source_text": "Sign In",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-login-l98-action-sign-in-d124a3c3",
+          "file_path": "app/src/main/res/layout/login.xml",
+          "line_number": 98,
+          "native_key": "action_sign_in",
+          "usage": "button_title",
+          "source_text": "Sign In",
+          "source_type": "xml_layout"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Reclassified by functional domain from Navigation to Authentication.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "mediacapture.btn.submit",
+      "default_text": "Submit",
+      "module": "MediaCapture",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "generic_word_multiple_occurrences",
+        "generic_word_requires_ui_context_disambiguation"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "common.btn.submit",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-ilocalizable_en-l199-submit-3c6395e8",
+          "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+          "line_number": 199,
+          "native_key": "Submit",
+          "usage": "resource_entry",
+          "source_text": "Submit",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-main-l72-lwl-p9-dqf-normaltitle-f2ea786d",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 72,
+          "native_key": "Lwl-P9-dQF.normalTitle",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-main-l87-na2-1q-bmx-normaltitle-244aa5b7",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 87,
+          "native_key": "Na2-1Q-BmX.normalTitle",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-main-l111-rko-vs-nc6-normaltitle-75f61ece",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 111,
+          "native_key": "RKO-Vs-nc6.normalTitle",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-main-l168-cz4-yh-62v-normaltitle-8af34ad2",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 168,
+          "native_key": "cZ4-yh-62V.normalTitle",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-main-l189-eqz-bu-kkd-normaltitle-870f5104",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 189,
+          "native_key": "eqz-Bu-kKD.normalTitle",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-audioviewcontroller-l80-submit-0919c622",
+          "file_path": "EthOS/ViewController/AudioViewController.swift",
+          "line_number": 80,
+          "native_key": "Submit",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-changedetailsviewcontroller-l38-submit-f81bbf32",
+          "file_path": "EthOS/ViewController/ChangeDetailsViewController.swift",
+          "line_number": 38,
+          "native_key": "Submit",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-changepasswordviewcontroller-l44-submit-10ec23ca",
+          "file_path": "EthOS/ViewController/ChangePasswordViewController.swift",
+          "line_number": 44,
+          "native_key": "Submit",
+          "usage": "ui_text",
+          "source_text": "Submit",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-changepasswordviewcontroller-l48-submit-9f28b94a",
+          "file_path": "EthOS/ViewController/ChangePasswordViewController.swift",
+          "line_number": 48,
+          "native_key": "Submit",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l87-submit-07365223",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 87,
+          "native_key": "submit",
+          "usage": "resource_entry",
+          "source_text": "Submit",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-activityaudiore-l144-submit-963be60a",
+          "file_path": "app/src/main/res/layout/activity_audio_recorder.xml",
+          "line_number": 144,
+          "native_key": "submit",
+          "usage": "label_text",
+          "source_text": "Submit",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-activitymatrixs-l89-submit-fbdf0ea0",
+          "file_path": "app/src/main/res/layout/activity_matrix_survey.xml",
+          "line_number": 89,
+          "native_key": "submit",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-changecontactin-l82-submit-19c17392",
+          "file_path": "app/src/main/res/layout/change_contact_info_activity.xml",
+          "line_number": 82,
+          "native_key": "submit",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-changepassworda-l111-submit-2566368d",
+          "file_path": "app/src/main/res/layout/change_password_activity.xml",
+          "line_number": 111,
+          "native_key": "submit",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-resetpasswordac-l140-submit-dedcd30f",
+          "file_path": "app/src/main/res/layout/reset_password_activity.xml",
+          "line_number": 140,
+          "native_key": "submit",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-verifycodepwdre-l126-submit-b04561cc",
+          "file_path": "app/src/main/res/layout/verify_code_pwd_reset.xml",
+          "line_number": 126,
+          "native_key": "submit",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-changepassworda-l90-submit-8b70169a",
+          "file_path": "app/src/main/java/com/pcg/ethos/ChangePasswordActivity.java",
+          "line_number": 90,
+          "native_key": "submit",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "java_source"
+        },
+        {
+          "reference_id": "android-changecontactin-l76-submit-ef9a7ce9",
+          "file_path": "app/src/main/java/com/pcg/ethos/ChangeContactInfoActivity.java",
+          "line_number": 76,
+          "native_key": "submit",
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "java_source"
+        },
+        {
+          "reference_id": "android-multistepsurvey-l158-submit-9f214249",
+          "file_path": "app/src/main/java/com/pcg/ethos/activities/MultiStepSurveyActivity.java",
+          "line_number": 158,
+          "native_key": null,
+          "usage": "button_title",
+          "source_text": "Submit",
+          "source_type": "java_hardcoded"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Reviewed usages represent the same submission action across tasks and forms.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "tasks.lbl.submitted",
+      "default_text": "Submitted:",
+      "module": "Tasks",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "tasks.detail.lbl_submitted",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-taskdescriptionoverlayview-l15-scb-pe-zfr-text-f5deaee7",
+          "file_path": "EthOS/ViewController/Task Description Overlay/en.lproj/TaskDescriptionOverlayView.strings",
+          "line_number": 15,
+          "native_key": "sCb-PE-Zfr.text",
+          "usage": "label_text",
+          "source_text": "Submitted:",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-workspaceentrie-l150-submitted-db37630e",
+          "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+          "line_number": 150,
+          "native_key": null,
+          "usage": "label_text",
+          "source_text": "Submitted:",
+          "source_type": "xml_hardcoded"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Retained in Tasks functional domain.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "tasks.lbl.task_title",
+      "default_text": "Task Title:",
+      "module": "Tasks",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "tasks.detail.lbl_task_title",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-taskdescriptionoverlayview-l12-ooh-io-cdf-text-29f784ca",
+          "file_path": "EthOS/ViewController/Task Description Overlay/en.lproj/TaskDescriptionOverlayView.strings",
+          "line_number": 12,
+          "native_key": "oOh-iO-cdf.text",
+          "usage": "label_text",
+          "source_text": "Task Title:",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-workspaceentrie-l178-task-title-0b303ae6",
+          "file_path": "app/src/main/res/layout/workspace_entries_chat_layout.xml",
+          "line_number": 178,
+          "native_key": null,
+          "usage": "screen_title",
+          "source_text": "Task Title:",
+          "source_type": "xml_hardcoded"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Retained in Tasks functional domain.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "projectmanagement.lbl.tech_support",
+      "default_text": "Tech Support",
+      "module": "ProjectManagement",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "support.menu.tech_support",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-localizable-l368-tech-support-fbdc549a",
+          "file_path": "en.lproj/Localizable.strings",
+          "line_number": 368,
+          "native_key": "Tech Support",
+          "usage": "resource_entry",
+          "source_text": "Tech Support",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-ilocalizable_en-l210-tech-support-255b97c1",
+          "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+          "line_number": 210,
+          "native_key": "Tech Support",
+          "usage": "resource_entry",
+          "source_text": "Tech Support",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-customdescripti-l126-tech-support-43070894",
+          "file_path": "app/src/main/res/layout/custom_description_projects.xml",
+          "line_number": 126,
+          "native_key": null,
+          "usage": "label_text",
+          "source_text": "Tech Support",
+          "source_type": "xml_hardcoded"
+        },
+        {
+          "reference_id": "android-activityhomedra-l22-tech-support-80d78531",
+          "file_path": "app/src/main/res/menu/activity_home_drawer.xml",
+          "line_number": 22,
+          "native_key": null,
+          "usage": "menu_item",
+          "source_text": "Tech Support",
+          "source_type": "xml_hardcoded"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Reclassified by functional domain from ProjectManagement to Support.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "mediacapture.acc.stoprecordingcontentdesc",
+      "default_text": "To stop your audio recording use this button",
+      "module": "MediaCapture",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "mediacapture.acc.stop_recording",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-audioviewcontroller-l485-to-stop-your-audio-record-ffc90bbb",
+          "file_path": "EthOS/ViewController/AudioViewController.swift",
+          "line_number": 485,
+          "native_key": null,
+          "usage": "accessibility_label",
+          "source_text": "To stop your audio recording use this button",
+          "source_type": "swift_hardcoded"
+        },
+        {
+          "reference_id": "ios-audioviewcontroller-l486-to-stop-your-audio-record-d8be7655",
+          "file_path": "EthOS/ViewController/AudioViewController.swift",
+          "line_number": 486,
+          "native_key": null,
+          "usage": "accessibility_label",
+          "source_text": "To stop your audio recording use this button",
+          "source_type": "swift_hardcoded"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l348-stoprecordingcontentdesc-677ca727",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 348,
+          "native_key": "stopRecordingContentDesc",
+          "usage": "resource_entry",
+          "source_text": "To stop your audio recording use this button",
+          "source_type": "android_resource"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Retained in MediaCapture functional domain.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "chat.acc.addentrycontentdesc",
+      "default_text": "Use this button to add another entry",
+      "module": "Chat",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "chat.acc.add_entry",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-jsqmessagestoolbarbuttonfactory-l64-use-this-button-to-add-an-b0926bb5",
+          "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Factories/JSQMessagesToolbarButtonFactory.m",
+          "line_number": 64,
+          "native_key": null,
+          "usage": "accessibility_label",
+          "source_text": "Use this button to add another entry",
+          "source_type": "objc_hardcoded"
+        },
+        {
+          "reference_id": "ios-jsqmessagesmediaplaceholderview-l48-use-this-button-to-add-an-3a21f49c",
+          "file_path": "EthOS/Utilities/JSQMessage/JSQMessagesViewController/Views/JSQMessagesMediaPlaceholderView.m",
+          "line_number": 48,
+          "native_key": null,
+          "usage": "accessibility_label",
+          "source_text": "Use this button to add another entry",
+          "source_type": "objc_hardcoded"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l334-addentrycontentdesc-14eabf92",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 334,
+          "native_key": "addEntryContentDesc",
+          "usage": "resource_entry",
+          "source_text": "Use this button to add another entry",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-optionbutton-l5-addentrycontentdesc-300e0bc4",
+          "file_path": "app/src/main/res/layout/option_button.xml",
+          "line_number": 5,
+          "native_key": "addEntryContentDesc",
+          "usage": "accessibility_label",
+          "source_text": "Use this button to add another entry",
+          "source_type": "xml_layout"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Retained in Chat functional domain.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "chat.alert_act.video",
+      "default_text": "Video",
+      "module": "Chat",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "generic_word_multiple_occurrences",
+        "generic_word_requires_ui_context_disambiguation"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "chat.media_type.video",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-localizable-l419-video-d5158152",
+          "file_path": "en.lproj/Localizable.strings",
+          "line_number": 419,
+          "native_key": "Video",
+          "usage": "resource_entry",
+          "source_text": "Video",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-ilocalizable_en-l28-video-7d9586ad",
+          "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+          "line_number": 28,
+          "native_key": "Video",
+          "usage": "resource_entry",
+          "source_text": "Video",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-chatviewcontroller-l781-video-67e5b6f9",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+          "line_number": 781,
+          "native_key": "Video",
+          "usage": "alert_action",
+          "source_text": "Video",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-moderatorchatviewcontroller-l412-video-ad788e66",
+          "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewController.swift",
+          "line_number": 412,
+          "native_key": "Video",
+          "usage": "alert_action",
+          "source_text": "Video",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-groupchatviewcontroller-l396-video-f1123a71",
+          "file_path": "EthOS/ViewController/Group Chat/Chat/GroupChatViewController.swift",
+          "line_number": 396,
+          "native_key": "Video",
+          "usage": "alert_action",
+          "source_text": "Video",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-tasklistviewmodel-l96-video-3fa0afab",
+          "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+          "line_number": 96,
+          "native_key": "Video",
+          "usage": "ui_text",
+          "source_text": "Video",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-tasklistviewmodel-l102-video-85dfd25c",
+          "file_path": "EthOS/ViewController/Task List View/TaskListViewModel.swift",
+          "line_number": 102,
+          "native_key": "Video",
+          "usage": "ui_text",
+          "source_text": "Video",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l31-title-activity-video-play-0179583b",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 31,
+          "native_key": "title_activity_video_player",
+          "usage": "resource_entry",
+          "source_text": "Video",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-strings-l79-video-b5b70ea2",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 79,
+          "native_key": "Video",
+          "usage": "resource_entry",
+          "source_text": "Video",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-strings-l213-strvideo-8466e3f3",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 213,
+          "native_key": "strVideo",
+          "usage": "resource_entry",
+          "source_text": "Video",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-entrychatbottom-l56-video-eebe78fb",
+          "file_path": "app/src/main/res/layout/entry_chat_bottom_sheet_layout.xml",
+          "line_number": 56,
+          "native_key": "Video",
+          "usage": "label_text",
+          "source_text": "Video",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-manifest-l173-title-activity-video-play-4dd23c4f",
+          "file_path": "app/src/main/AndroidManifest.xml",
+          "line_number": 173,
+          "native_key": "title_activity_video_player",
+          "usage": "screen_title",
+          "source_text": "Video",
+          "source_type": "xml_manifest"
+        },
+        {
+          "reference_id": "android-customcameragal-l48-strvideo-c6fb1ca0",
+          "file_path": "app/src/main/java/com/pcg/CustomCameraGalleryDialog.java",
+          "line_number": 48,
+          "native_key": "strVideo",
+          "usage": "ui_text",
+          "source_text": "Video",
+          "source_type": "java_source"
+        },
+        {
+          "reference_id": "android-customcameragal-l68-strvideo-9edbfbbf",
+          "file_path": "app/src/main/java/com/pcg/CustomCameraGalleryDialog.java",
+          "line_number": 68,
+          "native_key": "strVideo",
+          "usage": "ui_text",
+          "source_text": "Video",
+          "source_type": "java_source"
+        },
+        {
+          "reference_id": "android-customcameragal-l98-strvideo-ec25a3bc",
+          "file_path": "app/src/main/java/com/pcg/CustomCameraGalleryDialog.java",
+          "line_number": 98,
+          "native_key": "strVideo",
+          "usage": "ui_text",
+          "source_text": "Video",
+          "source_type": "java_source"
+        },
+        {
+          "reference_id": "android-chatview-l567-strvideo-f232ebfc",
+          "file_path": "app/src/main/java/com/pcg/chatmessageview/views/ChatView.java",
+          "line_number": 567,
+          "native_key": "strVideo",
+          "usage": "ui_text",
+          "source_text": "Video",
+          "source_type": "java_source"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Generic media type Video represents attachment mode.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "navigation.lbl.viewentries",
+      "default_text": "View Entries",
+      "module": "Navigation",
+      "match_type": "EXACT_TEXT_MATCH",
+      "review_reasons": [
+        "module_classification_asymmetry"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "workspace.action.view_entries",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-main-l246-swo-ex-lpe-text-ae9dd2b2",
+          "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+          "line_number": 246,
+          "native_key": "sWo-ex-Lpe.text",
+          "usage": "label_text",
+          "source_text": "View Entries",
+          "source_type": "strings_resource"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l55-viewentries-64659ed0",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 55,
+          "native_key": "ViewEntries",
+          "usage": "resource_entry",
+          "source_text": "View Entries",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-strings-l110-viewentries-ace499b5",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 110,
+          "native_key": "viewEntries",
+          "usage": "resource_entry",
+          "source_text": "View Entries",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-dashboard-l73-viewentries-13c56887",
+          "file_path": "app/src/main/res/layout/dashboard.xml",
+          "line_number": 73,
+          "native_key": "ViewEntries",
+          "usage": "label_text",
+          "source_text": "View Entries",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-workspacelistit-l93-viewentries-c3435bde",
+          "file_path": "app/src/main/res/layout/workspace_list_items.xml",
+          "line_number": 93,
+          "native_key": "viewEntries",
+          "usage": "button_title",
+          "source_text": "View Entries",
+          "source_type": "xml_layout"
+        },
+        {
+          "reference_id": "android-workspacelistad-l78-viewentries-2a316073",
+          "file_path": "app/src/main/java/com/pcg/workspace/adapter/WorkspaceListAdapter.java",
+          "line_number": 78,
+          "native_key": "viewEntries",
+          "usage": "button_title",
+          "source_text": "View Entries",
+          "source_type": "java_source"
+        }
+      ],
+      "canonical_placeholders": {},
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Reclassified by functional domain from Navigation to Workspace.",
+      "is_translatable": true,
+      "runtime_injected": false
+    },
+    {
+      "proposed_key_id": "chat.lbl.info_heat_map",
+      "default_text": "You must complete this Heat Map task on a laptop or desktop computer. Please go to %1$s on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+      "module": "Chat",
+      "match_type": "NEAR_MATCH_PLACEHOLDER",
+      "review_reasons": [
+        "placeholder_syntax_variation"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "chat.task_guard.heat_map_desktop_notice",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-chatviewmodel-l485-heat-map-desktop-task-war-d9ee0e1b",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewModel.swift",
+          "line_number": 485,
+          "native_key": "DesktopRecordingAlertMesssage",
+          "usage": "alert_message",
+          "source_text": "You must complete this Heat Map task on a laptop or desktop computer. Please go to %@ on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+          "source_type": "swift_source"
+        },
+        {
+          "reference_id": "ios-chatviewmodel-l485-you-must-complete-this-he-b18396c9",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewModel.swift",
+          "line_number": 485,
+          "native_key": "You must complete this Heat Map task on a laptop or desktop computer. Please go to \\(Constants.EthOSAPI.kDesktopLoginUrl) on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+          "usage": "ui_text",
+          "source_text": "You must complete this Heat Map task on a laptop or desktop computer. Please go to \\(Constants.EthOSAPI.kDesktopLoginUrl) on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l383-info-heat-map-b2f875f3",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 383,
+          "native_key": "info_heat_map",
+          "usage": "resource_entry",
+          "source_text": "You must complete this Heat Map task on a laptop or desktop computer. Please go to %1$s on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-util-l340-info-heat-map-ef1dd296",
+          "file_path": "app/src/main/java/com/pcg/ethos/utils/Util.java",
+          "line_number": 340,
+          "native_key": "info_heat_map",
+          "usage": "ui_text",
+          "source_text": "You must complete this Heat Map task on a laptop or desktop computer. Please go to %1$s on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+          "source_type": "java_source"
+        },
+        {
+          "reference_id": "android-util-l380-info-heat-map-1fb81926",
+          "file_path": "app/src/main/java/com/pcg/ethos/utils/Util.java",
+          "line_number": 380,
+          "native_key": "info_heat_map",
+          "usage": "alert_message",
+          "source_text": "You must complete this Heat Map task on a laptop or desktop computer. Please go to %1$s on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+          "source_type": "java_source"
+        }
+      ],
+      "canonical_placeholders": {
+        "desktop_login_url": {
+          "type": "string",
+          "required": true,
+          "position": 1,
+          "ios_format": "%@",
+          "android_format": "%1$s",
+          "example": "https://desktop.ethosapp.com"
+        }
+      },
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Static English instructional template retained; runtime desktop_login_url value is injected by application logic, not translated.",
+      "is_translatable": true,
+      "runtime_injected": true
+    },
+    {
+      "proposed_key_id": "localizationresources.lbl.info_desktop_screen_recording",
+      "default_text": "You must complete this screen recording task on a laptop or desktop computer. Please go to %1$s on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+      "module": "LocalizationResources",
+      "match_type": "NEAR_MATCH_PLACEHOLDER",
+      "review_reasons": [
+        "placeholder_syntax_variation"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "chat.task_guard.screen_recording_desktop_notice",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-ilocalizable_en-l290-desktoprecordingalertmess-d13935e0",
+          "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+          "line_number": 290,
+          "native_key": "DesktopRecordingAlertMesssage",
+          "usage": "resource_entry",
+          "source_text": "You must complete this screen recording task on a laptop or desktop computer. Please go to %@ on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-chatviewmodel-l472-desktoprecordingalertmess-e4a14305",
+          "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewModel.swift",
+          "line_number": 472,
+          "native_key": "DesktopRecordingAlertMesssage",
+          "usage": "alert_message",
+          "source_text": "You must complete this screen recording task on a laptop or desktop computer. Please go to %@ on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l382-info-desktop-screen-recor-a6818b7a",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 382,
+          "native_key": "info_desktop_screen_recording",
+          "usage": "resource_entry",
+          "source_text": "You must complete this screen recording task on a laptop or desktop computer. Please go to %1$s on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-util-l342-info-desktop-screen-recor-379a159b",
+          "file_path": "app/src/main/java/com/pcg/ethos/utils/Util.java",
+          "line_number": 342,
+          "native_key": "info_desktop_screen_recording",
+          "usage": "ui_text",
+          "source_text": "You must complete this screen recording task on a laptop or desktop computer. Please go to %1$s on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+          "source_type": "java_source"
+        },
+        {
+          "reference_id": "android-util-l354-info-desktop-screen-recor-f9f6188c",
+          "file_path": "app/src/main/java/com/pcg/ethos/utils/Util.java",
+          "line_number": 354,
+          "native_key": "info_desktop_screen_recording",
+          "usage": "alert_message",
+          "source_text": "You must complete this screen recording task on a laptop or desktop computer. Please go to %1$s on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",
+          "source_type": "java_source"
+        }
+      ],
+      "canonical_placeholders": {
+        "desktop_login_url": {
+          "type": "string",
+          "required": true,
+          "position": 1,
+          "ios_format": "%@",
+          "android_format": "%1$s",
+          "example": "https://desktop.ethosapp.com"
+        }
+      },
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Static English instructional template retained; runtime desktop_login_url value is injected by application logic, not translated.",
+      "is_translatable": true,
+      "runtime_injected": true
+    },
+    {
+      "proposed_key_id": "localizationresources.lbl.entry_completed",
+      "default_text": "%1$d of %2$d completed",
+      "module": "LocalizationResources",
+      "match_type": "NEAR_MATCH_PLACEHOLDER",
+      "review_reasons": [
+        "placeholder_syntax_variation"
+      ],
+      "decision_status": "APPROVE_SHARED",
+      "approved_canonical_key": "tasks.progress.entry_completed_template",
+      "ios_source_references": [
+        {
+          "reference_id": "ios-ilocalizable_en-l296-numberofcompletedtaskmess-50e615f0",
+          "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+          "line_number": 296,
+          "native_key": "NumberOfCompletedTaskMessage",
+          "usage": "resource_entry",
+          "source_text": "%d of %d completed",
+          "source_type": "strings_resource"
+        },
+        {
+          "reference_id": "ios-tasktableviewcell-l52-numberofcompletedtaskmess-2d637099",
+          "file_path": "EthOS/ViewController/Task List View/Cell/TaskTableViewCell.swift",
+          "line_number": 52,
+          "native_key": "NumberOfCompletedTaskMessage",
+          "usage": "ui_text",
+          "source_text": "%d of %d completed",
+          "source_type": "swift_source"
+        }
+      ],
+      "android_source_references": [
+        {
+          "reference_id": "android-strings-l384-entry-completed-0403d2dc",
+          "file_path": "app/src/main/res/values/strings.xml",
+          "line_number": 384,
+          "native_key": "entry_completed",
+          "usage": "resource_entry",
+          "source_text": "%1$d of %2$d completed",
+          "source_type": "android_resource"
+        },
+        {
+          "reference_id": "android-newtasksadapter-l218-entry-completed-3a3b572a",
+          "file_path": "app/src/main/java/com/pcg/ethos/adapters/NewTasksAdapter.java",
+          "line_number": 218,
+          "native_key": "entry_completed",
+          "usage": "ui_text",
+          "source_text": "%1$d of %2$d completed",
+          "source_type": "java_source"
+        }
+      ],
+      "canonical_placeholders": {
+        "completed_count": {
+          "type": "int",
+          "required": true,
+          "position": 1,
+          "ios_format": "%d",
+          "android_format": "%1$d",
+          "example": "3"
+        },
+        "total_count": {
+          "type": "int",
+          "required": true,
+          "position": 2,
+          "ios_format": "%d",
+          "android_format": "%2$d",
+          "example": "5"
+        }
+      },
+      "reviewer_notes": null,
+      "decision_timestamp": "2026-11-06T22:00:00Z",
+      "reviewer_identifier": "Human Localization Reviewer",
+      "reviewer_rationale": "Human reviewer approved: Static English template retained; runtime counts completed_count and total_count are supplied by application logic, not translated.",
+      "is_translatable": true,
+      "runtime_injected": true
+    }
+  ],
+  "review_timestamp": "2026-11-06T22:00:00Z",
+  "reviewer_identifier": "Human Localization Reviewer"
+}

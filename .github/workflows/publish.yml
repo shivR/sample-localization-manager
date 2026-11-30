@@ -1,0 +1,96 @@
+name: Publish Localization Release Bundles
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Target Firebase Environment'
+        required: true
+        default: 'staging'
+        type: choice
+        options:
+          - staging
+          - production
+      locale:
+        description: 'Target Locale Code (or all)'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - en
+          - de
+          - es
+          - es-419
+          - fr
+          - hi
+          - it
+          - ja
+          - ko
+          - nl
+          - pt
+          - zh
+          - id
+          - vi
+          - th
+          - pl
+          - ar
+          - nb
+          - ru
+          - sv
+          - ur
+      version:
+        description: 'Semantic Version String (e.g. 1.1.0)'
+        required: true
+        default: '1.0.0'
+        type: string
+      dry_run:
+        description: 'Dry Run Mode (Simulate without modifying remote resources)'
+        required: true
+        default: true
+        type: boolean
+
+concurrency:
+  group: publish-${{ github.event.inputs.environment }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Compile & Publish Localization Release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Preflight Integrity & Source Hash Gate
+        run: |
+          python3 scripts/translation/check_source_hashes.py
+          python3 scripts/translation/validate_bundles.py
+
+      - name: Compile Release Bundles
+        run: |
+          EXTRA_ARGS=""
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            EXTRA_ARGS="--dry-run"
+          fi
+          python3 scripts/publish/generate_release_bundle.py \
+            --locale "${{ github.event.inputs.locale }}" \
+            --version "${{ github.event.inputs.version }}" \
+            --environment "${{ github.event.inputs.environment }}" \
+            --actor "${{ github.actor }}" \
+            $EXTRA_ARGS
+
+      - name: Inspect Release Status
+        run: |
+          python3 scripts/publish/inspect_releases.py status

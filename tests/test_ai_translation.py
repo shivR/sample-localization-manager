@@ -69,10 +69,16 @@ class TestAITranslation(unittest.TestCase):
         self.assertEqual(gemini_translator.LOCALE_NAMES, openai_translator.LOCALE_NAMES)
 
     @classmethod
+    def setUpClass(cls):
+        cls.temp_locales_dir = tempfile.mkdtemp()
+        cls.orig_locales_dir = openai_translator.LOCALES_DIR
+        openai_translator.LOCALES_DIR = cls.temp_locales_dir
+
+    @classmethod
     def tearDownClass(cls):
-        fr_dir = os.path.join(WORKSPACE_DIR, "translation-store", "locales", "fr")
-        if os.path.exists(fr_dir):
-            shutil.rmtree(fr_dir)
+        openai_translator.LOCALES_DIR = cls.orig_locales_dir
+        if os.path.exists(cls.temp_locales_dir):
+            shutil.rmtree(cls.temp_locales_dir)
 
 if __name__ == "__main__":
     unittest.main()

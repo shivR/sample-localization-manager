@@ -1,0 +1,48 @@
+{
+  "raw_inventories": {
+    "ios": {
+      "total_records": 1017,
+      "unique_normalized_texts": 341,
+      "code_records": 528,
+      "resource_records": 489,
+      "strings_resource_records": 462,
+      "hardcoded_candidates": 77,
+      "code_hardcoded_overlap": 65,
+      "plist_records": 15
+    },
+    "android": {
+      "total_records": 1260,
+      "unique_normalized_texts": 420,
+      "native_resource_declarations": 379,
+      "code_and_layout_usages": 794,
+      "hardcoded_candidates": 87
+    },
+    "combined": {
+      "total_records": 2277,
+      "total_unique_normalized_texts": 761
+    }
+  },
+  "reconciliation_arithmetic": {
+    "exact_matches_unique_texts": 139,
+    "template_matches_keys": 3,
+    "template_matches_ios_unique_texts_absorbed": 4,
+    "template_matches_android_unique_texts_absorbed": 3,
+    "total_shared_keys": 142,
+    "ios_only_keys": 198,
+    "android_only_keys": 278,
+    "total_proposed_keys": 618,
+    "formula_explanation": "Total proposed keys = (341 - 139 - 4) + (420 - 139 - 3) + 142 = 198 + 278 + 142 = 618. The 1 discrepancy from 341 + 420 - 142 = 619 is because template match 'chat.lbl.info_heat_map' absorbed TWO distinct unique iOS texts."
+  },
+  "decisions_summary": {
+    "PROPOSE_SHARED": 110,
+    "NEEDS_HUMAN_REVIEW": 32,
+    "EXTRACTION_DEFECT": 2,
+    "PROPOSE_PLATFORM_SPECIFIC": 460,
+    "EXCLUDE_NON_USER_FACING": 14
+  },
+  "semantic_confidence_summary": {
+    "HIGH": 113,
+    "MEDIUM": 29,
+    "NOT_APPLICABLE": 476
+  }
+}

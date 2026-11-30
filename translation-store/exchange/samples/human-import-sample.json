@@ -1,0 +1,539 @@
+{
+  "schema_version": "1.0.0",
+  "exchange_type": "import",
+  "locale": "pl",
+  "batch_id": "imp-sample-pl-001",
+  "generated_at": "2026-11-09T19:00:00Z",
+  "total_records": 5,
+  "metadata": {
+    "batch_title": "Phase 3.3 Sample Human Translation Batch",
+    "importer_id": "usr_linguist_pl_01",
+    "assignment_id": "asn-pl-core"
+  },
+  "records": [
+    {
+      "semantic_key": "common.btn.cancel",
+      "locale": "pl",
+      "source_text": "Cancel",
+      "translated_text": "Anuluj",
+      "source_hash": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
+      "status": "IN_REVIEW",
+      "module": "Common",
+      "screen_context": "Common action button for dismissing dialogs",
+      "placeholders": [],
+      "glossary_terms": [],
+      "source_references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l71-cancel-5472f41a",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 71,
+            "native_key": "Cancel",
+            "usage": "resource_entry",
+            "source_text": "Cancel",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-ilocalizable_en-l40-cancel-2e9a0566",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 40,
+            "native_key": "Cancel",
+            "usage": "resource_entry",
+            "source_text": "Cancel",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-main-l96-pk2-ft-irz-normaltitle-6cf20673",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 96,
+            "native_key": "PK2-ft-IRz.normalTitle",
+            "usage": "button_title",
+            "source_text": "Cancel",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-main-l249-tgp-n3-hml-normaltitle-d280ebfc",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 249,
+            "native_key": "tGP-n3-hmL.normalTitle",
+            "usage": "button_title",
+            "source_text": "Cancel",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-audioviewcontroller-l81-cancel-32008f3c",
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "line_number": 81,
+            "native_key": "Cancel",
+            "usage": "button_title",
+            "source_text": "Cancel",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-audioviewcontroller-l236-cancel-2c506649",
+            "file_path": "EthOS/ViewController/AudioViewController.swift",
+            "line_number": 236,
+            "native_key": "Cancel",
+            "usage": "alert_action",
+            "source_text": "Cancel",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-chatviewcontroller-l623-cancel-5112980a",
+            "file_path": "EthOS/ViewController/Chat Screens/Chat/ChatViewController.swift",
+            "line_number": 623,
+            "native_key": "Cancel",
+            "usage": "alert_action",
+            "source_text": "Cancel",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-moderatorchatviewcontroller-l404-cancel-c93942d3",
+            "file_path": "EthOS/ViewController/Chat Screens/Moderator Chat/ModeratorChatViewController.swift",
+            "line_number": 404,
+            "native_key": "Cancel",
+            "usage": "alert_action",
+            "source_text": "Cancel",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-groupchatviewcontroller-l351-cancel-031d355e",
+            "file_path": "EthOS/ViewController/Group Chat/Chat/GroupChatViewController.swift",
+            "line_number": 351,
+            "native_key": "Cancel",
+            "usage": "alert_action",
+            "source_text": "Cancel",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-profileviewcontroller-l280-cancel-c7cfbb31",
+            "file_path": "EthOS/ViewController/ProfileViewController.swift",
+            "line_number": 280,
+            "native_key": "Cancel",
+            "usage": "alert_action",
+            "source_text": "Cancel",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-menuviewcontroller-l79-cancel-511f9f3e",
+            "file_path": "EthOS/ViewController/Slide Menu/MenuViewController.swift",
+            "line_number": 79,
+            "native_key": "Cancel",
+            "usage": "alert_action",
+            "source_text": "Cancel",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-videoviewcontroller-l187-cancel-7dc21e98",
+            "file_path": "EthOS/ViewController/Video Capture View/VideoViewController.swift",
+            "line_number": 187,
+            "native_key": "Cancel",
+            "usage": "alert_action",
+            "source_text": "Cancel",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": [
+          {
+            "reference_id": "android-strings-l43-cancel-8ea1fd86",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 43,
+            "native_key": "Cancel",
+            "usage": "resource_entry",
+            "source_text": "Cancel",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activitycamera-l28-cancel-8807bfea",
+            "file_path": "app/src/main/res/layout/activity_camera.xml",
+            "line_number": 28,
+            "native_key": "Cancel",
+            "usage": "button_title",
+            "source_text": "Cancel",
+            "source_type": "xml_layout"
+          },
+          {
+            "reference_id": "android-entrychatbottom-l334-cancel-1834bcd8",
+            "file_path": "app/src/main/res/layout/entry_chat_bottom_sheet_layout.xml",
+            "line_number": 334,
+            "native_key": "Cancel",
+            "usage": "label_text",
+            "source_text": "Cancel",
+            "source_type": "xml_layout"
+          },
+          {
+            "reference_id": "android-profileimageshe-l136-cancel-1ffbf5cb",
+            "file_path": "app/src/main/res/layout/profile_image_sheet_layout.xml",
+            "line_number": 136,
+            "native_key": "Cancel",
+            "usage": "label_text",
+            "source_text": "Cancel",
+            "source_type": "xml_layout"
+          },
+          {
+            "reference_id": "android-profileactvity-l189-cancel-125f7c74",
+            "file_path": "app/src/main/java/com/pcg/profile/ProfileActvity.java",
+            "line_number": 189,
+            "native_key": "Cancel",
+            "usage": "ui_text",
+            "source_text": "Cancel",
+            "source_type": "java_source"
+          }
+        ]
+      },
+      "translator": {
+        "id": "usr_linguist_pl_01",
+        "name": "Ewa Kowalska",
+        "notes": "Verified against EthOS UI context and Polish technical conventions"
+      },
+      "reviewer": {
+        "id": "usr_reviewer_pl_01",
+        "name": "Marek Nowak",
+        "comments": "Terminology verified against standard Polish mobile guidelines",
+        "rejection_reason": null
+      },
+      "revision": 1,
+      "updated_at": "2026-11-09T19:00:00Z"
+    },
+    {
+      "semantic_key": "common.action.done",
+      "locale": "pl",
+      "source_text": "Done",
+      "translated_text": "Gotowe",
+      "source_hash": "11a6767d5674c7e45f7e00dc525762275b3a48491ad6045427d2609cc496c516",
+      "status": "IN_REVIEW",
+      "module": "Common",
+      "screen_context": "Confirmation action button",
+      "placeholders": [],
+      "glossary_terms": [],
+      "source_references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l110-done-e932283a",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 110,
+            "native_key": "Done",
+            "usage": "resource_entry",
+            "source_text": "Done",
+            "source_type": "strings_resource"
+          }
+        ],
+        "android": [
+          {
+            "reference_id": "android-strings-l42-done-aa60c361",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 42,
+            "native_key": "Done",
+            "usage": "resource_entry",
+            "source_text": "Done",
+            "source_type": "android_resource"
+          }
+        ]
+      },
+      "translator": {
+        "id": "usr_linguist_pl_01",
+        "name": "Ewa Kowalska",
+        "notes": "Verified against EthOS UI context and Polish technical conventions"
+      },
+      "reviewer": {
+        "id": "usr_reviewer_pl_01",
+        "name": "Marek Nowak",
+        "comments": "Terminology verified against standard Polish mobile guidelines",
+        "rejection_reason": null
+      },
+      "revision": 1,
+      "updated_at": "2026-11-09T19:00:00Z"
+    },
+    {
+      "semantic_key": "chat.media_type.photo",
+      "locale": "pl",
+      "source_text": "Photo",
+      "translated_text": "Zdjęcie",
+      "source_hash": "d84eebada93efee12b029e5b61e4df3270f0356886ceaa44a78eb52166a8f312",
+      "status": "IN_REVIEW",
+      "module": "Chat",
+      "screen_context": "Media type label for image attachments",
+      "placeholders": [],
+      "glossary_terms": [],
+      "source_references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l275-photo-33ae6027",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 275,
+            "native_key": "Photo",
+            "usage": "resource_entry",
+            "source_text": "Photo",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-mediapickerpresenter-l141-photo-c5e731ad",
+            "file_path": "EthOS/Helper/Image Picker Library/Paparazzo/Core/VIPER/MediaPicker/Presenter/MediaPickerPresenter.swift",
+            "line_number": 141,
+            "native_key": "Photo",
+            "usage": "ui_text",
+            "source_text": "Photo",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-mediapickerpresenter-l380-photo-2b7a4665",
+            "file_path": "EthOS/Helper/Image Picker Library/Paparazzo/Core/VIPER/MediaPicker/Presenter/MediaPickerPresenter.swift",
+            "line_number": 380,
+            "native_key": "Photo",
+            "usage": "ui_text",
+            "source_text": "Photo",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": [
+          {
+            "reference_id": "android-strings-l72-photo-999ed7f4",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 72,
+            "native_key": "Photo",
+            "usage": "resource_entry",
+            "source_text": "Photo",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-newphotoactivit-l47-photo-05049e72",
+            "file_path": "app/src/main/java/com/pcg/ethos/NewPhotoActivity.java",
+            "line_number": 47,
+            "native_key": "Photo",
+            "usage": "ui_text",
+            "source_text": "Photo",
+            "source_type": "java_source"
+          }
+        ]
+      },
+      "translator": {
+        "id": "usr_linguist_pl_01",
+        "name": "Ewa Kowalska",
+        "notes": "Verified against EthOS UI context and Polish technical conventions"
+      },
+      "reviewer": {
+        "id": "usr_reviewer_pl_01",
+        "name": "Marek Nowak",
+        "comments": "Terminology verified against standard Polish mobile guidelines",
+        "rejection_reason": null
+      },
+      "revision": 1,
+      "updated_at": "2026-11-09T19:00:00Z"
+    },
+    {
+      "semantic_key": "auth.field.hint_email",
+      "locale": "pl",
+      "source_text": "Email",
+      "translated_text": "E-mail",
+      "source_hash": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+      "status": "IN_REVIEW",
+      "module": "Authentication",
+      "screen_context": "Email address input placeholder",
+      "placeholders": [],
+      "glossary_terms": [],
+      "source_references": {
+        "ios": [
+          {
+            "reference_id": "ios-main-l99-pts-ia-kzr-placeholder-0481801a",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 99,
+            "native_key": "PtS-IA-KZr.placeholder",
+            "usage": "field_placeholder",
+            "source_text": "Email",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-main-l207-gv7-7t-vnc-placeholder-892e5308",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 207,
+            "native_key": "gV7-7T-VNC.placeholder",
+            "usage": "field_placeholder",
+            "source_text": "Email",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-main-l225-n1g-xg-wsb-placeholder-1ef67714",
+            "file_path": "EthOS/StoryBoard/en.lproj/Main.strings",
+            "line_number": 225,
+            "native_key": "n1G-Xg-wSB.placeholder",
+            "usage": "field_placeholder",
+            "source_text": "Email",
+            "source_type": "strings_resource"
+          }
+        ],
+        "android": [
+          {
+            "reference_id": "android-strings-l8-login-prompt-email-622340f6",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 8,
+            "native_key": "login_prompt_email",
+            "usage": "resource_entry",
+            "source_text": "Email",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-strings-l52-email-9b7ccdb6",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 52,
+            "native_key": "Email",
+            "usage": "resource_entry",
+            "source_text": "Email",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-customforgotpwd-l106-email-2f13c12a",
+            "file_path": "app/src/main/res/layout/custom_forgot_pwd.xml",
+            "line_number": 106,
+            "native_key": "Email",
+            "usage": "field_placeholder",
+            "source_text": "Email",
+            "source_type": "xml_layout"
+          },
+          {
+            "reference_id": "android-login-l48-email-33abbfa7",
+            "file_path": "app/src/main/res/layout/login.xml",
+            "line_number": 48,
+            "native_key": "Email",
+            "usage": "field_placeholder",
+            "source_text": "Email",
+            "source_type": "xml_layout"
+          }
+        ]
+      },
+      "translator": {
+        "id": "usr_linguist_pl_01",
+        "name": "Ewa Kowalska",
+        "notes": "Verified against EthOS UI context and Polish technical conventions"
+      },
+      "reviewer": {
+        "id": "usr_reviewer_pl_01",
+        "name": "Marek Nowak",
+        "comments": "Terminology verified against standard Polish mobile guidelines",
+        "rejection_reason": null
+      },
+      "revision": 1,
+      "updated_at": "2026-11-09T19:00:00Z"
+    },
+    {
+      "semantic_key": "navigation.lbl.logout",
+      "locale": "pl",
+      "source_text": "Logout",
+      "translated_text": "Wyloguj",
+      "source_hash": "d0527e4b3d658351dae74be7b10c7531a7ac98493c6b257ab62774853bcc74b2",
+      "status": "IN_REVIEW",
+      "module": "Navigation",
+      "screen_context": "Account logout button",
+      "placeholders": [],
+      "glossary_terms": [],
+      "source_references": {
+        "ios": [
+          {
+            "reference_id": "ios-localizable-l200-logout-bbd4393a",
+            "file_path": "en.lproj/Localizable.strings",
+            "line_number": 200,
+            "native_key": "Logout",
+            "usage": "resource_entry",
+            "source_text": "Logout",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-ilocalizable_en-l1-logout-03cd4b5d",
+            "file_path": "EthOS/Files/Localized String File/ILocalizable_EN.strings",
+            "line_number": 1,
+            "native_key": "Logout",
+            "usage": "resource_entry",
+            "source_text": "Logout",
+            "source_type": "strings_resource"
+          },
+          {
+            "reference_id": "ios-menu-l30-logout-51e574ba",
+            "file_path": "EthOS/Model/View Data Models/Menu.swift",
+            "line_number": 30,
+            "native_key": "Logout",
+            "usage": "ui_text",
+            "source_text": "Logout",
+            "source_type": "swift_source"
+          },
+          {
+            "reference_id": "ios-menuviewmodel-l512-logout-b972c304",
+            "file_path": "EthOS/ViewController/Slide Menu/MenuViewModel.swift",
+            "line_number": 512,
+            "native_key": "Logout",
+            "usage": "alert_message",
+            "source_text": "Logout",
+            "source_type": "swift_source"
+          }
+        ],
+        "android": [
+          {
+            "reference_id": "android-strings-l64-logout-b3f1adba",
+            "file_path": "app/src/main/res/values/strings.xml",
+            "line_number": 64,
+            "native_key": "Logout",
+            "usage": "resource_entry",
+            "source_text": "Logout",
+            "source_type": "android_resource"
+          },
+          {
+            "reference_id": "android-activityhome-l217-logout-0706b8b4",
+            "file_path": "app/src/main/res/layout/activity_home.xml",
+            "line_number": 217,
+            "native_key": "Logout",
+            "usage": "label_text",
+            "source_text": "Logout",
+            "source_type": "xml_layout"
+          },
+          {
+            "reference_id": "android-activityhomedra-l31-logout-e56ab8d2",
+            "file_path": "app/src/main/res/menu/activity_home_drawer.xml",
+            "line_number": 31,
+            "native_key": null,
+            "usage": "menu_item",
+            "source_text": "Logout",
+            "source_type": "xml_hardcoded"
+          },
+          {
+            "reference_id": "android-activityhomedra-l39-logout-79099685",
+            "file_path": "app/src/main/res/menu/activity_home_drawer.xml",
+            "line_number": 39,
+            "native_key": "Logout",
+            "usage": "menu_item",
+            "source_text": "Logout",
+            "source_type": "xml_menu"
+          },
+          {
+            "reference_id": "android-basenavigationa-l330-logout-fee0c310",
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/BaseNavigationActivity.java",
+            "line_number": 330,
+            "native_key": "Logout",
+            "usage": "ui_text",
+            "source_text": "Logout",
+            "source_type": "java_source"
+          },
+          {
+            "reference_id": "android-basenavigationa-l500-logout-5a47f02b",
+            "file_path": "app/src/main/java/com/pcg/ethos/activities/BaseNavigationActivity.java",
+            "line_number": 500,
+            "native_key": "Logout",
+            "usage": "screen_title",
+            "source_text": "Logout",
+            "source_type": "java_source"
+          }
+        ]
+      },
+      "translator": {
+        "id": "usr_linguist_pl_01",
+        "name": "Ewa Kowalska",
+        "notes": "Verified against EthOS UI context and Polish technical conventions"
+      },
+      "reviewer": {
+        "id": "usr_reviewer_pl_01",
+        "name": "Marek Nowak",
+        "comments": "Terminology verified against standard Polish mobile guidelines",
+        "rejection_reason": null
+      },
+      "revision": 1,
+      "updated_at": "2026-11-09T19:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-09T19:00:00Z",
+  "total_log_entries": 5,
+  "entries": [
+    {
+      "log_id": "log-001",
+      "timestamp": "2026-11-06T22:45:00Z",
+      "actor_id": "system_admin",
+      "actor_role": "administrator",
+      "action": "STORE_INITIALIZATION",
+      "target_locale": "all",
+      "description": "Initialized Phase 3.1 centralized translation store architecture and English source baseline.",
+      "affected_keys_count": 604,
+      "metadata": {
+        "phase": "3.1",
+        "commit": "a2dcb6d"
+      }
+    },
+    {
+      "log_id": "log-002",
+      "timestamp": "2026-11-06T23:05:00Z",
+      "actor_id": "system_auditor",
+      "actor_role": "administrator",
+      "action": "CONTENT_CLASSIFICATION_SEGREGATION",
+      "target_locale": "all",
+      "description": "Segregated 80 researcher content keys, excluded 11 runtime and 4 technical parameters; established 509 Global UI scope.",
+      "affected_keys_count": 604,
+      "metadata": {
+        "phase": "3.1.1",
+        "commit": "d02e339"
+      }
+    },
+    {
+      "log_id": "log-003",
+      "timestamp": "2026-11-06T23:30:00Z",
+      "actor_id": "engine_runner",
+      "actor_role": "system",
+      "action": "AI_TRANSLATION_PILOT_QUARANTINE",
+      "target_locale": "id,vi,th,pl",
+      "description": "Executed 20-key AI translation pilot; strictly marked AI_TRANSLATED, reviewer_status NOT_REVIEWED, quarantined from production.",
+      "affected_keys_count": 80,
+      "metadata": {
+        "phase": "3.2",
+        "commit": "e948ce6"
+      }
+    },
+    {
+      "log_id": "log-004",
+      "timestamp": "2026-11-09T19:00:00Z",
+      "actor_id": "reconciliation_engine",
+      "actor_role": "system",
+      "action": "MOBILE_LEGACY_RESOURCE_RECONCILIATION",
+      "target_locale": "id,vi,th,pl",
+      "description": "Consolidated existing native translations from iosv2 and androidv2; preserved 80 pilot drafts as fixtures; generated pending queues.",
+      "affected_keys_count": 509,
+      "metadata": {
+        "phase": "3.2.1",
+        "commit": "d78a692"
+      }
+    },
+    {
+      "log_id": "log-005",
+      "timestamp": "2026-11-09T19:15:00Z",
+      "actor_id": "governance_architect",
+      "actor_role": "administrator",
+      "action": "HUMAN_WORKFLOW_RBAC_INITIALIZATION",
+      "target_locale": "all",
+      "description": "Established RBAC governance, dual-control validation policies, assignment schemas, and exchange contracts.",
+      "affected_keys_count": 509,
+      "metadata": {
+        "phase": "3.3",
+        "transition_rules_count": 11
+      }
+    }
+  ],
+  "audit_trail": [
+    {
+      "event_id": "evt-0001",
+      "timestamp": "2026-11-09T16:03:30Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-en-1.0.0-20261109160330",
+        "environment": "development",
+        "locale": "en",
+        "version": "1.0.0",
+        "checksum": "00ac797c6739ea420de748c814398dde8d6156ff2a99bda4ee79297351a8ebb4",
+        "coverage_percent": 100.0
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "timestamp": "2026-11-09T16:03:30Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-en-1.0.1-20261109160330",
+        "environment": "development",
+        "locale": "en",
+        "version": "1.0.1",
+        "checksum": "3fc74ac8bdd3d011e2d74967bee7f6e74a66bd1302450c0094a34e027cf32710",
+        "coverage_percent": 100.0
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "timestamp": "2026-11-09T16:04:35Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-en-1.0.0-20261109160435",
+        "environment": "development",
+        "locale": "en",
+        "version": "1.0.0",
+        "checksum": "3c0f5ee26ea05318b91cd5350c294ad443d1682b1508cba2609be7a90faa1f36",
+        "coverage_percent": 100.0
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "timestamp": "2026-11-09T16:04:35Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-en-1.0.1-20261109160435",
+        "environment": "development",
+        "locale": "en",
+        "version": "1.0.1",
+        "checksum": "4c8899027e61eaf0b32af9a3c0ae1068222a1ddfbe3a572b1f9c477445ba9158",
+        "coverage_percent": 100.0
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "timestamp": "2026-11-09T16:04:35Z",
+      "actor": {
+        "id": "admin_user",
+        "role": "administrator"
+      },
+      "action": "rollback_locale",
+      "target": {
+        "environment": "development",
+        "locale": "en",
+        "to_version": "1.0.0",
+        "from_version": "1.0.1",
+        "reason": "Reverting regression detected in 1.0.1"
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "timestamp": "2026-11-09T16:05:22Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-en-1.0.0-20261109160522",
+        "environment": "development",
+        "locale": "en",
+        "version": "1.0.0",
+        "checksum": "c2cc82e44e147be4e37130f446568c5a4cbed106d4f6563e3049c24e5f7ca48c",
+        "coverage_percent": 100.0
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "timestamp": "2026-11-09T16:05:22Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-en-1.0.1-20261109160522",
+        "environment": "development",
+        "locale": "en",
+        "version": "1.0.1",
+        "checksum": "bbd5450cbe4ea165b58b9ff1ce7f295cc4f92349f7e4431dc8acb1a2e85e99c4",
+        "coverage_percent": 100.0
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "timestamp": "2026-11-09T16:05:22Z",
+      "actor": {
+        "id": "admin_user",
+        "role": "administrator"
+      },
+      "action": "rollback_locale",
+      "target": {
+        "environment": "development",
+        "locale": "en",
+        "to_version": "1.0.0",
+        "from_version": "1.0.1",
+        "reason": "Reverting regression detected in 1.0.1"
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "timestamp": "2026-11-09T16:06:01Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-en-1.0.0-20261109160601",
+        "environment": "development",
+        "locale": "en",
+        "version": "1.0.0",
+        "checksum": "cebaf2fe4fe95f48ace87fcedd8315c05310ff1cb6df6c626b07dd4edc340a45",
+        "coverage_percent": 100.0
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "timestamp": "2026-11-09T16:06:01Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-id-1.0.0-20261109160601",
+        "environment": "development",
+        "locale": "id",
+        "version": "1.0.0",
+        "checksum": "c1c1f6891f23d37106fde79cc61b6526bce048f9c9ca4cf03535e7c00792eed7",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "timestamp": "2026-11-09T16:06:01Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-vi-1.0.0-20261109160601",
+        "environment": "development",
+        "locale": "vi",
+        "version": "1.0.0",
+        "checksum": "1c66eb46f047205e4fbd34c09e365212a84db41bc94a1d9f7ace86ffbb041f49",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "timestamp": "2026-11-09T16:06:01Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-th-1.0.0-20261109160601",
+        "environment": "development",
+        "locale": "th",
+        "version": "1.0.0",
+        "checksum": "c4b2303659a63e582d9f6f4f18d6186babf37ded852b1bc6ef5f263a23a326a7",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0013",
+      "timestamp": "2026-11-09T16:06:01Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-pl-1.0.0-20261109160601",
+        "environment": "development",
+        "locale": "pl",
+        "version": "1.0.0",
+        "checksum": "629856c382f0be50ca0ceeb7ec0389d5d9fbf4429cee0bf4f68d20e26403d9ea",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0014",
+      "timestamp": "2026-11-09T16:09:02Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-en-1.0.0-20261109160902",
+        "environment": "development",
+        "locale": "en",
+        "version": "1.0.0",
+        "checksum": "10b217c7de67a689df9f9d8916d46a1d554b005c4fd37dd8ba52a108eccf6685",
+        "coverage_percent": 100.0
+      }
+    },
+    {
+      "event_id": "evt-0015",
+      "timestamp": "2026-11-09T16:09:02Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-en-1.0.1-20261109160902",
+        "environment": "development",
+        "locale": "en",
+        "version": "1.0.1",
+        "checksum": "8e4e683119608ef5d0c694277b5d58732930dd155d3c9aaead56100b37369b5c",
+        "coverage_percent": 100.0
+      }
+    },
+    {
+      "event_id": "evt-0016",
+      "timestamp": "2026-11-09T16:09:02Z",
+      "actor": {
+        "id": "admin_user",
+        "role": "administrator"
+      },
+      "action": "rollback_locale",
+      "target": {
+        "environment": "development",
+        "locale": "en",
+        "to_version": "1.0.0",
+        "from_version": "1.0.1",
+        "reason": "Reverting regression detected in 1.0.1"
+      }
+    },
+    {
+      "event_id": "evt-0017",
+      "timestamp": "2026-11-29T06:56:38Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-en-1.1.0-20261129065638",
+        "environment": "development",
+        "locale": "en",
+        "version": "1.1.0",
+        "checksum": "26866b9877d5f05fa5f10a73b32d8c3baf9deb1e6e92d1f08b0fb18874f692d2",
+        "coverage_percent": 100.0
+      }
+    },
+    {
+      "event_id": "evt-0018",
+      "timestamp": "2026-11-29T06:56:38Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-id-1.1.0-20261129065638",
+        "environment": "development",
+        "locale": "id",
+        "version": "1.1.0",
+        "checksum": "075707e98c65fb584568be57b3f5f822e868b72168d54209d85ab17515ae3298",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0019",
+      "timestamp": "2026-11-29T06:56:38Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-vi-1.1.0-20261129065638",
+        "environment": "development",
+        "locale": "vi",
+        "version": "1.1.0",
+        "checksum": "74c02f9f49b70680c3defcab7b48338e579c6d353773cbfb1181d4662b3b8829",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0020",
+      "timestamp": "2026-11-29T06:56:38Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-th-1.1.0-20261129065638",
+        "environment": "development",
+        "locale": "th",
+        "version": "1.1.0",
+        "checksum": "0dc58735ab1f9be7c6bf2e8ae6a46f6d4def6c1d922f3057a910eeb69bf70533",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0021",
+      "timestamp": "2026-11-29T06:56:38Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-pl-1.1.0-20261129065638",
+        "environment": "development",
+        "locale": "pl",
+        "version": "1.1.0",
+        "checksum": "33c4a26dcaebbd55f6659a9564c2c30a73cb5e38b2d3c939692476fb336437fb",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0022",
+      "timestamp": "2026-11-29T06:56:39Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-de-1.0.0-20261129065639",
+        "environment": "development",
+        "locale": "de",
+        "version": "1.0.0",
+        "checksum": "89da701132ae9f1d45446cc3d91a2113fa02efff6e04b22a17804d1ea79ee1cf",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0023",
+      "timestamp": "2026-11-29T06:56:39Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-es-1.0.0-20261129065639",
+        "environment": "development",
+        "locale": "es",
+        "version": "1.0.0",
+        "checksum": "66fb99e83fe4177ba384d9fc0d43e24e90ea0e8e34dcf84c045f226fcac2f35c",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0024",
+      "timestamp": "2026-11-29T06:56:39Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-es-419-1.0.0-20261129065639",
+        "environment": "development",
+        "locale": "es-419",
+        "version": "1.0.0",
+        "checksum": "40c1024c681f8a8d4283ec40e7c40be1fc72214e0f814d5f9098e358b6b3152c",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0025",
+      "timestamp": "2026-11-29T06:56:39Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-fr-1.0.0-20261129065639",
+        "environment": "development",
+        "locale": "fr",
+        "version": "1.0.0",
+        "checksum": "60c6178ed0dc4a759a7be36368bcef245a9e77c82fda5f005b44fa5dd1a77ac2",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0026",
+      "timestamp": "2026-11-29T06:56:39Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-hi-1.0.0-20261129065639",
+        "environment": "development",
+        "locale": "hi",
+        "version": "1.0.0",
+        "checksum": "d9f2871f705391c667b45ca71041351fa5e0536ddcfcfd3ef5ccad7a67fce275",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0027",
+      "timestamp": "2026-11-29T06:56:39Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-it-1.0.0-20261129065639",
+        "environment": "development",
+        "locale": "it",
+        "version": "1.0.0",
+        "checksum": "eff86a0fc7c85706d2994746ab7e6272895bbe6b2dce24d516851b76190c2582",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0028",
+      "timestamp": "2026-11-29T06:56:39Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-ja-1.0.0-20261129065639",
+        "environment": "development",
+        "locale": "ja",
+        "version": "1.0.0",
+        "checksum": "cb5611be16c8caaac7276b99ec5ca182ce63418a150b745bef674a5001c4b82b",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0029",
+      "timestamp": "2026-11-29T06:56:39Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-ko-1.0.0-20261129065639",
+        "environment": "development",
+        "locale": "ko",
+        "version": "1.0.0",
+        "checksum": "00a00d98df8fbadf0118b49330259ce3b828c573b13b156966c8c7ef1163220a",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0030",
+      "timestamp": "2026-11-29T06:56:39Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-nl-1.0.0-20261129065639",
+        "environment": "development",
+        "locale": "nl",
+        "version": "1.0.0",
+        "checksum": "c4409f6bf6a17aca32bc8c9a50bab95979a86dae7ab1ed92c791e4e5d96d4c8a",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0031",
+      "timestamp": "2026-11-29T06:56:39Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-pt-1.0.0-20261129065639",
+        "environment": "development",
+        "locale": "pt",
+        "version": "1.0.0",
+        "checksum": "f5f624c9691d24ab2382f160da920ccf6b7630cc15d9bd3f1cfa20f0900e2015",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0032",
+      "timestamp": "2026-11-29T06:56:39Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-zh-1.0.0-20261129065639",
+        "environment": "development",
+        "locale": "zh",
+        "version": "1.0.0",
+        "checksum": "359c502c6f1ac4cab1dce699eb47da9d0af331d7ce45df4c0a7d943c38b5fbb0",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0033",
+      "timestamp": "2026-11-29T06:56:39Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-ar-1.0.0-20261129065639",
+        "environment": "development",
+        "locale": "ar",
+        "version": "1.0.0",
+        "checksum": "fb9301fb7df211fd46305fa2110044ceccbd800553ac40ca503c65b62b56a395",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0034",
+      "timestamp": "2026-11-29T06:56:40Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-nb-1.0.0-20261129065640",
+        "environment": "development",
+        "locale": "nb",
+        "version": "1.0.0",
+        "checksum": "dbfa0169d3771e65927d9ccb58825c8dc0f712ae25aa010204f9652384e71704",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0035",
+      "timestamp": "2026-11-29T06:56:40Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-ru-1.0.0-20261129065640",
+        "environment": "development",
+        "locale": "ru",
+        "version": "1.0.0",
+        "checksum": "8d1552b624fd969c15ea4e64e4ebe20a948fbb77eb0677c85a2ebf45bedfaa4b",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0036",
+      "timestamp": "2026-11-29T06:56:40Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-sv-1.0.0-20261129065640",
+        "environment": "development",
+        "locale": "sv",
+        "version": "1.0.0",
+        "checksum": "a1fa895e8ba80454c8e4131a637133f6b03cc0e29e5413c20654035468452ac0",
+        "coverage_percent": 0.0
+      }
+    },
+    {
+      "event_id": "evt-0037",
+      "timestamp": "2026-11-29T06:56:40Z",
+      "actor": {
+        "id": "ci_publisher",
+        "role": "ci_publisher"
+      },
+      "action": "publish_release",
+      "target": {
+        "release_id": "rel-development-ur-1.0.0-20261129065640",
+        "environment": "development",
+        "locale": "ur",
+        "version": "1.0.0",
+        "checksum": "d706a43cfbd0e8eccde6b05ae4352578b20d3c23517ee617ef24ccae477021d1",
+        "coverage_percent": 0.0
+      }
+    }
+  ]
+}

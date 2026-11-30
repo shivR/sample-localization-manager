@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0.0",
+  "lifecycle_name": "EthOS Human Translation Lifecycle",
+  "states": {
+    "NOT_TRANSLATED": {
+      "name": "NOT_TRANSLATED",
+      "description": "Semantic key declared in catalog; awaiting translation in pending queue",
+      "is_terminal": false,
+      "publishing_eligible": false
+    },
+    "DRAFT": {
+      "name": "DRAFT",
+      "description": "Work-in-progress translation authored by a linguist; not yet submitted for review",
+      "is_terminal": false,
+      "publishing_eligible": false
+    },
+    "IN_REVIEW": {
+      "name": "IN_REVIEW",
+      "description": "Submitted translation under linguistic review by an independent reviewer",
+      "is_terminal": false,
+      "publishing_eligible": false
+    },
+    "APPROVED": {
+      "name": "APPROVED",
+      "description": "Linguistically verified and approved for inclusion in production release bundles",
+      "is_terminal": false,
+      "publishing_eligible": true
+    },
+    "PUBLISHED": {
+      "name": "PUBLISHED",
+      "description": "Compiled and distributed in an immutable versioned production release bundle",
+      "is_terminal": true,
+      "publishing_eligible": true
+    },
+    "REJECTED": {
+      "name": "REJECTED",
+      "description": "Rejected by reviewer with required comments; returned to translator for corrections",
+      "is_terminal": false,
+      "publishing_eligible": false
+    },
+    "STALE": {
+      "name": "STALE",
+      "description": "Source English text or source hash drifted in master catalog; re-verification required",
+      "is_terminal": false,
+      "publishing_eligible": false
+    },
+    "EXISTING_TRANSLATION": {
+      "name": "EXISTING_TRANSLATION",
+      "description": "Reconciled from legacy mobile repo with provenance; awaiting human review/approval",
+      "is_terminal": false,
+      "publishing_eligible": false
+    },
+    "NEEDS_REVIEW": {
+      "name": "NEEDS_REVIEW",
+      "description": "Legacy translation with detected source text drift or contextual ambiguity",
+      "is_terminal": false,
+      "publishing_eligible": false
+    }
+  },
+  "roles": {
+    "translator": {
+      "role": "translator",
+      "display_name": "Human Linguist / Translator",
+      "description": "Enters drafts, views context, and submits translations for assigned locales",
+      "permissions": [
+        "queue.view_assigned",
+        "translation.draft",
+        "translation.submit",
+        "export.assignments",
+        "import.translations"
+      ]
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "display_name": "Linguistic Reviewer / QA Lead",
+      "description": "Reviews submissions, checks glossary and placeholders, approves or rejects",
+      "permissions": [
+        "queue.view_assigned",
+        "queue.view_all",
+        "translation.review",
+        "translation.approve",
+        "translation.reject",
+        "export.assignments",
+        "import.translations",
+        "governance.audit_log"
+      ]
+    },
+    "administrator": {
+      "role": "administrator",
+      "display_name": "Localization Platform Administrator",
+      "description": "Full administrative control over assignments, glossaries, reviews, and publishing",
+      "permissions": [
+        "queue.view_all",
+        "translation.draft",
+        "translation.submit",
+        "translation.review",
+        "translation.approve",
+        "translation.reject",
+        "translation.edit_approved",
+        "export.assignments",
+        "import.translations",
+        "governance.assign",
+        "governance.glossary",
+        "governance.audit_log",
+        "bundle.publish"
+      ]
+    },
+    "system": {
+      "role": "system",
+      "display_name": "EthOS Automated Invariant & Drift Engine",
+      "description": "Automated pipeline for drift detection, hash parity enforcement, and validation",
+      "permissions": [
+        "bundle.validate",
+        "bundle.hash_check",
+        "drift.mark_stale"
+      ]
+    }
+  },
+  "transitions": [
+    {
+      "transition_id": "TR-01",
+      "from_state": "NOT_TRANSLATED",
+      "to_state": "DRAFT",
+      "allowed_roles": ["translator", "administrator"],
+      "description": "Translator enters initial translation draft",
+      "required_fields": ["translated_text", "translator_identity"],
+      "invariants": ["translated_text_must_be_non_empty", "source_hash_must_match"]
+    },
+    {
+      "transition_id": "TR-02",
+      "from_state": "DRAFT",
+      "to_state": "IN_REVIEW",
+      "allowed_roles": ["translator", "administrator"],
+      "description": "Translator submits translation draft for formal review",
+      "required_fields": ["translated_text", "translator_identity"],
+      "invariants": ["placeholders_must_match", "no_empty_string"]
+    },
+    {
+      "transition_id": "TR-03",
+      "from_state": "IN_REVIEW",
+      "to_state": "APPROVED",
+      "allowed_roles": ["reviewer", "administrator"],
+      "description": "Reviewer approves verified translation for release",
+      "required_fields": ["reviewer_identity", "approval_timestamp"],
+      "invariants": ["translator_cannot_approve_own_submission", "reviewer_must_be_human"]
+    },
+    {
+      "transition_id": "TR-04",
+      "from_state": "IN_REVIEW",
+      "to_state": "REJECTED",
+      "allowed_roles": ["reviewer", "administrator"],
+      "description": "Reviewer rejects translation with corrective feedback",
+      "required_fields": ["reviewer_identity", "rejection_reason"],
+      "invariants": ["rejection_reason_must_be_non_empty"]
+    },
+    {
+      "transition_id": "TR-05",
+      "from_state": "REJECTED",
+      "to_state": "DRAFT",
+      "allowed_roles": ["translator", "administrator"],
+      "description": "Translator revises translation addressing reviewer comments",
+      "required_fields": ["translated_text", "translator_identity"],
+      "invariants": ["revision_must_increment"]
+    },
+    {
+      "transition_id": "TR-06",
+      "from_state": "APPROVED",
+      "to_state": "PUBLISHED",
+      "allowed_roles": ["administrator", "system"],
+      "description": "Release pipeline packages approved translations into immutable bundle",
+      "required_fields": ["publication_version", "payload_hash"],
+      "invariants": ["must_have_approved_reviewer_record"]
+    },
+    {
+      "transition_id": "TR-07",
+      "from_state": "APPROVED",
+      "to_state": "STALE",
+      "allowed_roles": ["system", "administrator"],
+      "description": "Source English text drift marks translation stale",
+      "required_fields": ["source_hash"],
+      "invariants": ["source_hash_mismatch"]
+    },
+    {
+      "transition_id": "TR-08",
+      "from_state": "PUBLISHED",
+      "to_state": "STALE",
+      "allowed_roles": ["system", "administrator"],
+      "description": "Source English text drift marks published translation stale",
+      "required_fields": ["source_hash"],
+      "invariants": ["source_hash_mismatch"]
+    },
+    {
+      "transition_id": "TR-09",
+      "from_state": "STALE",
+      "to_state": "DRAFT",
+      "allowed_roles": ["translator", "administrator"],
+      "description": "Translator updates translation against drifted source text",
+      "required_fields": ["translated_text", "source_hash"],
+      "invariants": ["source_hash_must_match_current_catalog"]
+    },
+    {
+      "transition_id": "TR-10",
+      "from_state": "EXISTING_TRANSLATION",
+      "to_state": "APPROVED",
+      "allowed_roles": ["reviewer", "administrator"],
+      "description": "Reviewer verifies and approves legacy mobile repo translation",
+      "required_fields": ["reviewer_identity", "approval_timestamp"],
+      "invariants": ["reviewer_must_be_human"]
+    },
+    {
+      "transition_id": "TR-11",
+      "from_state": "NEEDS_REVIEW",
+      "to_state": "APPROVED",
+      "allowed_roles": ["reviewer", "administrator"],
+      "description": "Reviewer verifies drifted legacy translation and confirms adequacy",
+      "required_fields": ["reviewer_identity", "approval_timestamp"],
+      "invariants": ["reviewer_must_be_human"]
+    }
+  ]
+}

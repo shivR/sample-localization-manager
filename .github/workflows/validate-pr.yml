@@ -1,0 +1,67 @@
+name: Validate Localization Store & Releases
+
+on:
+  pull_request:
+    branches: [ main ]
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validation & Integrity Gating
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: '**/requirements.txt'
+
+      - name: Install Python Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Python Unit Tests
+        run: |
+          python3 -m unittest discover -s tests
+
+      - name: Verify Master Catalog Integrity & Source Hashes
+        run: |
+          python3 scripts/translation/check_source_hashes.py
+
+      - name: Validate Translation Store Schemas & Governance Rules
+        run: |
+          python3 scripts/translation/validate_bundles.py
+
+      - name: Validate Translation Exchange Packages
+        run: |
+          python3 -c "
+          import json, jsonschema, glob
+          from pathlib import Path
+
+          schema_file = Path('schemas/translation-exchange.schema.json')
+          if schema_file.exists():
+              with open(schema_file, 'r', encoding='utf-8') as f:
+                  schema = json.load(f)
+
+              for pkg_file in glob.glob('translation-store/exchange/packages/*.json'):
+                  with open(pkg_file, 'r', encoding='utf-8') as f:
+                      instance = json.load(f)
+                  jsonschema.validate(instance=instance, schema=schema)
+                  print(f'[PASS] {pkg_file} validated successfully.')
+          "
+
+      - name: Inspect Active Release Status
+        run: |
+          python3 scripts/publish/inspect_releases.py status

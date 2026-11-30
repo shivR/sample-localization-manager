@@ -1,0 +1,149 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ethos.pcg.com/schemas/translation-exchange.schema.json",
+  "title": "EthOS Translation Exchange Schema",
+  "description": "Defines batch import and export data contracts for human translation assignments, linguistic reviews, and offline CAT tool interchange",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "exchange_type",
+    "locale",
+    "batch_id",
+    "generated_at",
+    "total_records",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": ["1.0.0"]
+    },
+    "exchange_type": {
+      "type": "string",
+      "enum": ["export", "import"]
+    },
+    "locale": {
+      "type": "string",
+      "pattern": "^[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?$"
+    },
+    "batch_id": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "total_records": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "module_filter": { "type": ["string", "null"] },
+        "status_filter": { "type": ["string", "null"] },
+        "exporter_id": { "type": ["string", "null"] },
+        "importer_id": { "type": ["string", "null"] },
+        "assignment_id": { "type": ["string", "null"] }
+      },
+      "additionalProperties": true
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/ExchangeRecord"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "ExchangeRecord": {
+      "type": "object",
+      "required": [
+        "semantic_key",
+        "locale",
+        "source_text",
+        "source_hash",
+        "status"
+      ],
+      "properties": {
+        "semantic_key": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+(\\.[a-z0-9_]+)+$"
+        },
+        "locale": {
+          "type": "string",
+          "pattern": "^[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?$"
+        },
+        "source_text": {
+          "type": "string"
+        },
+        "translated_text": {
+          "type": ["string", "null"]
+        },
+        "source_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{64}$"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "NOT_TRANSLATED",
+            "DRAFT",
+            "IN_REVIEW",
+            "APPROVED",
+            "PUBLISHED",
+            "REJECTED",
+            "STALE",
+            "EXISTING_TRANSLATION",
+            "NEEDS_REVIEW"
+          ]
+        },
+        "module": {
+          "type": ["string", "null"]
+        },
+        "screen_context": {
+          "type": ["string", "null"]
+        },
+        "placeholders": {
+          "type": "array",
+          "items": { "type": "object" }
+        },
+        "glossary_terms": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "source_references": {
+          "type": "object"
+        },
+        "translator": {
+          "type": ["object", "null"],
+          "properties": {
+            "id": { "type": ["string", "null"] },
+            "name": { "type": ["string", "null"] },
+            "notes": { "type": ["string", "null"] }
+          },
+          "additionalProperties": true
+        },
+        "reviewer": {
+          "type": ["object", "null"],
+          "properties": {
+            "id": { "type": ["string", "null"] },
+            "name": { "type": ["string", "null"] },
+            "comments": { "type": ["string", "null"] },
+            "rejection_reason": { "type": ["string", "null"] }
+          },
+          "additionalProperties": true
+        },
+        "revision": {
+          "type": ["integer", "null"]
+        },
+        "updated_at": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

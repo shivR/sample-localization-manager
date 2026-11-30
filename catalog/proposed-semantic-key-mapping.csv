@@ -1,0 +1,620 @@
+semantic_key,match_confidence,review_required,module,default_text,match_type,ios_keys,android_keys,ios_occurrences,android_occurrences,review_reasons
+chat.btn.addentry,HIGH,NO,Chat,Add Entry,EXACT_TEXT_MATCH,Add Entry,addEntry,2,2,
+tasks.lbl.tag_exits,HIGH,NO,Tasks,Add tags by selecting options below. Use # in the description to create your own tags.,EXACT_TEXT_MATCH,"Add tags by selecting options below. Use # in the description to create your own tags. 
+",tag_exits,2,2,
+navigation.btn.alreadyhavecodestr,MEDIUM,YES,Navigation,Already have a code? Click here,EXACT_TEXT_MATCH,IHC-9q-uIl.normalTitle,AlreadyHaveCodeStr,1,2,module_classification_asymmetry
+navigation.alert_msg.exitapp,MEDIUM,YES,Navigation,Are you sure you want to logout of EthOS?,EXACT_TEXT_MATCH,Are you sure you want to logout of EthOS?,exitApp; logoutConfirmationStr,3,3,multiple_screen_duplication
+chat.lbl.audio,MEDIUM,YES,Chat,Audio,EXACT_TEXT_MATCH,Audio,Audio,7,4,generic_word_multiple_occurrences
+authentication.lbl.termsagreement,MEDIUM,YES,Authentication,"By signing in you agree the terms, conditions & privacy policy of Ethos App",EXACT_TEXT_MATCH,2lK-vc-ngO.text; f6c-XO-Ywp.text,termsAgreement,3,3,multiple_screen_duplication
+profile.alert_act.camera,MEDIUM,YES,Profile,Camera,EXACT_TEXT_MATCH,Camera,camera,4,3,generic_word_multiple_occurrences
+chat.btn.cancel,MEDIUM,YES,Chat,Cancel,EXACT_TEXT_MATCH,Cancel; PK2-ft-IRz.normalTitle; tGP-n3-hmL.normalTitle,Cancel,12,5,generic_word_multiple_occurrences
+profile.btn.changecontactinfo,MEDIUM,YES,Profile,Change Contact Information,EXACT_TEXT_MATCH,Change Contact Information; fol-WU-Kuq.normalTitle,changeContactInfo,3,5,multiple_screen_duplication
+profile.btn.changepassword,MEDIUM,YES,Profile,Change Password,EXACT_TEXT_MATCH,4Co-7S-kGk.normalTitle; Change Password,changePassword,5,5,multiple_screen_duplication
+profile.btn.change_profile_photo,MEDIUM,YES,Profile,Change Profile Photo,EXACT_TEXT_MATCH,Change Profile Photo; d0v-xC-j63.normalTitle,change_profile_photo,3,3,multiple_screen_duplication
+navigation.btn.clearall,HIGH,NO,Navigation,Clear All,EXACT_TEXT_MATCH,Clear All,clearAll,2,2,
+tasks.btn.completed,MEDIUM,YES,Tasks,Completed,EXACT_TEXT_MATCH,Completed,completed,3,2,multiple_screen_duplication
+profile.hint.confirmpassword,MEDIUM,YES,Profile,Confirm New Password,EXACT_TEXT_MATCH,1uT-FL-3QI.placeholder; Confirm New Password; SFk-4l-Z1j.placeholder,confirmPassword,4,4,multiple_screen_duplication
+core.lbl.techsupport,MEDIUM,YES,Core,Contact Tech Support,EXACT_TEXT_MATCH,Contact Tech Support,TechSupport,4,4,multiple_screen_duplication
+navigation.hint.country,MEDIUM,YES,Navigation,Country,EXACT_TEXT_MATCH,AMu-2i-Cf6.placeholder; Country,country,5,2,multiple_screen_duplication
+profile.hint.currentpassword,MEDIUM,YES,Profile,Current Password,EXACT_TEXT_MATCH,1N4-Dh-Jsl.placeholder; Current Password,currentPassword,3,3,multiple_screen_duplication
+chat.lbl.description,MEDIUM,YES,Chat,Description,EXACT_TEXT_MATCH,Description,Description,1,4,multiple_screen_duplication
+chat.alert_act.desktopscreenrecording,HIGH,NO,Chat,Desktop Screen Recording,EXACT_TEXT_MATCH,Desktop Screen Recording,desktopScreenRecording,2,2,
+projectmanagement.btn.details,MEDIUM,YES,ProjectManagement,Details,EXACT_TEXT_MATCH,5JR-b2-LpM.title; Details,details,5,8,generic_word_multiple_occurrences
+mediacapture.lbl.done,MEDIUM,YES,MediaCapture,Done,EXACT_TEXT_MATCH,Done,Done,4,4,generic_word_multiple_occurrences
+chat.btn.enter_chat,MEDIUM,YES,Chat,ENTER CHAT,EXACT_TEXT_MATCH,enterChat,enter_chat,3,2,multiple_screen_duplication
+navigation.hint.email,MEDIUM,YES,Navigation,Email,EXACT_TEXT_MATCH,PtS-IA-KZr.placeholder; gV7-7T-VNC.placeholder; n1G-Xg-wSB.placeholder,Email; login_prompt_email,3,4,module_classification_asymmetry
+navigation.hint.email_address,MEDIUM,YES,Navigation,Email Address,EXACT_TEXT_MATCH,O12-Q4-zAm.placeholder,email_address,1,2,module_classification_asymmetry
+chat.alert_act.email_link,MEDIUM,YES,Chat,Email Link,EXACT_TEXT_MATCH,Email Link,,2,2,module_classification_asymmetry
+navigation.hint.enterpasswordresetcode,MEDIUM,YES,Navigation,Enter Code,EXACT_TEXT_MATCH,Enter Code; GfP-Se-3z9.placeholder,EnterPasswordResetCode,3,4,multiple_screen_duplication
+projectmanagement.alert_title.error_invalid_email,MEDIUM,YES,ProjectManagement,Enter a valid email,EXACT_TEXT_MATCH,Enter a valid email,error_invalid_email; invalidEmailAddress,6,6,multiple_screen_duplication
+projectmanagement.alert_title.enteremailaddress,MEDIUM,YES,ProjectManagement,Enter an email,EXACT_TEXT_MATCH,Enter an email,enterEmailAddress; enter_email; enteremail; error_email_required,6,10,multiple_screen_duplication
+surveys.hint.enter_another_option,HIGH,NO,Surveys,Enter another option,EXACT_TEXT_MATCH,Enter another option,,1,1,
+navigation.lbl.enterpasswordresetcodetext,MEDIUM,YES,Navigation,Enter the code you received via email above to change your password. You can request a new code to your email after 1 minute.,EXACT_TEXT_MATCH,D3e-2X-HyM.text,EnterPasswordResetCodeText,1,2,module_classification_asymmetry
+tasks.lbl.enter_your_description,MEDIUM,YES,Tasks,Enter your description,EXACT_TEXT_MATCH,Enter your description,enter_your_description,3,2,multiple_screen_duplication
+authentication.alert_msg.error_password_required,HIGH,NO,Authentication,Enter your password,EXACT_TEXT_MATCH,Enter your password,error_password_required,2,2,
+navigation.menu.entries,MEDIUM,YES,Navigation,Entries,EXACT_TEXT_MATCH,Entries; popup_entries,Entries; entries,4,4,multiple_screen_duplication
+chat.lbl.entrydetails,HIGH,NO,Chat,Entry Details,EXACT_TEXT_MATCH,Entry Details,entryDetails,2,2,
+authentication.error.errorstr,MEDIUM,YES,Authentication,Error,EXACT_TEXT_MATCH,Error,errorStr,37,3,multiple_screen_duplication
+core.title.ethosupdatetitle,HIGH,NO,Core,EthOS App Update,EXACT_TEXT_MATCH,EthOS App Update,ethosUpdateTitle,2,2,
+core.lbl.ethosupdateinfo,MEDIUM,YES,Core,EthOS has a required update. Please click Update Now below.,EXACT_TEXT_MATCH,EthOS has a required update. Please click Update Now below.,ethosUpdateInfo,3,2,multiple_screen_duplication
+navigation.lbl.ethnographicobservationsystem,MEDIUM,YES,Navigation,Ethnographic Observation System,EXACT_TEXT_MATCH,NbV-jx-TKW.text,ethnographicObservationSystem,1,4,multiple_screen_duplication
+profile.hint.firstname,MEDIUM,YES,Profile,First Name,EXACT_TEXT_MATCH,First Name; Ww6-VD-mWD.placeholder,firstName,3,2,multiple_screen_duplication
+profile.lbl.resetpasswordtext,MEDIUM,YES,Profile,For security passwords must contain at least 8 characters and include at least one number or special character.,EXACT_TEXT_MATCH,For security passwords must contain at least 8 characters and include at least one number or special character.; L9p-ea-VGS.text; Mgb-Ig-1gS.text,ResetPasswordText; securityPasswordWarning,4,5,multiple_screen_duplication
+authentication.lbl.forgotpassword,MEDIUM,YES,Authentication,Forgot Password,EXACT_TEXT_MATCH,Forgot Password; WP6-yj-snc.text,ForgotPassword,3,7,multiple_screen_duplication
+navigation.hint.full_name,MEDIUM,YES,Navigation,Full Name,EXACT_TEXT_MATCH,S8B-iT-GkP.placeholder,full_name,1,2,module_classification_asymmetry
+navigation.lbl.get_rewarded_str,MEDIUM,YES,Navigation,Get Rewarded for Participating in More Ethos Studies!,EXACT_TEXT_MATCH,joinstudies_header; r7V-7o-uZl.text,get_rewarded_str,3,2,multiple_screen_duplication
+chat.lbl.groupchat,MEDIUM,YES,Chat,Group Chat,EXACT_TEXT_MATCH,Group Chat; groupChat,groupChat; group_chat,6,12,multiple_screen_duplication
+navigation.lbl.happy,MEDIUM,YES,Navigation,Happy,EXACT_TEXT_MATCH,xPA-6J-mUi.text,,1,1,module_classification_asymmetry
+chat.alert_act.heatmap,HIGH,NO,Chat,Heat Map,EXACT_TEXT_MATCH,Heat Map,heatMap,2,2,
+help.lbl.helptopics,MEDIUM,YES,Help,Help Center,EXACT_TEXT_MATCH,Help Center,HelpTopics,4,4,multiple_screen_duplication
+profile.lbl.strhi,MEDIUM,YES,Profile,Hi,EXACT_TEXT_MATCH,Hi,strHi,3,4,multiple_screen_duplication
+navigation.tab.title_home,MEDIUM,YES,Navigation,Home,EXACT_TEXT_MATCH,Home,title_home,3,2,multiple_screen_duplication
+help.lbl.howtoguide,MEDIUM,YES,Help,How To Guide,EXACT_TEXT_MATCH,How To Guide,howToGuide,4,6,multiple_screen_duplication
+tasks.lbl.instructions,MEDIUM,YES,Tasks,Instructions:,EXACT_TEXT_MATCH,ELw-id-6Ez.text,,1,1,module_classification_asymmetry
+authentication.alert_msg.invalidemailpassworderrorstr,MEDIUM,YES,Authentication,Invalid Email or Password,EXACT_TEXT_MATCH,Invalid Email or Password,invalidEmailPasswordErrorStr,2,7,multiple_screen_duplication
+core.lbl.join_more_studies,MEDIUM,YES,Core,Join More Studies,EXACT_TEXT_MATCH,Join More Studies,join_more_studies,4,4,multiple_screen_duplication
+navigation.menu.language,HIGH,NO,Navigation,Languages,EXACT_TEXT_MATCH,Languages,LANGUAGE,1,2,
+profile.hint.lastname,MEDIUM,YES,Profile,Last Name,EXACT_TEXT_MATCH,Last Name; Q9p-Hv-IK9.placeholder,lastName,3,2,multiple_screen_duplication
+core.lbl.action_login_in,MEDIUM,YES,Core,Login,EXACT_TEXT_MATCH,Login,action_login_in; title_activity_login,2,4,multiple_screen_duplication
+navigation.lbl.logout,MEDIUM,YES,Navigation,Logout,EXACT_TEXT_MATCH,Logout,Logout,4,6,multiple_screen_duplication
+surveys.lbl.matrix_question,HIGH,NO,Surveys,Matrix Question,EXACT_TEXT_MATCH,Matrix Question,,2,1,
+chat.lbl.moderator,MEDIUM,YES,Chat,Moderator,EXACT_TEXT_MATCH,Moderator; Moderator 1 on 1,Moderator,10,11,multiple_screen_duplication
+navigation.tab.mytasks,MEDIUM,YES,Navigation,My Tasks,EXACT_TEXT_MATCH,My Tasks,myTasks,3,3,multiple_screen_duplication
+chat.alert_act.needhelp,MEDIUM,YES,Chat,Need Help?,EXACT_TEXT_MATCH,Need Help?,NeedHelp,3,2,multiple_screen_duplication
+chat.hint.newcomment,MEDIUM,YES,Chat,New Comment,EXACT_TEXT_MATCH,New Comment,newComment,5,4,multiple_screen_duplication
+navigation.btn.newentry,HIGH,NO,Navigation,New Entry,EXACT_TEXT_MATCH,New Entry; aqe-Bh-fd7.normalTitle,newEntry,2,1,
+authentication.hint.newpassword,MEDIUM,YES,Authentication,New Password,EXACT_TEXT_MATCH,New Password; UVj-17-Twb.placeholder; dCm-uG-oUK.placeholder,newPassword,6,6,multiple_screen_duplication
+chat.lbl.next,MEDIUM,YES,Chat,Next,EXACT_TEXT_MATCH,Next,,1,3,generic_word_multiple_occurrences
+tasks.lbl.notimelimitstr,MEDIUM,YES,Tasks,No Time Limit,EXACT_TEXT_MATCH,No Time Limit,noTimeLimitStr,5,27,multiple_screen_duplication
+navigation.lbl.noprojectsavailable,MEDIUM,YES,Navigation,No projects available,EXACT_TEXT_MATCH,fOk-uK-F0j.text,noProjectsAvailable,1,2,module_classification_asymmetry
+tasks.lbl.note,HIGH,NO,Tasks,Note,EXACT_TEXT_MATCH,Note,Note,2,2,
+navigation.title.title_notifications,MEDIUM,YES,Navigation,Notifications,EXACT_TEXT_MATCH,Notifications,title_notifications,4,7,multiple_screen_duplication
+chat.alert_act.openendedtext,MEDIUM,YES,Chat,Open Ended Text,EXACT_TEXT_MATCH,Open Ended Text,OpenEndedText,3,2,multiple_screen_duplication
+core.lbl.participanttechsupportinquiry,MEDIUM,YES,Core,Participant Tech Support Inquiry,EXACT_TEXT_MATCH,Participant Tech Support Inquiry,participantTechSupportInquiry,3,2,multiple_screen_duplication
+tasks.lbl.participant,MEDIUM,YES,Tasks,Participant:,EXACT_TEXT_MATCH,59p-6N-7mp.text,,1,1,module_classification_asymmetry
+authentication.hint.login_prompt_password,MEDIUM,YES,Authentication,Password,EXACT_TEXT_MATCH,YWI-4f-sD1.placeholder,login_prompt_password; password,1,3,multiple_screen_duplication
+profile.alert_msg.passwordchanged,MEDIUM,YES,Profile,Password changed successfully.,EXACT_TEXT_MATCH,Password changed successfully.,passwordChanged,3,2,multiple_screen_duplication
+mediacapture.lbl.photo,MEDIUM,YES,MediaCapture,Photo,EXACT_TEXT_MATCH,Photo,Photo,3,2,generic_word_multiple_occurrences
+profile.alert_act.photolibrary,MEDIUM,YES,Profile,Photo Library,EXACT_TEXT_MATCH,Photo Library,photoLibrary,4,3,multiple_screen_duplication
+chat.alert_act.picture,MEDIUM,YES,Chat,Picture,EXACT_TEXT_MATCH,Picture,picture,7,2,multiple_screen_duplication
+mediacapture.btn.playbtn,MEDIUM,YES,MediaCapture,Play,EXACT_TEXT_MATCH,C3G-Vx-8Ks.normalTitle; Play,playBtn; playStr,5,7,multiple_screen_duplication
+screenrecording.lbl.pleaseremember,MEDIUM,YES,ScreenRecording,Please Remember,EXACT_TEXT_MATCH,pleaseRemember,pleaseRemember,3,2,multiple_screen_duplication
+profile.error.invalidcurrentpasswordstr,MEDIUM,YES,Profile,"Please check your current password, as the password you entered does not match our records.",EXACT_TEXT_MATCH,"Please check your current password, as the password you entered does not match our records.",invalidCurrentPasswordStr,4,2,multiple_screen_duplication
+navigation.lbl.explainissuestr,MEDIUM,YES,Navigation,Please explain the issue you are having below and use as much detail as possible:,EXACT_TEXT_MATCH,Please explain the issue you are having below and use as much detail as possible:,explainIssueStr,3,2,multiple_screen_duplication
+navigation.lbl.answerexplanation,MEDIUM,YES,Navigation,Please explain why you selected this answer.,EXACT_TEXT_MATCH,Please explain why you selected this answer.; RGj-Qt-PB7.text,answerExplanation,4,3,multiple_screen_duplication
+core.error.moveslidertoselect,MEDIUM,YES,Core,Please move the slider to select an answer.,EXACT_TEXT_MATCH,Please move the slider to select an answer.,moveSliderToSelect,3,3,multiple_screen_duplication
+core.error.provideanswertocomplete,MEDIUM,YES,Core,Please provide an answer in the text box to complete this task.,EXACT_TEXT_MATCH,Please provide an answer in the text box to complete this task.,provideAnswerToComplete,4,5,multiple_screen_duplication
+navigation.lbl.selectanswer,MEDIUM,YES,Navigation,Please select one answer.,EXACT_TEXT_MATCH,Please select one answer.; YUb-nS-FaO.text,selectAnswer,5,2,multiple_screen_duplication
+core.lbl.profile,MEDIUM,YES,Core,Profile,EXACT_TEXT_MATCH,Profile,Profile,4,10,multiple_screen_duplication
+navigation.lbl.projects,MEDIUM,YES,Navigation,Projects,EXACT_TEXT_MATCH,AHC-DY-xrk.text; Projects,Projects,6,13,multiple_screen_duplication
+mediacapture.btn.record,MEDIUM,YES,MediaCapture,Record,EXACT_TEXT_MATCH,Record; VOz-Hu-Xni.normalTitle,Record; recordBtn,4,4,multiple_screen_duplication
+authentication.btn.resend_code,MEDIUM,YES,Authentication,Resend Code,EXACT_TEXT_MATCH,QhE-Kv-ffb.normalTitle; Resend Code,resend_code,3,3,multiple_screen_duplication
+chat.alert_act.screenrecording,MEDIUM,YES,Chat,Screen Recording,EXACT_TEXT_MATCH,screenRecording,screenRecording,6,10,multiple_screen_duplication
+chat.btn.next_step,MEDIUM,YES,Chat,Send,EXACT_TEXT_MATCH,Send; send; yWN-oh-A3I.normalTitle,next_step; send,6,9,generic_word_multiple_occurrences
+navigation.btn.sendinstructionsstr,MEDIUM,YES,Navigation,Send Instructions,EXACT_TEXT_MATCH,eE8-4R-NQJ.normalTitle,SendInstructionsStr,1,2,module_classification_asymmetry
+mediacapture.alert_act.action_settings,MEDIUM,YES,MediaCapture,Settings,EXACT_TEXT_MATCH,Settings,action_settings,3,5,multiple_screen_duplication
+navigation.btn.action_sign_in,MEDIUM,YES,Navigation,Sign In,EXACT_TEXT_MATCH,pyr-ZL-1A3.normalTitle,action_sign_in,1,2,module_classification_asymmetry
+navigation.btn.sign_up,MEDIUM,YES,Navigation,Sign Up,EXACT_TEXT_MATCH,SignUp; pYi-zw-FYz.normalTitle,sign_up,3,2,multiple_screen_duplication
+chat.error.something_went_wrong_please,MEDIUM,YES,Chat,Something went wrong. Please try again later.,EXACT_TEXT_MATCH,Something went wrong. Please try again later.,intercom_something_went_wrong_try_again,19,12,multiple_screen_duplication
+chat.lbl.start_survey,HIGH,NO,Chat,Start Survey,EXACT_TEXT_MATCH,Start Survey,,1,1,
+mediacapture.btn.stop,MEDIUM,YES,MediaCapture,Stop,EXACT_TEXT_MATCH,Stop,stop; stopRecordBtn,6,5,multiple_screen_duplication
+chat.lbl.stopscreenrecording,MEDIUM,YES,Chat,Stop Screen Recording,EXACT_TEXT_MATCH,stopScreenRecording,StopScreenRecording,2,3,multiple_screen_duplication
+mediacapture.btn.submit,MEDIUM,YES,MediaCapture,Submit,EXACT_TEXT_MATCH,Lwl-P9-dQF.normalTitle; Na2-1Q-BmX.normalTitle; RKO-Vs-nc6.normalTitle; Submit; cZ4-yh-62V.normalTitle; eqz-Bu-kKD.normalTitle,submit,10,10,generic_word_multiple_occurrences
+tasks.lbl.submitted,MEDIUM,YES,Tasks,Submitted:,EXACT_TEXT_MATCH,sCb-PE-Zfr.text,,1,1,module_classification_asymmetry
+core.lbl.survey,MEDIUM,YES,Core,Survey,EXACT_TEXT_MATCH,Survey,Survey,3,6,multiple_screen_duplication
+chat.lbl.survey_instructions,HIGH,NO,Chat,Survey Instructions,EXACT_TEXT_MATCH,SurveyInstructionsTitle,survey_instructions,2,2,
+chat.alert_act.capturevideo,MEDIUM,YES,Chat,Take Video,EXACT_TEXT_MATCH,Take Video,captureVideo,5,2,multiple_screen_duplication
+chat.lbl.tap_to_view,MEDIUM,YES,Chat,Tap to view,EXACT_TEXT_MATCH,Tap to view; notificationTapToView,,7,2,multiple_screen_duplication
+chat.lbl.taskinstructions,MEDIUM,YES,Chat,Task Instructions,EXACT_TEXT_MATCH,Task Instructions,taskInstructions,3,2,multiple_screen_duplication
+tasks.lbl.task_title,MEDIUM,YES,Tasks,Task Title:,EXACT_TEXT_MATCH,oOh-iO-cdf.text,,1,1,module_classification_asymmetry
+navigation.btn.tasks,MEDIUM,YES,Navigation,Tasks,EXACT_TEXT_MATCH,6fx-df-C6K.title; Tasks; popup_tasks; vBW-O6-bij.text,Tasks; tasks,6,9,multiple_screen_duplication
+projectmanagement.lbl.tech_support,MEDIUM,YES,ProjectManagement,Tech Support,EXACT_TEXT_MATCH,Tech Support,,2,2,module_classification_asymmetry
+navigation.lbl.technicalinfointrostr,MEDIUM,YES,Navigation,The below technical information from your device will help our team diagnose your issue.,EXACT_TEXT_MATCH,The below technical information from your device will help our team diagnose your issue.,technicalInfoIntroStr,3,2,multiple_screen_duplication
+chat.alert_msg.group_chat_is_closed,HIGH,NO,Chat,"The group chat has ended, and no further replies will be accepted. We appreciate your feedback.",EXACT_TEXT_MATCH,groupInactiveMessage,group_chat_is_closed,2,2,
+core.error.checkinternetconnection,MEDIUM,YES,Core,The internet connection appears to be offline,EXACT_TEXT_MATCH,The internet connection appears to be offline,checkInternetConnection,16,2,multiple_screen_duplication
+chat.alert_title.projectpausedmessage,MEDIUM,YES,Chat,The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.,EXACT_TEXT_MATCH,The moderator has paused this project. You will not be able to submit entries or send messages until it has been reactivated.,projectPausedMessage,8,7,multiple_screen_duplication
+chat.acc.playvideoworkspacecontentdesc,MEDIUM,YES,Chat,This button will allow you to play the video file that was recorded by you or another person.,EXACT_TEXT_MATCH,,playVideoWorkspaceContentDesc,1,3,multiple_screen_duplication
+chat.acc.moderatorcontentdescription,MEDIUM,YES,Chat,This is the moderator's avatar that lets you know the message came from him or her,EXACT_TEXT_MATCH,,ModeratorContentDescription,4,2,multiple_screen_duplication
+chat.alert_title.strclosedprojectmsg,MEDIUM,YES,Chat,This project is CLOSED. We appreciate your participation and hope to work with you again soon.,EXACT_TEXT_MATCH,This project is CLOSED. We appreciate your participation and hope to work with you again soon.,strClosedProjectMsg,5,7,multiple_screen_duplication
+tasks.btn.to_do,MEDIUM,YES,Tasks,To Do,EXACT_TEXT_MATCH,ToDo,to_do,3,2,multiple_screen_duplication
+mediacapture.acc.stoprecordingcontentdesc,MEDIUM,YES,MediaCapture,To stop your audio recording use this button,EXACT_TEXT_MATCH,,stopRecordingContentDesc,2,1,module_classification_asymmetry
+navigation.alert_msg.uploadinprogressstr,MEDIUM,YES,Navigation,UPLOAD IN PROGRESS,EXACT_TEXT_MATCH,UPLOAD IN PROGRESS,uploadInProgressStr,3,3,multiple_screen_duplication
+core.alert_act.updatenow,HIGH,NO,Core,Update Now,EXACT_TEXT_MATCH,Update Now,updateNow,2,2,
+tasks.lbl.no_tags,MEDIUM,YES,Tasks,Use # in the description to create your own tags.,EXACT_TEXT_MATCH,Use # in the description to create your own tags.,no_tags,3,2,multiple_screen_duplication
+chat.acc.addentrycontentdesc,MEDIUM,YES,Chat,Use this button to add another entry,EXACT_TEXT_MATCH,,addEntryContentDesc,2,2,module_classification_asymmetry
+surveys.acc.unselectedoptioncontentdesc,HIGH,NO,Surveys,Use this button to select this answer choice,EXACT_TEXT_MATCH,,unselectedOptionContentDesc,2,2,
+chat.acc.sendmessagecontentdesc,MEDIUM,YES,Chat,Use this button to send your message,EXACT_TEXT_MATCH,,sendMessageContentDesc,3,8,multiple_screen_duplication
+chat.alert_act.video,MEDIUM,YES,Chat,Video,EXACT_TEXT_MATCH,Video,Video; strVideo; title_activity_video_player,7,9,generic_word_multiple_occurrences
+navigation.lbl.viewentries,MEDIUM,YES,Navigation,View Entries,EXACT_TEXT_MATCH,sWo-ex-Lpe.text,ViewEntries; viewEntries,1,5,module_classification_asymmetry
+navigation.btn.viewentry,MEDIUM,YES,Navigation,View Entry,EXACT_TEXT_MATCH,Fyl-gD-okM.normalTitle; MJJ-hV-Xuu.normalTitle; View Entry; apc-i7-X79.normalTitle; b7o-O6-Pgb.normalTitle; bDw-Ml-nrE.normalTitle; hcs-n1-T6P.normalTitle,viewEntry,7,2,multiple_screen_duplication
+authentication.error.technicalissue,MEDIUM,YES,Authentication,"We are experiencing a technical issue, please try logging in again in a moment. If the problem persists please contact technical support.",EXACT_TEXT_MATCH,"We are experiencing a technical issue, please try logging in again in a moment. If the problem persists please contact technical support.",technicalIssue,3,2,multiple_screen_duplication
+authentication.alert_msg.couldnotlocateemail,MEDIUM,YES,Authentication,We could not locate the email address you entered. Please make sure you typed it correctly and are using the email address you registered with.,EXACT_TEXT_MATCH,We could not locate the email address you entered. Please make sure you typed it correctly and are using the email address you registered with.,couldNotLocateEmail,3,3,multiple_screen_duplication
+surveys.lbl.ratingexplanation,HIGH,NO,Surveys,Why did you give that rating?,EXACT_TEXT_MATCH,Why did you give that rating?,ratingExplanation,2,2,
+tasks.lbl.workspace_entries,HIGH,NO,Tasks,Workspace Entries,EXACT_TEXT_MATCH,Workspace Entries,workspace_entries,2,2,
+navigation.btn.workspaces,MEDIUM,YES,Navigation,Workspaces,EXACT_TEXT_MATCH,Workspaces; cJv-B0-vcw.title; popup_workspaces,,4,2,multiple_screen_duplication
+localizationresources.lbl.writecomment,HIGH,NO,LocalizationResources,Write comment..,EXACT_TEXT_MATCH,Write comment..,writeComment,1,1,
+surveys.acc.selectedoptioncontentdesc,HIGH,NO,Surveys,You have this option selected,EXACT_TEXT_MATCH,,selectedOptionContentDesc,2,2,
+tasks.alert_msg.sequentialtaskmsg,MEDIUM,YES,Tasks,You must complete the previous task before starting this task,EXACT_TEXT_MATCH,You must complete the previous task before starting this task,sequentialTaskMsg,5,2,multiple_screen_duplication
+core.error.moveslidertoanswer,MEDIUM,YES,Core,You must move the slider to continue.,EXACT_TEXT_MATCH,You must move the slider to continue.,moveSliderToAnswer,3,3,multiple_screen_duplication
+core.error.selecttocontinue,MEDIUM,YES,Core,You must select an option to continue.,EXACT_TEXT_MATCH,You must select an option to continue.,selectToContinue,4,3,multiple_screen_duplication
+tasks.lbl.no_completed_tasks,HIGH,NO,Tasks,"You still have tasks to do. They are on the to do page for you to work on. When you complete them, they will go to the completed page.",EXACT_TEXT_MATCH,TODOTasksPendingMessage,no_completed_tasks,2,2,
+authentication.alert_msg.passwordupdated,HIGH,NO,Authentication,Your Password is updated successfully,EXACT_TEXT_MATCH,Your Password is updated successfully,passwordUpdated,2,2,
+chat.lbl.info_heat_map,HIGH,YES,Chat,"You must complete this Heat Map task on a laptop or desktop computer. Please go to %1$s on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",NEAR_MATCH_PLACEHOLDER,"DesktopRecordingAlertMesssage; You must complete this Heat Map task on a laptop or desktop computer. Please go to \(Constants.EthOSAPI.kDesktopLoginUrl) on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",info_heat_map,2,3,placeholder_syntax_variation
+localizationresources.lbl.info_desktop_screen_recording,HIGH,YES,LocalizationResources,"You must complete this screen recording task on a laptop or desktop computer. Please go to %1$s on your laptop or desktop computer and log in with the username and password you received via email at the start of this project (this email also includes a link to the desktop portion of the project). If you changed the default password, you will use the new one you created.",NEAR_MATCH_PLACEHOLDER,DesktopRecordingAlertMesssage,info_desktop_screen_recording,2,3,placeholder_syntax_variation
+localizationresources.lbl.entry_completed,HIGH,YES,LocalizationResources,%1$d of %2$d completed,NEAR_MATCH_PLACEHOLDER,NumberOfCompletedTaskMessage,entry_completed,2,2,placeholder_syntax_variation
+localizationresources.txt.popmenudict_constants_keyname_kmenutitle,LOW,YES,LocalizationResources,\((popMenuDict[Constants.KeyName.kMenuTitle] as? String)!),IOS_ONLY,\((popMenuDict[Constants.KeyName.kMenuTitle] as? String)!),,1,0,uncertain_audit_classification
+localizationresources.txt.and_is_registered_through,HIGH,NO,LocalizationResources,and is registered through,IOS_ONLY,and is registered through,,3,0,
+localizationresources.txt.upload_logs,HIGH,NO,LocalizationResources,Upload Logs,IOS_ONLY,Upload Logs,,1,0,
+localizationresources.txt.add_text,HIGH,NO,LocalizationResources,Add Text,IOS_ONLY,Add Text,,2,0,
+localizationresources.txt.a_new_password_reset,HIGH,NO,LocalizationResources,A new password reset code has been sent to your registered e-mail id,IOS_ONLY,A new password reset code has been sent to your registered e-mail id,,2,0,
+localizationresources.txt.a_password_reset_code,HIGH,NO,LocalizationResources,A password reset code has been sent to your registered email id,IOS_ONLY,A password reset code has been sent to your registered email id,,2,0,
+localizationresources.txt.album_is_empty,HIGH,NO,LocalizationResources,Album is empty,IOS_ONLY,Album is empty,,2,0,
+localizationresources.txt.allow_ethos_to_access,HIGH,NO,LocalizationResources,Allow EthOS to access your photo library,IOS_ONLY,Allow EthOS to access your photo library,,2,0,
+localizationresources.txt.allow_ethos_to_use,HIGH,NO,LocalizationResources,Allow EthOS to use your camera,IOS_ONLY,Allow EthOS to use your camera,,2,0,
+localizationresources.txt.allow_access_to_camera,HIGH,NO,LocalizationResources,Allow access to camera,IOS_ONLY,Allow access to camera,,2,0,
+localizationresources.txt.allow_access_to_photo,HIGH,NO,LocalizationResources,Allow access to photo library,IOS_ONLY,Allow access to photo library,,2,0,
+localizationresources.txt.audio_preview,HIGH,NO,LocalizationResources,AUDIO PREVIEW,IOS_ONLY,AUDIO PREVIEW,,2,0,
+localizationresources.txt.autocorrection_off,HIGH,NO,LocalizationResources,AUTOCORRECTION OFF,IOS_ONLY,AUTOCORRECTION OFF,,2,0,
+localizationresources.txt.autocorrection_on,HIGH,NO,LocalizationResources,AUTOCORRECTION ON,IOS_ONLY,AUTOCORRECTION ON,,2,0,
+localizationresources.txt.camera_inaccessable,HIGH,NO,LocalizationResources,Camera inaccessable,IOS_ONLY,Camera inaccessable,,7,0,
+localizationresources.txt.can_not_post_audio,HIGH,NO,LocalizationResources,Can not post audio,IOS_ONLY,Can not post audio,,3,0,
+localizationresources.txt.change_information,HIGH,NO,LocalizationResources,Change Information,IOS_ONLY,Change Information,,3,0,
+localizationresources.txt.choose_from_gallery,HIGH,NO,LocalizationResources,Choose From Gallery,IOS_ONLY,Choose From Gallery,,5,0,
+localizationresources.txt.choose_photo,HIGH,NO,LocalizationResources,Choose photo,IOS_ONLY,Choose photo,,4,0,
+localizationresources.txt.choose_your_media,HIGH,NO,LocalizationResources,Choose your media,IOS_ONLY,Choose your media,,3,0,
+localizationresources.txt.compression_error,HIGH,NO,LocalizationResources,Compression Error,IOS_ONLY,Compression Error,,2,0,
+localizationresources.txt.continue,HIGH,NO,LocalizationResources,Continue,IOS_ONLY,Continue,,2,0,
+localizationresources.txt.cropping,HIGH,NO,LocalizationResources,Cropping,IOS_ONLY,Cropping,,2,0,
+localizationresources.txt.do_you_still_want,HIGH,NO,LocalizationResources,Do you still want to log out of EthOS?,IOS_ONLY,Do you still want to log out of EthOS?,,3,0,
+localizationresources.txt.due,HIGH,NO,LocalizationResources,Due:,IOS_ONLY,Due:,,3,0,
+localizationresources.txt.email_address,HIGH,NO,LocalizationResources,Email address,IOS_ONLY,Email address; Emailaddress,,4,0,
+localizationresources.txt.enter_a_code,HIGH,NO,LocalizationResources,Enter a code,IOS_ONLY,Enter a code,,2,0,
+localizationresources.txt.you_have_entered_the,HIGH,NO,LocalizationResources,You have entered the wrong code or the code you have entered has expired (all codes expire after 1 hour). Please check your email to verify you are using the correct code or request a new code.,IOS_ONLY,You have entered the wrong code or the code you have entered has expired (all codes expire after 1 hour). Please check your email to verify you are using the correct code or request a new code.,,2,0,
+localizationresources.txt.enter_your_comment,HIGH,NO,LocalizationResources,Enter your comment,IOS_ONLY,Enter your comment,,1,0,
+localizationresources.txt.ethos,HIGH,NO,LocalizationResources,Ethos,IOS_ONLY,Ethos,,4,0,
+localizationresources.txt.full_name,HIGH,NO,LocalizationResources,Full name,IOS_ONLY,Full name; Fullname,,4,0,
+localizationresources.txt.hi_i_ll_be,HIGH,NO,LocalizationResources,Hi! I'll be your moderator for this study. Feel free to reach out to me here if you have any questions. You can get started by clicking 'My Tasks'.,IOS_ONLY,Hi! I'll be your moderator for this study. Feel free to reach out to me here if you have any questions. You can get started by clicking 'My Tasks'.,,2,0,
+localizationresources.txt.if_you_leave_the,HIGH,NO,LocalizationResources,"If you leave the page while your media is being prepared, your entry will not be submitted. Would you like to exit?",IOS_ONLY,"If you leave the page while your media is being prepared, your entry will not be submitted. Would you like to exit?",,4,0,
+localizationresources.txt.invalid_password_please_enter,HIGH,NO,LocalizationResources,Invalid password. Please enter correct password.,IOS_ONLY,Invalid password. Please enter correct password.,,3,0,
+localizationresources.txt.is_using,HIGH,NO,LocalizationResources,is using,IOS_ONLY,is using,,3,0,
+localizationresources.txt.join_study_participant_information,HIGH,NO,LocalizationResources,Join Study Participant Information,IOS_ONLY,Join Study Participant Information,,2,0,
+localizationresources.txt.loading,HIGH,NO,LocalizationResources,Loading,IOS_ONLY,Loading,,23,0,
+localizationresources.txt.m,HIGH,NO,LocalizationResources,M,IOS_ONLY,M,,6,0,
+localizationresources.txt.new_live_chat_message,HIGH,NO,LocalizationResources,New live chat message from moderator,IOS_ONLY,New live chat message from moderator,,1,0,
+localizationresources.txt.new_message_from_moderator,HIGH,NO,LocalizationResources,New message from moderator,IOS_ONLY,New message from moderator,,1,0,
+localizationresources.txt.new_task_message_from,HIGH,NO,LocalizationResources,New task message from moderator,IOS_ONLY,New task message from moderator,,1,0,
+localizationresources.txt.new_workspace_group_chat,HIGH,NO,LocalizationResources,New workspace Group Chat Message,IOS_ONLY,New workspace Group Chat Message,,1,0,
+localizationresources.txt.new_workspace_message,HIGH,NO,LocalizationResources,New workspace message,IOS_ONLY,New workspace message,,1,0,
+localizationresources.txt.no,HIGH,NO,LocalizationResources,NO,IOS_ONLY,NO,,6,0,
+localizationresources.txt.no_entries_found,HIGH,NO,LocalizationResources,No Entries Found,IOS_ONLY,No Entries Found,,1,0,
+localizationresources.txt.no_image_available_to,HIGH,NO,LocalizationResources,No image available to preview,IOS_ONLY,No image available to preview,,2,0,
+localizationresources.txt.no_photos,HIGH,NO,LocalizationResources,No photos,IOS_ONLY,No photos,,2,0,
+localizationresources.txt.ok,HIGH,NO,LocalizationResources,OK,IOS_ONLY,OK,,14,0,
+localizationresources.txt.oops_something_went_wrong,HIGH,NO,LocalizationResources,Oops something went wrong!!please try again,IOS_ONLY,Oops something went wrong!!please try again,,6,0,
+localizationresources.txt.out_of,HIGH,NO,LocalizationResources,out of,IOS_ONLY,out of,,2,0,
+localizationresources.txt.photo_preview,HIGH,NO,LocalizationResources,PHOTO PREVIEW,IOS_ONLY,PHOTO PREVIEW,,2,0,
+localizationresources.txt.please_describe_and_explain,HIGH,NO,LocalizationResources,Please describe and explain your entry before adding any tags.,IOS_ONLY,Please describe and explain your entry before adding any tags.,,3,0,
+localizationresources.txt.please_enter_country_name,HIGH,NO,LocalizationResources,Please enter country name.,IOS_ONLY,Please enter country name.,,2,0,
+localizationresources.txt.please_enter_firstname,HIGH,NO,LocalizationResources,Please enter firstname.,IOS_ONLY,Please enter firstname.,,2,0,
+localizationresources.txt.please_enter_full_name,HIGH,NO,LocalizationResources,Please enter full name.,IOS_ONLY,Please enter full name.,,2,0,
+localizationresources.txt.please_enter_lastname,HIGH,NO,LocalizationResources,Please enter lastname.,IOS_ONLY,Please enter lastname.,,2,0,
+localizationresources.txt.quick_start,HIGH,NO,LocalizationResources,Quick Start,IOS_ONLY,Quick Start,,2,0,
+localizationresources.txt.range_survey,HIGH,NO,LocalizationResources,Range Survey,IOS_ONLY,Range Survey,,3,0,
+localizationresources.txt.rear_camera_doesn_t,HIGH,NO,LocalizationResources,Rear camera doesn't exist,IOS_ONLY,Rear camera doesn't exist,,4,0,
+localizationresources.txt.resend_code_in,HIGH,NO,LocalizationResources,Resend code in,IOS_ONLY,Resend code in,,2,0,
+localizationresources.txt.single_choice_question,HIGH,NO,LocalizationResources,Single Choice Question,IOS_ONLY,Single Choice Question,,3,0,
+localizationresources.txt.something_went_wrong,HIGH,NO,LocalizationResources,Something went wrong.,IOS_ONLY,Something went wrong.,,7,0,
+localizationresources.txt.take_picture,HIGH,NO,LocalizationResources,Take Picture,IOS_ONLY,Take Picture,,5,0,
+localizationresources.txt.text,HIGH,NO,LocalizationResources,Text,IOS_ONLY,Text,,4,0,
+localizationresources.txt.the_below_information_will,HIGH,NO,LocalizationResources,The below information will be stored to notify you for future studies.,IOS_ONLY,The below information will be stored to notify you for future studies.,,2,0,
+localizationresources.txt.the_following_task_has,HIGH,NO,LocalizationResources,The following task has been updated,IOS_ONLY,The following task has been updated,,1,0,
+localizationresources.txt.the_new_password_you,HIGH,NO,LocalizationResources,The new password you entered does not match in both fields above or you did not submit a password that is at least 8 characters and included at least one number or special character.,IOS_ONLY,The new password you entered does not match in both fields above or you did not submit a password that is at least 8 characters and included at least one number or special character.,,6,0,
+localizationresources.txt.this_project_is_closed,HIGH,NO,LocalizationResources,This project is CLOSED. We are no longer accepting any additional entries. We appreciate your participation and hope to work with you again soon.,IOS_ONLY,This project is CLOSED. We are no longer accepting any additional entries. We appreciate your participation and hope to work with you again soon.,,5,0,
+localizationresources.txt.to_pick_photo_from,HIGH,NO,LocalizationResources,To pick photo from library,IOS_ONLY,To pick photo from library,,2,0,
+localizationresources.txt.to_take_photo,HIGH,NO,LocalizationResources,To take photo,IOS_ONLY,To take photo,,2,0,
+localizationresources.txt.unable_to_compress_video,HIGH,NO,LocalizationResources,Unable to compress video. Please try again,IOS_ONLY,Unable to compress video. Please try again,,1,0,
+localizationresources.txt.unable_to_compress_video_2,HIGH,NO,LocalizationResources,Unable to compress video. Please try again.,IOS_ONLY,Unable to compress video. Please try again.,,9,0,
+localizationresources.txt.unnamed_album,HIGH,NO,LocalizationResources,Unnamed album,IOS_ONLY,Unnamed album,,3,0,
+localizationresources.txt.user_logged_out_successfully,HIGH,NO,LocalizationResources,User logged out successfully.,IOS_ONLY,User logged out successfully.,,4,0,
+localizationresources.txt.video_preview,HIGH,NO,LocalizationResources,VIDEO PREVIEW,IOS_ONLY,VIDEO PREVIEW,,2,0,
+localizationresources.txt.we_are_preparing_your,HIGH,NO,LocalizationResources,"We are preparing your media, please stay on this page until your upload finishes.",IOS_ONLY,"We are preparing your media, please stay on this page until your upload finishes.",,12,0,
+localizationresources.txt.we_had_an_issue,HIGH,NO,LocalizationResources,"We had an issue with your upload, please try again.",IOS_ONLY,"We had an issue with your upload, please try again.",,3,0,
+localizationresources.txt.with_ethos_below_are,HIGH,NO,LocalizationResources,with Ethos. Below are the associated projects:,IOS_ONLY,with Ethos. Below are the associated projects:,,1,0,
+localizationresources.txt.with_os_version,HIGH,NO,LocalizationResources,with OS version,IOS_ONLY,with OS version,,3,0,
+localizationresources.txt.yes,HIGH,NO,LocalizationResources,YES,IOS_ONLY,YES,,6,0,
+localizationresources.txt.you_currently_have_a,HIGH,NO,LocalizationResources,"You currently have a file uploading. We recommend you wait a few minutes before logging out, so your upload finishes.",IOS_ONLY,"You currently have a file uploading. We recommend you wait a few minutes before logging out, so your upload finishes.",,3,0,
+localizationresources.txt.you_have_a_new,HIGH,NO,LocalizationResources,You have a new task,IOS_ONLY,You have a new task,,1,0,
+localizationresources.txt.you_must_select_a,HIGH,NO,LocalizationResources,You must select a single choice answer to complete this task.,IOS_ONLY,You must select a single choice answer to complete this task.,,2,0,
+localizationresources.txt.you_ve_been_added,HIGH,NO,LocalizationResources,You've been added to a new project,IOS_ONLY,You've been added to a new project,,1,0,
+localizationresources.txt.you_ve_been_added_2,HIGH,NO,LocalizationResources,You've been added to a workspace,IOS_ONLY,You've been added to a workspace,,1,0,
+localizationresources.txt.your_device_could_not,HIGH,NO,LocalizationResources,Your device could not send e-mail.Please check e-mail configuration and try again.,IOS_ONLY,Your device could not send e-mail.Please check e-mail configuration and try again.,,6,0,
+localizationresources.txt.your_user_role_is,HIGH,NO,LocalizationResources,"Your user role is currently set to view only. To change your user role, please contact the project owner or moderator.",IOS_ONLY,"Your user role is currently set to view only. To change your user role, please contact the project owner or moderator.",,6,0,
+localizationresources.txt.loading_media,HIGH,NO,LocalizationResources,Loading media,IOS_ONLY,Loading media,,2,0,
+localizationresources.txt.downloading,HIGH,NO,LocalizationResources,Downloading,IOS_ONLY,Downloading,,2,0,
+localizationresources.txt.uploading,HIGH,NO,LocalizationResources,Uploading,IOS_ONLY,Uploading,,2,0,
+localizationresources.txt.recordingreadytoupload,HIGH,NO,LocalizationResources,Your screen recording is ready to be uploaded.,IOS_ONLY,recordingReadyToUpload,,5,0,
+localizationresources.txt.you_successfully_ending_the,HIGH,NO,LocalizationResources,You successfully ending the recording session. Click OK to continue.,IOS_ONLY,You successfully ending the recording session. Click OK to continue.,,4,0,
+localizationresources.txt.audioerror,HIGH,NO,LocalizationResources,"The mobile screen recording has stopped, as we have detected no audio from your device. Please return to the task and read the tutorial on turning it on before you start the task again.",IOS_ONLY,audioError,,4,0,
+localizationresources.txt.noprojectsavailable,HIGH,NO,LocalizationResources,"You do not have any projects available. If you feel this is in error, please contact the moderator who initially invited you to the project. If you do not have this information, please email support@ethosapp.com and provide the project welcome email you received from EthOS.",IOS_ONLY,noProjectsAvailable,,2,0,
+localizationresources.txt.you_are_not_a,HIGH,NO,LocalizationResources,You are not a member of any Workspaces at this time,IOS_ONLY,You are not a member of any Workspaces at this time,,1,0,
+localizationresources.txt.number_of_entries,HIGH,NO,LocalizationResources,Number of Entries:,IOS_ONLY,Number of Entries: ,,3,0,
+localizationresources.txt.audio_task,HIGH,NO,LocalizationResources,Audio Task,IOS_ONLY,Audio Task,,2,0,
+localizationresources.txt.you_do_not_have,HIGH,NO,LocalizationResources,You do not have any notifications at this time,IOS_ONLY,You do not have any notifications at this time,,2,0,
+localizationresources.txt.you_do_not_have_2,HIGH,NO,LocalizationResources,You do not have any tasks assigned to you yet,IOS_ONLY,You do not have any tasks assigned to you yet,,1,0,
+localizationresources.txt.tags,HIGH,NO,LocalizationResources,Tags:,IOS_ONLY,Tags:,,2,0,
+localizationresources.txt.view_entries,HIGH,NO,LocalizationResources,VIEW ENTRIES,IOS_ONLY,MHd-iQ-Pco.normalTitle; VIEW ENTRIES,,3,0,
+localizationresources.txt.group_chat,HIGH,NO,LocalizationResources,GROUP CHAT,IOS_ONLY,GROUP CHAT; ZPM-hT-2YE.normalTitle,,3,0,
+localizationresources.txt.multiple_choice_question,HIGH,NO,LocalizationResources,Multiple Choice Question,IOS_ONLY,Multiple Choice Question,,2,0,
+localizationresources.txt.reccordingbody1text,HIGH,NO,LocalizationResources,"While recording, speak loudly and clearly to explain your thoughts. To begin recording, Tap ""Start Recording"" at the bottom of this page (you may have to scroll down to see it).",IOS_ONLY,reccordingBody1Text,,2,0,
+localizationresources.txt.reccordingbody2text,HIGH,NO,LocalizationResources,"After you tap ""Start Recording,"" you will be taken to a new page. On the next page, TURN ON your Microphone (it's often off and defaulted to gray), and then Tap ""Start Broadcast"" to begin recording your experience.",IOS_ONLY,reccordingBody2Text,,2,0,
+localizationresources.txt.reccordingbody3text,HIGH,NO,LocalizationResources,"Once you are done Screen Recording, click the red bar on the top left. Then come back into EthOS. When you return, you will be asked to provide a brief description of your screen recording before you can start uploading the file.",IOS_ONLY,reccordingBody3Text,,2,0,
+localizationresources.txt.startrecording,HIGH,NO,LocalizationResources,Start Recording,IOS_ONLY,startRecording,,4,0,
+localizationresources.txt.add_your_name_and,HIGH,NO,LocalizationResources,Add your name and email below to get notified about future studies,IOS_ONLY,gsj-Yh-uVF.text; joinstudies_title,,3,0,
+localizationresources.txt.if_you_run_into,HIGH,NO,LocalizationResources,"If you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.",IOS_ONLY,"If you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.",,1,0,
+localizationresources.txt.no_photo_gallery_access,HIGH,NO,LocalizationResources,"EthOS does not have access to your photo gallery or video gallery. To turn this on, go to Settings, search EthOS at the top of your screen and then go to ""Photos"" and click ""All Photos"". Once you do this, EthOS will restart, and you will be able to upload from your phone's gallery",IOS_ONLY,no_photo_gallery_access,,2,0,
+localizationresources.txt.below_are_the_associated,HIGH,NO,LocalizationResources,Below are the associated projects:,IOS_ONLY,Below are the associated projects:,,2,0,
+localizationresources.txt.with_ethos,HIGH,NO,LocalizationResources,with Ethos.,IOS_ONLY,with Ethos.,,2,0,
+localizationresources.txt.installed_app_version_is,HIGH,NO,LocalizationResources,Installed app version is,IOS_ONLY,Installed app version is,,2,0,
+localizationresources.txt.notodotasksmessage,HIGH,NO,LocalizationResources,You’ve completed all tasks assigned by the moderator. Be sure to check the bell icon for any follow‑up questions or additional instructions.,IOS_ONLY,NoTODOTasksMessage,,2,0,
+localizationresources.txt.nogroupsavailable,HIGH,NO,LocalizationResources,You are not a member of any Group Chat at this time,IOS_ONLY,noGroupsAvailable,,2,0,
+localizationresources.txt.openmicrophonesettingstitle,HIGH,NO,LocalizationResources,Microphone Access Required,IOS_ONLY,OpenMicrophoneSettingsTitle,,3,0,
+localizationresources.txt.openmicrophonesettingsmessage,HIGH,NO,LocalizationResources,"To record videos with audio, EthOS needs access to your microphone. Please enable it in Settings.",IOS_ONLY,OpenMicrophoneSettingsMessage,,3,0,
+localizationresources.txt.camerapermissiontitle,HIGH,NO,LocalizationResources,Permission Required,IOS_ONLY,cameraPermissionTitle,,2,0,
+localizationresources.txt.camerapermissionmessage,HIGH,NO,LocalizationResources,Camera access is required to capture photos and videos. Please enable camera access from Settings.,IOS_ONLY,cameraPermissionMessage,,2,0,
+localizationresources.txt.opensettings,HIGH,NO,LocalizationResources,Open Settings,IOS_ONLY,openSettings,,2,0,
+localizationresources.txt.show_more,HIGH,NO,LocalizationResources,Show more,IOS_ONLY,Show more,,2,0,
+localizationresources.perm.nsapplemusicusagedescription,HIGH,NO,LocalizationResources,Allow access to photos and videos you have taken to upload them to multimedia based tasks.,IOS_ONLY,NSAppleMusicUsageDescription; NSPhotoLibraryAddUsageDescription; NSPhotoLibraryUsageDescription,,6,0,
+localizationresources.perm.nscamerausagedescription,HIGH,NO,LocalizationResources,Allow access to your camera to complete picture and video based tasks.,IOS_ONLY,NSCameraUsageDescription,,2,0,
+localizationresources.perm.allow_access_to_your,HIGH,NO,LocalizationResources,Allow access to your location so researchers can see where you submitted entries.,IOS_ONLY,NSLocationWhenInUseUsageDescription,,2,0,
+localizationresources.perm.nsmicrophoneusagedescription,HIGH,NO,LocalizationResources,Allow access to your microphone to complete audio and video based tasks.,IOS_ONLY,NSMicrophoneUsageDescription,,2,0,
+navigation.lbl.00_00_00,HIGH,NO,Navigation,00:00:00,IOS_ONLY,0nl-bO-Mid.text,,1,0,
+navigation.lbl.siamack_salary,HIGH,NO,Navigation,Siamack Salary,IOS_ONLY,1lp-4b-qxu.text,,1,0,
+navigation.btn.use_video,HIGH,NO,Navigation,Use Video,IOS_ONLY,33N-uV-AVS.title,,1,0,
+navigation.lbl.the_food_project,HIGH,NO,Navigation,The Food Project,IOS_ONLY,34Q-Ih-Lcg.text; baM-dR-Xmn.text; h3K-0m-E20.text,,3,0,
+navigation.btn.root_view_controller,HIGH,NO,Navigation,Root View Controller,IOS_ONLY,BT7-pL-Z2x.title,,1,0,
+navigation.lbl.photo_video_audio_due,HIGH,NO,Navigation,Photo / Video / Audio / Due : 12/24/2018,IOS_ONLY,CX9-1Q-PdR.text,,1,0,
+navigation.btn.reset,HIGH,NO,Navigation,reset,IOS_ONLY,DiR-Xn-0Go.normalTitle,,1,0,
+navigation.btn.open,HIGH,NO,Navigation,OPEN,IOS_ONLY,E44-7H-q3X.normalTitle,,2,0,
+authentication.btn.forgot_password,HIGH,NO,Authentication,Forgot Password?,IOS_ONLY,IUc-ge-qFT.normalTitle,,1,0,
+navigation.lbl.00_00,HIGH,NO,Navigation,00:00,IOS_ONLY,MVX-vD-Idr.text; cgN-cs-bQP.text; dYZ-ZD-ycv.text; eN7-L0-sKz.text; fcn-4J-WUX.text,,5,0,
+navigation.lbl.00_00_2,HIGH,NO,Navigation,00.00,IOS_ONLY,RKj-qY-2hL.text,,1,0,
+navigation.btn.retake,HIGH,NO,Navigation,Retake,IOS_ONLY,XUn-yu-GLB.title,,1,0,
+navigation.lbl.lorem_ipsum_dolor_sit,HIGH,NO,Navigation,"Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.",IOS_ONLY,ZF4-dT-bbV.text; qtM-tJ-NXm.text,,2,0,
+navigation.lbl.project_owner_siamack,HIGH,NO,Navigation,Project Owner: Siamack,IOS_ONLY,fIY-9p-WV7.text,,1,0,
+navigation.lbl.preview,HIGH,NO,Navigation,Preview,IOS_ONLY,fzY-KC-xcz.text,,1,0,
+navigation.lbl.please_enter_your_email,HIGH,NO,Navigation,Please enter your email,IOS_ONLY,jfn-6I-D7g.text,,1,0,
+navigation.lbl.1_0x,HIGH,NO,Navigation,1.0x,IOS_ONLY,mhI-jf-w1G.text,,1,0,
+navigation.lbl.it_will_uncover_how,HIGH,NO,Navigation,It will uncover how families & couples behave at mealtimes..,IOS_ONLY,nCQ-R0-jVb.text,,1,0,
+navigation.lbl.comments,HIGH,NO,Navigation,comments,IOS_ONLY,qYP-ne-XbT.text,,1,0,
+navigation.lbl.rs,HIGH,NO,Navigation,RS,IOS_ONLY,tcz-cB-nyP.text,,1,0,
+navigation.lbl.chat,HIGH,NO,Navigation,Chat,IOS_ONLY,vXU-XF-Rbc.text,,1,0,
+navigation.lbl.the_food_projectthe_food,HIGH,NO,Navigation,The Food ProjectThe Food ProjectThe Food ProjectThe Food ProjectThe Food Project,IOS_ONLY,zmR-6y-HJZ.text,,1,0,
+localizationresources.lbl.loading,HIGH,NO,LocalizationResources,Loading...,IOS_ONLY,sfJ-ad-m5H.text,,2,0,
+tasks.lbl.label,HIGH,NO,Tasks,Label,IOS_ONLY,De8-Li-65I.text,,1,0,
+chat.lbl.1,HIGH,NO,Chat,+1,IOS_ONLY,rJR-aW-ycQ.text,,1,0,
+chat.txt.load_earlier_messages,HIGH,NO,Chat,Load Earlier Messages,IOS_ONLY,load_earlier_messages,,1,0,
+chat.txt.new_message,HIGH,NO,Chat,New Message,IOS_ONLY,new_message,,1,0,
+chat.acc.str_201b2f69,HIGH,NO,Chat,%@: %@,IOS_ONLY,text_message_accessibility_label,,1,0,
+chat.acc.media_message,HIGH,NO,Chat,%@: media message,IOS_ONLY,media_message_accessibility_label,,1,0,
+chat.acc.share_media,HIGH,NO,Chat,Share media,IOS_ONLY,accessory_button_accessibility_label,,1,0,
+chat.acc.new_message_received,HIGH,NO,Chat,New message received,IOS_ONLY,new_message_received_accessibility_announcement,,1,0,
+tasks.lbl.multiple_choice_questions_due,HIGH,NO,Tasks,Multiple Choice Questions / Due: No time limit,IOS_ONLY,,,1,0,
+navigation.menu.english_united_states,HIGH,NO,Navigation,English (United States),IOS_ONLY,,,1,0,
+navigation.menu.chinese_mandarin_simplified_china,HIGH,NO,Navigation,"Chinese, Mandarin (Simplified, China)",IOS_ONLY,,,1,0,
+navigation.menu.english_united_kingdom,HIGH,NO,Navigation,English (United Kingdom),IOS_ONLY,,,1,0,
+navigation.menu.french_france,HIGH,NO,Navigation,French (France),IOS_ONLY,,,1,0,
+navigation.menu.german_germany,HIGH,NO,Navigation,German (Germany),IOS_ONLY,,,1,0,
+navigation.menu.hindi_india,HIGH,NO,Navigation,Hindi (India),IOS_ONLY,,,1,0,
+navigation.menu.italian_italy,HIGH,NO,Navigation,Italian (Italy),IOS_ONLY,,,1,0,
+navigation.menu.japanese_japan,HIGH,NO,Navigation,Japanese (Japan),IOS_ONLY,,,1,0,
+navigation.menu.korean_south_korea,HIGH,NO,Navigation,Korean (South Korea),IOS_ONLY,,,1,0,
+navigation.menu.portuguese_brazil,HIGH,NO,Navigation,Portuguese (Brazil),IOS_ONLY,,,1,0,
+navigation.menu.spanish_united_states,HIGH,NO,Navigation,Spanish (United States),IOS_ONLY,,,1,0,
+navigation.menu.dutch,HIGH,NO,Navigation,Dutch,IOS_ONLY,,,1,0,
+core.alert_title.unsupported_device,HIGH,NO,Core,Unsupported Device,IOS_ONLY,,,1,0,
+core.alert_msg.this_app_is_designed,HIGH,NO,Core,This app is designed for iPhone and is not compatible with iPad. Please use an iPhone for the best experience.,IOS_ONLY,,,1,0,
+core.acc_val.use_this_button_to,HIGH,NO,Core,Use this button to go back a page,IOS_ONLY,,,17,0,
+core.acc_val.use_this_button_to_2,HIGH,NO,Core,"Use this button to see a bunch of other options. These options include going back to your project list, viewing or editing your profile, sending an email for technical support, viewing the platforms how to guide, or logging out of the app",IOS_ONLY,,,2,0,
+mediacapture.acc.picture_use_this_button,HIGH,NO,MediaCapture,Picture: Use this button to take a picture,IOS_ONLY,,,1,0,
+mediacapture.acc.this_button_will_take,HIGH,NO,MediaCapture,"This button will take you to the notes page, where you will enter a description of the entry",IOS_ONLY,,,1,0,
+core.lbl.the_request_failed,HIGH,NO,Core,The request failed.,IOS_ONLY,The request failed.,,1,0,
+core.error.failed_to_decode_the,HIGH,NO,Core,Failed to decode the response,IOS_ONLY,,,1,0,
+core.lbl.please_enter_comment,HIGH,NO,Core,Please enter comment.,IOS_ONLY,Please enter comment.,,1,0,
+mediacapture.acc.if_you_use_this,HIGH,NO,MediaCapture,If you use this button it will start recording again and your prior recording will be deleted,IOS_ONLY,,,2,0,
+mediacapture.acc.use_this_button_to,HIGH,NO,MediaCapture,"Use this button to start recording your audio. Once you activate this button, you can begin to talk out loud. This button will then become a stop button which you can use to stop recording when done",IOS_ONLY,,,2,0,
+mediacapture.acc.stop_button,HIGH,NO,MediaCapture,Stop button,IOS_ONLY,,,2,0,
+mediacapture.acc.use_this_button_to_2,HIGH,NO,MediaCapture,Use this button to listen to the audio you recorded,IOS_ONLY,,,2,0,
+mediacapture.acc.once_you_record_your,HIGH,NO,MediaCapture,"Once you record your audio, you will use this button to submit the file for this entry",IOS_ONLY,,,2,0,
+chat.lbl.this_message_has_been,HIGH,NO,Chat,This message has been deleted.,IOS_ONLY,This message has been deleted.,,1,0,
+chat.acc.use_this_button_to,HIGH,NO,Chat,Use this button to show help articles,IOS_ONLY,,,1,0,
+chat.acc.this_is_a_text,HIGH,NO,Chat,This is a text bar where you can type additional information about your entry to and respond to the moderator,IOS_ONLY,,,1,0,
+chat.acc_val.use_this_button_to,HIGH,NO,Chat,Use this button to add a new entry,IOS_ONLY,,,2,0,
+chat.acc.this_is_a_text_2,HIGH,NO,Chat,This is a text bar where you can type questions or respond to the moderator,IOS_ONLY,,,1,0,
+chat.dialog_msg.hi_i_ll_be,HIGH,NO,Chat,"Hi! I’ll be your moderator for this study. Contact me here if you have a question related to the project (a deadline, a particular task, etc.). You can get started by clicking “My Tasks’. If you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.",IOS_ONLY,,,1,0,
+chat.acc.this_is_a_text_3,HIGH,NO,Chat,This is a text bar where you can type additional information about this project,IOS_ONLY,,,1,0,
+surveys.error.please_enter_another_option,HIGH,NO,Surveys,Please enter another option,IOS_ONLY,Please enter another option,,1,0,
+surveys.error.please_select_answers_for,HIGH,NO,Surveys,Please select answers for all options,IOS_ONLY,Please select answers for all options,,1,0,
+screenrecording.alert_title.error,HIGH,NO,ScreenRecording,error,IOS_ONLY,error,,2,0,
+tasks.title.survey_questions,HIGH,NO,Tasks,Survey Questions,IOS_ONLY,,,1,0,
+tasks.lbl.multi_step_survey,HIGH,NO,Tasks,Multi Step Survey,IOS_ONLY,Multi Step Survey,,1,0,
+mediacapture.acc.use_this_button_to_3,HIGH,NO,MediaCapture,Use this button to start your video recording,IOS_ONLY,,,2,0,
+mediacapture.acc.use_this_button_to_4,HIGH,NO,MediaCapture,Use this button to stop your video recording,IOS_ONLY,,,1,0,
+chat.acc.this_button_will_allow,HIGH,NO,Chat,This button will allow you to listen to the audio file,IOS_ONLY,,,2,0,
+localizationresources.txt.app_name,HIGH,NO,LocalizationResources,EthOS,ANDROID_ONLY,,app_name,0,60,
+localizationresources.txt.comments,HIGH,NO,LocalizationResources,COMMENTS,ANDROID_ONLY,,COMMENTS,0,1,
+localizationresources.txt.comments_2,HIGH,NO,LocalizationResources,Comments,ANDROID_ONLY,,Comments; comments_count,0,3,
+localizationresources.txt.file_provider_name,LOW,YES,LocalizationResources,.fileProvider,ANDROID_ONLY,,file_provider_name,0,5,uncertain_audit_classification
+localizationresources.txt.viewer_permission_denied,HIGH,NO,LocalizationResources,"Your user role is currently set to view only. To change your user role, please contact the project admin/moderator.",ANDROID_ONLY,,viewer_permission_denied,0,8,
+localizationresources.txt.noextstorageavailable,HIGH,NO,LocalizationResources,External storage is unavailable,ANDROID_ONLY,,noExtStorageAvailable,0,2,
+localizationresources.txt.forwardbtn,HIGH,NO,LocalizationResources,forward,ANDROID_ONLY,,forwardBtn,0,2,
+localizationresources.txt.backwardbtn,HIGH,NO,LocalizationResources,backward,ANDROID_ONLY,,backwardBtn,0,2,
+localizationresources.txt.dashboard,HIGH,NO,LocalizationResources,DASHBOARD,ANDROID_ONLY,,DASHBOARD,0,1,
+localizationresources.txt.dashboard_2,HIGH,YES,LocalizationResources,Dashboard,ANDROID_ONLY,,Dashboard; title_dashboard,0,3,unlocalized_hardcoded_candidate
+localizationresources.txt.login,HIGH,NO,LocalizationResources,LOGIN,ANDROID_ONLY,,LOGIN,0,2,
+localizationresources.txt.matrixsurvey,HIGH,NO,LocalizationResources,Matrix Survey,ANDROID_ONLY,,MatrixSurvey,0,1,
+localizationresources.txt.randomthoughts,HIGH,NO,LocalizationResources,Random Thoughts,ANDROID_ONLY,,RandomThoughts,0,2,
+localizationresources.txt.termsconditions,HIGH,NO,LocalizationResources,"By Signing in you agree the terms, conditions & privacy policy of Ethos App",ANDROID_ONLY,,termsconditions,0,1,
+localizationresources.txt.startscreenrecording,HIGH,NO,LocalizationResources,Start Screen Recording,ANDROID_ONLY,,StartScreenRecording,0,2,
+localizationresources.txt.tags_2,HIGH,NO,LocalizationResources,"""Tags: """,ANDROID_ONLY,,Tags,0,2,
+localizationresources.txt.entries,HIGH,NO,LocalizationResources,ENTRIES,ANDROID_ONLY,,ENTRIES,0,1,
+localizationresources.txt.yes_2,HIGH,NO,LocalizationResources,Yes,ANDROID_ONLY,,Yes; strYes,0,4,
+localizationresources.txt.videos,HIGH,NO,LocalizationResources,Videos,ANDROID_ONLY,,Videos,0,2,
+localizationresources.txt.textt,LOW,YES,LocalizationResources,text/plain,ANDROID_ONLY,,textt,0,1,uncertain_audit_classification
+localizationresources.txt.ok_2,HIGH,NO,LocalizationResources,Ok,ANDROID_ONLY,,ok,0,10,
+localizationresources.txt.viewmore,HIGH,NO,LocalizationResources,View More,ANDROID_ONLY,,ViewMore,0,2,
+localizationresources.txt.project_owner,HIGH,NO,LocalizationResources,"""Project Owner: """,ANDROID_ONLY,,project_owner,0,3,
+localizationresources.txt.error,HIGH,NO,LocalizationResources,"""Error : """,ANDROID_ONLY,,error,0,20,
+localizationresources.txt.resend_code_in_2,HIGH,NO,LocalizationResources,Resend code in %1$s,ANDROID_ONLY,,resend_code_in,0,2,
+localizationresources.txt.taskname,HIGH,YES,LocalizationResources,Task Name,ANDROID_ONLY,,taskName,0,7,unlocalized_hardcoded_candidate
+localizationresources.txt.takepictures,HIGH,NO,LocalizationResources,Take pictures,ANDROID_ONLY,,takePictures,0,2,
+localizationresources.txt.continuestr,HIGH,NO,LocalizationResources,CONTINUE,ANDROID_ONLY,,continueStr,0,2,
+localizationresources.txt.choosephoto,HIGH,NO,LocalizationResources,Choose Photo,ANDROID_ONLY,,choosePhoto,0,3,
+localizationresources.txt.buffering,HIGH,NO,LocalizationResources,Buffering...,ANDROID_ONLY,,buffering,0,2,
+localizationresources.txt.participant,HIGH,NO,LocalizationResources,"""Participant: """,ANDROID_ONLY,,participant,0,2,
+localizationresources.txt.submitted,HIGH,NO,LocalizationResources,"""Submitted: """,ANDROID_ONLY,,submitted,0,2,
+localizationresources.txt.tasktitle,HIGH,NO,LocalizationResources,"""Task Title: """,ANDROID_ONLY,,taskTitle,0,2,
+localizationresources.txt.instructions,HIGH,NO,LocalizationResources,"""Instructions: """,ANDROID_ONLY,,instructions,0,2,
+localizationresources.txt.describeentry,HIGH,NO,LocalizationResources,Please describe and explain your entry before adding any tags,ANDROID_ONLY,,describeEntry,0,2,
+localizationresources.txt.recording,HIGH,NO,LocalizationResources,Recording...,ANDROID_ONLY,,audio_recording_notification_recording,0,2,
+localizationresources.txt.video_uploads,HIGH,NO,LocalizationResources,Video uploads,ANDROID_ONLY,,video_upload_notification_channel_name,0,2,
+localizationresources.txt.progress_for_videos_uploading,HIGH,NO,LocalizationResources,Progress for videos uploading in the background,ANDROID_ONLY,,video_upload_notification_channel_description,0,2,
+localizationresources.txt.video_upload_notification_title,HIGH,NO,LocalizationResources,Uploading video,ANDROID_ONLY,,video_upload_notification_title,0,2,
+localizationresources.txt.preparing_upload,HIGH,NO,LocalizationResources,Preparing upload...,ANDROID_ONLY,,video_upload_notification_preparing,0,2,
+localizationresources.txt.1_d_uploaded,HIGH,NO,LocalizationResources,%1$d%% uploaded,ANDROID_ONLY,,video_upload_notification_progress,0,2,
+localizationresources.txt.tap_record_button_to,HIGH,NO,LocalizationResources,Tap Record button to start recording,ANDROID_ONLY,,tap_record_button_to_start_recording,0,3,
+localizationresources.txt.audio_recording_starting,HIGH,NO,LocalizationResources,Starting recording...,ANDROID_ONLY,,audio_recording_starting,0,2,
+localizationresources.txt.audio_recording_stopping,HIGH,NO,LocalizationResources,Saving recording...,ANDROID_ONLY,,audio_recording_stopping,0,2,
+localizationresources.txt.audio_recording_ready,HIGH,NO,LocalizationResources,"Recording ready. You can play it, record again, or submit.",ANDROID_ONLY,,audio_recording_ready,0,2,
+localizationresources.txt.audio_playback_preparing,HIGH,NO,LocalizationResources,Preparing playback...,ANDROID_ONLY,,audio_playback_preparing,0,2,
+localizationresources.txt.audio_playback_playing,HIGH,NO,LocalizationResources,Playing recording...,ANDROID_ONLY,,audio_playback_playing,0,2,
+localizationresources.txt.audio_recording_failed,HIGH,NO,LocalizationResources,Recording failed. Please try again.,ANDROID_ONLY,,audio_recording_failed,0,3,
+localizationresources.txt.you_have_no_entries_to_view,HIGH,NO,LocalizationResources,You have no entries to view.,ANDROID_ONLY,,you_have_no_entries_to_view,0,4,
+localizationresources.txt.no_comment,HIGH,NO,LocalizationResources,No Comments Found,ANDROID_ONLY,,no_comment,0,1,
+localizationresources.txt.usecamera,HIGH,NO,LocalizationResources,Use Camera,ANDROID_ONLY,,useCamera,0,1,
+localizationresources.txt.gallery,HIGH,NO,LocalizationResources,Select from gallery,ANDROID_ONLY,,gallery,0,1,
+localizationresources.txt.take_photo_using_camera,HIGH,NO,LocalizationResources,Take Photo using camera,ANDROID_ONLY,,take_photo_using_camera,0,1,
+localizationresources.txt.select_photo_from_gallery,HIGH,NO,LocalizationResources,Select Photo from gallery,ANDROID_ONLY,,select_photo_from_gallery,0,1,
+localizationresources.txt.take_video_using_camera,HIGH,NO,LocalizationResources,Take Video using camera,ANDROID_ONLY,,take_video_using_camera,0,1,
+localizationresources.txt.select_video_from_gallery,HIGH,NO,LocalizationResources,Select Video from gallery,ANDROID_ONLY,,select_video_from_gallery,0,1,
+localizationresources.txt.sending,HIGH,NO,LocalizationResources,Sending,ANDROID_ONLY,,sending,0,2,
+localizationresources.txt.open,HIGH,NO,LocalizationResources,Open,ANDROID_ONLY,,open,0,3,
+localizationresources.txt.openbuttoncontentdescription,HIGH,NO,LocalizationResources,Use this button to open %1$s project,ANDROID_ONLY,,openButtonContentDescription,0,2,
+localizationresources.txt.imagethumbnail,HIGH,NO,LocalizationResources,Your image thumbnail will appear soon,ANDROID_ONLY,,imagethumbnail,0,2,
+localizationresources.txt.videothumbnailtext,HIGH,NO,LocalizationResources,Your media is compressing and uploading. Please stay on this screen until the upload is complete — don't navigate away or log out. Longer videos may take several minutes to finish.,ANDROID_ONLY,,videothumbnailtext,0,4,
+localizationresources.txt.videothumbnailtext_upload_only,HIGH,NO,LocalizationResources,Your media is uploading. Please stay on this screen until the upload is complete — don't navigate away or log out. Longer videos may take several minutes to finish.,ANDROID_ONLY,,videothumbnailtext_upload_only,0,2,
+localizationresources.txt.tap_play_button_to_play_audio,HIGH,NO,LocalizationResources,tap play button to play audio,ANDROID_ONLY,,tap_play_button_to_play_audio,0,2,
+localizationresources.txt.no_tasks_assigned,HIGH,NO,LocalizationResources,You do not have any tasks assigned to you yet.,ANDROID_ONLY,,no_tasks_assigned,0,2,
+localizationresources.txt.no_notifications_available,HIGH,NO,LocalizationResources,You do not have any notifications at this time.,ANDROID_ONLY,,no_notifications_available,0,2,
+localizationresources.txt.message_send_failed,HIGH,NO,LocalizationResources,Your message can\’t be sent. Please try again later.,ANDROID_ONLY,,message_send_failed,0,10,
+localizationresources.txt.video_upload_failed,HIGH,NO,LocalizationResources,Video wasn't uploaded. Check your connection and tap Retry.,ANDROID_ONLY,,video_upload_failed,0,3,
+localizationresources.txt.video_wasn_t_uploaded,HIGH,NO,LocalizationResources,Video wasn't uploaded. Check your connection and tap the button below to retry.,ANDROID_ONLY,,video_upload_failed_retry_instruction,0,3,
+localizationresources.txt.if_it_still_fails,HIGH,NO,LocalizationResources,"If it still fails, try the + icon below — your video may be saved in your gallery and you can upload it from there.",ANDROID_ONLY,,video_upload_failed_gallery_instruction,0,3,
+localizationresources.txt.retry_video_upload,HIGH,NO,LocalizationResources,Retry video upload,ANDROID_ONLY,,retry_video_upload,0,3,
+localizationresources.txt.video_upload_waiting_network,HIGH,NO,LocalizationResources,No connection. Your video will be uploaded automatically.,ANDROID_ONLY,,video_upload_waiting_network,0,2,
+localizationresources.txt.video_upload_network_restored,HIGH,NO,LocalizationResources,Connection restored. Retrying upload automatically…,ANDROID_ONLY,,video_upload_network_restored,0,2,
+localizationresources.txt.video_upload_retrying,HIGH,NO,LocalizationResources,Upload failed. Retrying…,ANDROID_ONLY,,video_upload_retrying,0,2,
+localizationresources.txt.video_upload_retry_started,HIGH,NO,LocalizationResources,Retrying…,ANDROID_ONLY,,video_upload_retry_started,0,1,
+localizationresources.txt.couldn_t_confirm_delivery,HIGH,NO,LocalizationResources,Couldn't confirm delivery due to a network error. Your video will keep uploading automatically once the connection is restored.,ANDROID_ONLY,,video_upload_confirmation_failed,0,4,
+localizationresources.txt.pleasewaitstr,HIGH,NO,LocalizationResources,Please wait...,ANDROID_ONLY,,pleaseWaitStr,0,4,
+localizationresources.txt.fillrequiredfieldsstr,HIGH,NO,LocalizationResources,Please enter the required fields.,ANDROID_ONLY,,fillRequiredFieldsStr,0,5,
+localizationresources.txt.capturepic,HIGH,NO,LocalizationResources,Take Photo,ANDROID_ONLY,,capturePic,0,4,
+localizationresources.txt.pause,HIGH,NO,LocalizationResources,pause,ANDROID_ONLY,,pause,0,3,
+localizationresources.txt.play,HIGH,NO,LocalizationResources,play,ANDROID_ONLY,,play,0,3,
+localizationresources.txt.entrycountstr,HIGH,NO,LocalizationResources,"""Number of Entries: """,ANDROID_ONLY,,entryCountStr,0,2,
+localizationresources.txt.singlechoiceduestr,HIGH,NO,LocalizationResources,"""Single Choice Question / Due: """,ANDROID_ONLY,,singleChoiceDueStr,0,4,
+localizationresources.txt.multiplechoiceduestr,HIGH,NO,LocalizationResources,"""Multiple Choice Question / Due: """,ANDROID_ONLY,,multipleChoiceDueStr,0,4,
+localizationresources.txt.rangesurveyduestr,HIGH,NO,LocalizationResources,"""Range Survey / Due: """,ANDROID_ONLY,,rangeSurveyDueStr,0,4,
+localizationresources.txt.screenrecordingduestr,HIGH,NO,LocalizationResources,"""Screen Recording / Due: """,ANDROID_ONLY,,screenRecordingDueStr,0,4,
+localizationresources.txt.desktopscreenrecordingduestr,HIGH,NO,LocalizationResources,"""Desktop Screen Recording / Due: """,ANDROID_ONLY,,desktopScreenRecordingDueStr,0,4,
+localizationresources.txt.heatmapduestr,HIGH,NO,LocalizationResources,"""Heat Map / Due: """,ANDROID_ONLY,,heatMapDueStr,0,4,
+localizationresources.txt.matrixduestr,HIGH,NO,LocalizationResources,"""Matrix / Due: """,ANDROID_ONLY,,matrixDueStr,0,4,
+localizationresources.txt.pictureduestr,HIGH,NO,LocalizationResources,"""Picture / Due: """,ANDROID_ONLY,,pictureDueStr,0,4,
+localizationresources.txt.audioduestr,HIGH,NO,LocalizationResources,"""Audio / Due: """,ANDROID_ONLY,,audioDueStr,0,4,
+localizationresources.txt.videoduestr,HIGH,NO,LocalizationResources,"""Video / Due: """,ANDROID_ONLY,,videoDueStr,0,4,
+localizationresources.txt.textduestr,HIGH,NO,LocalizationResources,"""Text / Due: """,ANDROID_ONLY,,textDueStr,0,4,
+localizationresources.txt.multistepduestr,HIGH,NO,LocalizationResources,"""Multi Step Survey / Due: """,ANDROID_ONLY,,multiStepDueStr,0,4,
+localizationresources.txt.multistepsurvey,HIGH,NO,LocalizationResources,"""Multi Step Survey""",ANDROID_ONLY,,multiStepSurvey,0,2,
+localizationresources.txt.allmediaduestr,HIGH,NO,LocalizationResources,"""Picture / Audio / Video / Text / Screen Recording / Due: """,ANDROID_ONLY,,allMediaDueStr,0,2,
+localizationresources.txt.allmediaappdesktopprojectduestr,HIGH,NO,LocalizationResources,"""Picture / Audio / Video / Text / Screen Recording / Desktop Screen Recording / Due: """,ANDROID_ONLY,,allMediaAppDesktopProjectDueStr,0,2,
+localizationresources.txt.strcompressingmedia,HIGH,NO,LocalizationResources,Compressing Media...,ANDROID_ONLY,,strCompressingMedia,0,3,
+localizationresources.txt.stage1of2,HIGH,NO,LocalizationResources,Stage 1 of 2,ANDROID_ONLY,,stage1Of2,0,4,
+localizationresources.txt.stage1of1,HIGH,NO,LocalizationResources,Stage 1 of 1,ANDROID_ONLY,,stage1Of1,0,2,
+localizationresources.txt.stage2of2,HIGH,NO,LocalizationResources,Stage 2 of 2,ANDROID_ONLY,,stage2Of2,0,2,
+localizationresources.txt.struploadingmedia,HIGH,NO,LocalizationResources,Uploading Media...,ANDROID_ONLY,,strUploadingMedia,0,3,
+localizationresources.txt.strimage,HIGH,NO,LocalizationResources,Image,ANDROID_ONLY,,strImage,0,5,
+localizationresources.txt.newtasknotificationstr,HIGH,NO,LocalizationResources,""" You have a new task: """,ANDROID_ONLY,,newTaskNotificationStr,0,3,
+localizationresources.txt.updatedtasknotificationstr,HIGH,NO,LocalizationResources,""" The following task has been updated: """,ANDROID_ONLY,,updatedTaskNotificationStr,0,3,
+localizationresources.txt.livechatnotificationstr,HIGH,NO,LocalizationResources,""" New live chat message from moderator: """,ANDROID_ONLY,,liveChatNotificationStr,0,2,
+localizationresources.txt.moderatormsgnotificationstr,HIGH,NO,LocalizationResources,""" New task message from moderator: """,ANDROID_ONLY,,moderatorMsgNotificationStr,0,2,
+localizationresources.txt.groupchatnotificationstr,HIGH,NO,LocalizationResources,""" New workspace Group Chat Message: """,ANDROID_ONLY,,groupChatNotificationStr,0,2,
+localizationresources.txt.workspacemsgnotificationstr,HIGH,NO,LocalizationResources,""" New workspace message: """,ANDROID_ONLY,,workspaceMsgNotificationStr,0,2,
+localizationresources.txt.projectinvitenotificationstr,HIGH,NO,LocalizationResources,""" You've been added to a new project: """,ANDROID_ONLY,,projectInviteNotificationStr,0,2,
+localizationresources.txt.workspaceinvitenotificationstr,HIGH,NO,LocalizationResources,""" You've been added to a workspace: """,ANDROID_ONLY,,workspaceInviteNotificationStr,0,2,
+localizationresources.txt.moderatorlivemsgnotificationstr,HIGH,NO,LocalizationResources,""" New message from moderator: """,ANDROID_ONLY,,moderatorLiveMsgNotificationStr,0,2,
+localizationresources.txt.strno,HIGH,NO,LocalizationResources,No,ANDROID_ONLY,,strNo,0,4,
+localizationresources.txt.isusingstr,HIGH,NO,LocalizationResources,""" is using """,ANDROID_ONLY,,isUsingStr,0,2,
+localizationresources.txt.withosversion,HIGH,NO,LocalizationResources,""" with OS version """,ANDROID_ONLY,,withOSVersion,0,2,
+localizationresources.txt.registeredthroughstr,HIGH,NO,LocalizationResources,""" and is registered through """,ANDROID_ONLY,,registeredThroughStr,0,2,
+localizationresources.txt.installedappversionstr,HIGH,NO,LocalizationResources,""" with Ethos. Installed app version is """,ANDROID_ONLY,,installedAppVersionStr,0,2,
+localizationresources.txt.associatedprojectsstr,HIGH,NO,LocalizationResources,""". Below are the associated projects:""",ANDROID_ONLY,,associatedProjectsStr,0,2,
+localizationresources.txt.sendemailstr,HIGH,NO,LocalizationResources,Send email...,ANDROID_ONLY,,sendEmailStr,0,4,
+localizationresources.txt.fileuploadinprogressstr,HIGH,NO,LocalizationResources,"You currently have a file uploading. We recommend you wait a few minutes before logging out, so your upload finishes. Do you still want to log out of EthOS?",ANDROID_ONLY,,fileUploadInProgressStr,0,3,
+localizationresources.txt.moderator_msg,HIGH,NO,LocalizationResources,"""Hi! I'll be your moderator for this study. Contact me here if you have a question related to the project (a deadline, a particular task, etc.). You can get started by clicking 'My Tasks'.<br/><br/>If you run into any technical issues, click the hamburger icon (the 3 lines) in the top right, and select Contact Tech Support.""",ANDROID_ONLY,,moderator_msg,0,4,
+localizationresources.txt.choosefromgalley,HIGH,NO,LocalizationResources,Choose from gallery,ANDROID_ONLY,,chooseFromGalley,0,2,
+localizationresources.txt.selectimagefrom,HIGH,NO,LocalizationResources,Select image from?,ANDROID_ONLY,,selectImageFrom,0,3,
+localizationresources.txt.selectvideofrom,HIGH,NO,LocalizationResources,Select video from?,ANDROID_ONLY,,selectVideoFrom,0,3,
+localizationresources.txt.addmore,HIGH,NO,LocalizationResources,Add more,ANDROID_ONLY,,addMore,0,2,
+localizationresources.txt.guide1,HIGH,NO,LocalizationResources,1. Click 'Open' to enter a project.,ANDROID_ONLY,,guide1,0,2,
+localizationresources.txt.guide2,HIGH,NO,LocalizationResources,"2. Add a profile picture by clicking the humburger drop down in the upper right corner of your screen, then choose 'Profile' or tap the picture.",ANDROID_ONLY,,guide2,0,2,
+localizationresources.txt.guide3,HIGH,NO,LocalizationResources,"3. Read the entire project description, it will contain all of the information you need to complete the project successfully.",ANDROID_ONLY,,guide3,0,2,
+localizationresources.txt.guide4,HIGH,NO,LocalizationResources,4. Click the 'My Tasks' icon on the bottom of your screen to view the tasks that have been assigned to you by the moderator.,ANDROID_ONLY,,guide4,0,2,
+localizationresources.txt.guide5,HIGH,NO,LocalizationResources,5. Click the down arrow to the right of a task to view the instructions and due date.,ANDROID_ONLY,,guide5,0,2,
+localizationresources.txt.guide6,HIGH,NO,LocalizationResources,6. Select 'New Entry' to enter a task. You can re-enter the task at any time by clicking 'New Entry' again. You may need to re-enter a task to respond to moderator questions or to submit additional entries.,ANDROID_ONLY,,guide6,0,2,
+localizationresources.txt.guide7,HIGH,NO,LocalizationResources,7. A blue line indicates that you completed a task. You can also view how many entries have been submitted to a task.,ANDROID_ONLY,,guide7,0,2,
+localizationresources.txt.guide8,HIGH,NO,LocalizationResources,"8. Click the + on the bottom of the screen to add a Video, Photo, Open Ended Text, or Audio entry.",ANDROID_ONLY,,guide8,0,2,
+localizationresources.txt.guide9,HIGH,NO,LocalizationResources,"9. Select whether you would like to add a Video, Photo, Open Ended Text, or Audio entry. Some tasks may only provide one option.",ANDROID_ONLY,,guide9,0,2,
+localizationresources.txt.guide10,HIGH,NO,LocalizationResources,"10. Video files can be large and may take a little while to upload, so please stay on the page until the process is completed.",ANDROID_ONLY,,guide10,0,2,
+localizationresources.txt.guide11,HIGH,NO,LocalizationResources,11. Add a description to explain your entry and enter or select a tag from the list. You can add your own tags by using a # in the description (ex. #black) or you can tap on a blue tag to add it to your description.,ANDROID_ONLY,,guide11,0,2,
+localizationresources.txt.guide12,HIGH,NO,LocalizationResources,"12. If one of your files doesn't upload correctly, you can retrieve it from your phone's storage and add it to the entry again by selecting 'Choose from gallery'. All picture and video files that you take through the app are saved to your phone's internal storage in a folder called EthOS. On most phones, you will be able to see the file right after you select 'Choose from gallery'. If you don't see the media file you are looking for, you may need to take some additional steps. 1) Tap the three dots on the top right of your phone 2) Select 'Show internal storage' 3) Click the hamburger icon in the top left and select your phone's name (eg. Galaxy S10) 4) Navigate to the EthOS folder and locate your file",ANDROID_ONLY,,guide12,0,2,
+localizationresources.txt.guide13,HIGH,NO,LocalizationResources,"13. After sending an entry you can chat with your moderator, they may have a few follow-up questions for you.",ANDROID_ONLY,,guide13,0,2,
+localizationresources.txt.guide14,HIGH,NO,LocalizationResources,14. Use the moderator icon to contact your moderator. Feel free to reach out to them with questions if you run into any issues.,ANDROID_ONLY,,guide14,0,2,
+localizationresources.txt.guide15,HIGH,NO,LocalizationResources,"15. You will receive alerts to the 'Notifications' icon when you have new tasks, new messages from the moderator, or get added to a workspace.",ANDROID_ONLY,,guide15,0,2,
+localizationresources.txt.guide16,HIGH,NO,LocalizationResources,16. Workspaces are break out sessions with a smaller group of participants. You may or may not be asked to join a workspace. When you join a workspace you can view and comment on other participants' entries.,ANDROID_ONLY,,guide16,0,2,
+localizationresources.txt.guide17,HIGH,NO,LocalizationResources,17. There are two main areas to Workspaces. 'View Entries' and 'Group Chat'.,ANDROID_ONLY,,guide17,0,2,
+localizationresources.txt.guide18,HIGH,NO,LocalizationResources,18. Within 'View Entries' you can review entries submitted by other participants and comment on them. This is a collaborative area so multiple people may be having a discussion.,ANDROID_ONLY,,guide18,0,2,
+localizationresources.txt.guide19,HIGH,NO,LocalizationResources,19. Group chat is an ongoing discussion with other participants and moderators.,ANDROID_ONLY,,guide19,0,2,
+localizationresources.txt.guide20,HIGH,NO,LocalizationResources,"20. If you have any questions please reach out to your moderator through the 'Moderator' icon or 'Tech Support' from the hamburger dropdown. You can also contact support through the following email: support@ethosapp.com.P.S. our apps support iOS 13 / Android 7 and above. If you are not on one of these operating systems, the EthOS app may not work for you.",ANDROID_ONLY,,guide20,0,3,
+localizationresources.txt.processingentry,HIGH,NO,LocalizationResources,"Please wait, we are processing your entry.",ANDROID_ONLY,,processingEntry,0,5,
+localizationresources.txt.uploading_2,HIGH,NO,LocalizationResources,UPLOADING,ANDROID_ONLY,,uploading,0,3,
+localizationresources.txt.mediasubmissionlimitmsg,HIGH,NO,LocalizationResources,You can only submit up to 8 photos at a time. Please submit these photos or delete a photo to take a new one.,ANDROID_ONLY,,mediaSubmissionLimitMsg,0,2,
+localizationresources.txt.userdetailsupdated,HIGH,NO,LocalizationResources,User details updated,ANDROID_ONLY,,userDetailsUpdated,0,2,
+localizationresources.txt.passwordsdonotmatch,HIGH,NO,LocalizationResources,The new password you entered does not match both fields above or you did not submit a password that is at least 8 characters and included at least one number or special character.,ANDROID_ONLY,,passwordsDoNotMatch,0,4,
+localizationresources.txt.enterotp,HIGH,NO,LocalizationResources,Please Enter OTP,ANDROID_ONLY,,enterOTP,0,2,
+localizationresources.txt.photosubmitlimit,HIGH,NO,LocalizationResources,You can only submit up to 8 photos at a time. Kindly try again.,ANDROID_ONLY,,photoSubmitLimit,0,2,
+localizationresources.txt.photolimitinfo,HIGH,NO,LocalizationResources,You can only submit up to 8 photos at a time.,ANDROID_ONLY,,photoLimitInfo,0,2,
+localizationresources.txt.videosubmitlimit,HIGH,NO,LocalizationResources,You can select 1 or up to 3 videos depending on your device. Kindly try again.,ANDROID_ONLY,,videoSubmitLimit,0,2,
+localizationresources.txt.commentsuccessful,HIGH,NO,LocalizationResources,Comment added successfully.,ANDROID_ONLY,,commentSuccessful,0,1,
+localizationresources.txt.nosurveytypeforactivity,HIGH,NO,LocalizationResources,No Survey Type for this Activity.,ANDROID_ONLY,,noSurveyTypeForActivity,0,2,
+localizationresources.txt.permissionrejected,HIGH,NO,LocalizationResources,Required App permissions are rejected. Cannot proceed.,ANDROID_ONLY,,permissionRejected,0,5,
+localizationresources.txt.notifications_and_location_are,HIGH,NO,LocalizationResources,Notifications and location are disabled. Enable them in Settings.,ANDROID_ONLY,,additional_permissions_settings_message,0,1,
+localizationresources.txt.videobeingprocessed,HIGH,NO,LocalizationResources,Video is being processed,ANDROID_ONLY,,videoBeingProcessed,0,3,
+localizationresources.txt.resetcodesent,HIGH,NO,LocalizationResources,A password reset code has been sent to your registered email id.,ANDROID_ONLY,,resetCodeSent,0,2,
+localizationresources.txt.you_have_no_workspaces_to_view,HIGH,NO,LocalizationResources,You are not a member of any Workspaces at this time.,ANDROID_ONLY,,you_have_no_workspaces_to_view,0,2,
+localizationresources.txt.you_have_no_group_chats_to_view,HIGH,NO,LocalizationResources,You are not a member of any Group Chats at this time.,ANDROID_ONLY,,you_have_no_group_chats_to_view,0,2,
+localizationresources.txt.expandableviewcontentdesc,HIGH,NO,LocalizationResources,"Use this button to see additional information about the task and be able to click the ""Add Entry"".",ANDROID_ONLY,,expandableViewContentDesc,0,2,
+localizationresources.txt.this_is_a_text,HIGH,NO,LocalizationResources,This is a text bar where you can type questions you have for the moderator.,ANDROID_ONLY,,inputTextContentDescWithoutEntry,0,2,
+localizationresources.txt.inputtextcontentdesc,HIGH,NO,LocalizationResources,This is a text bar where you can type additional information about your entry to the moderator.,ANDROID_ONLY,,inputTextContentDesc,0,5,
+localizationresources.txt.backcontentdesc,HIGH,NO,LocalizationResources,Use this button to go back a page.,ANDROID_ONLY,,backContentDesc,0,19,
+localizationresources.txt.expandarrowcontentdesc,HIGH,NO,LocalizationResources,"Use this button to expand a task. When expanded, you will see additional information about the task and be able to click the ""Add Entry"" button.",ANDROID_ONLY,,expandArrowContentDesc,0,1,
+localizationresources.txt.rec,HIGH,NO,LocalizationResources,REC,ANDROID_ONLY,,REC,0,4,
+localizationresources.txt.screenrecordinginfo2,HIGH,NO,LocalizationResources,"Once done with the recording, come back into EthOS and click the x button, shown on the top left of all areas of EthOS. Once clicked, you will provide a brief description of your recording, and then your file will start to upload.",ANDROID_ONLY,,screenRecordingInfo2,0,3,
+localizationresources.txt.nonotificationcontentdesc,HIGH,NO,LocalizationResources,The notification bell alerts you of new messages and activities added by the moderator.,ANDROID_ONLY,,noNotificationContentDesc,0,4,
+localizationresources.txt.countnotificationcontentdesc,HIGH,NO,LocalizationResources,The notification bell lets you know of new messages and activities within your project. You currently have at least %1$d available notification.,ANDROID_ONLY,,countNotificationContentDesc,0,3,
+localizationresources.txt.menucontentdesc,HIGH,NO,LocalizationResources,"Use this menu button to access additional project options. These options include going back to your project list, viewing or editing your profile, sending an email to technical support, accessing the platform's how to guide, or logging out of the app.",ANDROID_ONLY,,menuContentDesc,0,2,
+localizationresources.txt.profileavatarcontentdesc,HIGH,NO,LocalizationResources,"A default avatar is displayed here unless you add one. If you would like to change your avatar or add a new one, click the Change Profile Photo button below.",ANDROID_ONLY,,profileAvatarContentDesc,0,2,
+localizationresources.txt.profileimagemenucontentdesc,HIGH,NO,LocalizationResources,A default avatar is displayed here unless you add one.,ANDROID_ONLY,,profileImageMenuContentDesc,0,2,
+localizationresources.txt.currentpasswordcontentdesc,HIGH,NO,LocalizationResources,This is a field where you need to enter your current password,ANDROID_ONLY,,currentPasswordContentDesc,0,2,
+localizationresources.txt.newpasswordcontentdesc,HIGH,NO,LocalizationResources,Please enter a new password.,ANDROID_ONLY,,newPasswordContentDesc,0,2,
+localizationresources.txt.confirmpasswordcontentdesc,HIGH,NO,LocalizationResources,Please confirm the new password you entered in the prior box.,ANDROID_ONLY,,confirmPasswordContentDesc,0,2,
+localizationresources.txt.newentrycontentdesc,HIGH,NO,LocalizationResources,This button will take you into the area where you will upload media for this particular task.,ANDROID_ONLY,,newEntryContentDesc,0,1,
+localizationresources.txt.recordbuttoncontentdesc,HIGH,NO,LocalizationResources,"Use this button to start recording your audio. Once you activate this button, you can begin to talk out loud. This button will then become a stop button which you can use to stop recording when done.",ANDROID_ONLY,,recordButtonContentDesc,0,2,
+localizationresources.txt.playbuttoncontentdesc,HIGH,NO,LocalizationResources,"Use this button to listen to the audio you recorded. Once you activate this button, it will then become a stop button which you can use to stop listening to the audio.",ANDROID_ONLY,,playButtonContentDesc,0,2,
+localizationresources.txt.submitbuttoncontentdesc,HIGH,NO,LocalizationResources,"Once you record your audio, you will use this button to submit the file for this entry.",ANDROID_ONLY,,submitButtonContentDesc,0,2,
+localizationresources.txt.playaudiocontentdesc,HIGH,NO,LocalizationResources,This button will allow you to listen to the audio file you recorded.,ANDROID_ONLY,,playAudioContentDesc,0,3,
+localizationresources.txt.playvideocontentdesc,HIGH,NO,LocalizationResources,This button will allow you to play the video file you recorded.,ANDROID_ONLY,,playVideoContentDesc,0,2,
+localizationresources.txt.replybtncontentdesc,HIGH,NO,LocalizationResources,Use this button to quote and respond to the message directly to the left in your reply.,ANDROID_ONLY,,replyBtnContentDesc,0,5,
+localizationresources.txt.selfavatarcontentdesc,HIGH,NO,LocalizationResources,This is your avatar,ANDROID_ONLY,,selfAvatarContentDesc,0,2,
+localizationresources.txt.closeentrycontentdesc,HIGH,NO,LocalizationResources,This will close the screen and your entry will be discarded.,ANDROID_ONLY,,closeEntryContentDesc; discardEntryContentDesc,0,8,
+localizationresources.txt.selectoptioncontentdesc,HIGH,NO,LocalizationResources,"Use this button to select this answer choice, %1$s",ANDROID_ONLY,,selectOptionContentDesc,0,1,
+localizationresources.txt.sendentrycontentdesc,HIGH,NO,LocalizationResources,"Send button, use this button to submit your entry",ANDROID_ONLY,,sendEntryContentDesc,0,4,
+localizationresources.txt.surveyinfocontentdesc,HIGH,NO,LocalizationResources,This is an icon to designate that this task is a survey question type. Below you will find the question text and answer options to select from.,ANDROID_ONLY,,surveyInfoContentDesc,0,4,
+localizationresources.txt.selectionreasoncontentdesc,HIGH,NO,LocalizationResources,Use this text area to explain why you selected the answer or answers above.,ANDROID_ONLY,,selectionReasonContentDesc,0,3,
+localizationresources.txt.enterownanswercontentdesc,HIGH,NO,LocalizationResources,"This selection allows you to enter your own answer option. Type in this text field to enter an answer option of your own choosing. If this box is selected, you will not be able to submit your entry without putting text in this field.",ANDROID_ONLY,,enterOwnAnswerContentDesc,0,2,
+localizationresources.txt.openendedcontentdesc,HIGH,NO,LocalizationResources,Use this text area to explain why you selected that answer option.,ANDROID_ONLY,,openEndedContentDesc,0,5,
+localizationresources.txt.selectedcheckboxcontentdesc,HIGH,NO,LocalizationResources,"You have %1$s selected. As a reminder, you are allowed to select multiple choices for this question type.",ANDROID_ONLY,,selectedCheckboxContentDesc,0,7,
+localizationresources.txt.unselectedcheckboxcontentdesc,HIGH,NO,LocalizationResources,Use this button to select %1$s. This particular task allows you to select multiple choices.,ANDROID_ONLY,,unselectedCheckboxContentDesc,0,7,
+localizationresources.txt.stopplayingcontentdesc,HIGH,NO,LocalizationResources,This will stop the preview of your audio that you recorded.,ANDROID_ONLY,,stopPlayingContentDesc,0,1,
+localizationresources.txt.stopplayingvideocontentdesc,HIGH,NO,LocalizationResources,This will stop the preview of this video.,ANDROID_ONLY,,stopPlayingVideoContentDesc,0,2,
+localizationresources.txt.stopplayingaudiocontentdesc,HIGH,NO,LocalizationResources,This will stop the preview of this audio.,ANDROID_ONLY,,stopPlayingAudioContentDesc,0,2,
+localizationresources.txt.rangesurveycontentdesc,HIGH,NO,LocalizationResources,Range type Survey. This task allows you to select range by sliding through the options,ANDROID_ONLY,,rangeSurveyContentDesc,0,2,
+localizationresources.txt.chatavatarcontentdesc,HIGH,NO,LocalizationResources,"This is an avatar of the person who submitted this entry, or it could be the moderator's avatar if they sent any messages about this workspace entry.",ANDROID_ONLY,,chatAvatarContentDesc,0,2,
+localizationresources.txt.expandworkspaceentrycontentdesc,HIGH,NO,LocalizationResources,Use this button to expand this workspace entry. You will then see information about who submitted this entry.,ANDROID_ONLY,,expandWorkspaceEntryContentDesc,0,2,
+localizationresources.txt.use_this_button_to,HIGH,NO,LocalizationResources,Use this button to go back to the workspace entry view,ANDROID_ONLY,,collapseWorkspaceEntryContentDesc,0,3,
+localizationresources.txt.playvideoinstructioncontentdesc,HIGH,NO,LocalizationResources,This button will allow you to play the video file that explains the process for screen recording.,ANDROID_ONLY,,playVideoInstructionContentDesc,0,2,
+localizationresources.txt.playaudioworkspacecontentdesc,HIGH,NO,LocalizationResources,This button will allow you to play the audio file that was recorded by you or another person.,ANDROID_ONLY,,playAudioWorkspaceContentDesc,0,2,
+localizationresources.txt.screenrecordinginfo1,HIGH,NO,LocalizationResources,"While recording, speak loudly and clearly to explain your thoughts. To begin recording, click ""Start Screen Recording"" at the bottom of this page (you may need to scroll down to see it). After you click ""Start Screen Recording"", you will be taken to a new page. Click ""Start now"" to record your experience on the next page.<br/><br/><b><font color=#000000>Please note:</font></b> Depending on the operating system on your phone, you may not see the exact screenshot below when you click ""Start Screen Recording.""",ANDROID_ONLY,,screenRecordingInfo1,0,3,
+localizationresources.txt.instructionalvideoinfo,HIGH,NO,LocalizationResources,PLEASE WATCH INSTRUCTIONAL VIDEO,ANDROID_ONLY,,instructionalVideoInfo,0,2,
+localizationresources.txt.add_your_name_and_2,HIGH,NO,LocalizationResources,"Add your name and email below to get notified about future studies. Once you click SIGN UP, you will select your preferred email client to send us this information.",ANDROID_ONLY,,add_credentials_for_future_studies,0,2,
+localizationresources.txt.enter_full_name,HIGH,NO,LocalizationResources,Please enter full name,ANDROID_ONLY,,enter_full_name,0,2,
+localizationresources.txt.enter_country_name,HIGH,NO,LocalizationResources,Please enter country name,ANDROID_ONLY,,enter_country_name,0,2,
+localizationresources.txt.joinfutureprojects,HIGH,NO,LocalizationResources,Join future paid EthOS projects,ANDROID_ONLY,,joinFutureProjects,0,2,
+localizationresources.txt.futurestudiesinfo,HIGH,NO,LocalizationResources,The below information will be stored to notify you for future studies:,ANDROID_ONLY,,futureStudiesInfo,0,2,
+localizationresources.txt.fullname,HIGH,NO,LocalizationResources,"""Full Name: """,ANDROID_ONLY,,fullName,0,2,
+localizationresources.txt.emailadd,HIGH,NO,LocalizationResources,"""Email Address: """,ANDROID_ONLY,,emailAdd,0,2,
+localizationresources.txt.countrylabel,HIGH,NO,LocalizationResources,"""Country: """,ANDROID_ONLY,,countryLabel,0,2,
+localizationresources.txt.verify_video_upload_via_preview,HIGH,NO,LocalizationResources,"After uploading, please verify your file plays correctly by previewing the file.",ANDROID_ONLY,,verify_video_upload_via_preview,0,2,
+localizationresources.txt.stop_recording,HIGH,NO,LocalizationResources,Stop Recording,ANDROID_ONLY,,stop_recording,0,2,
+localizationresources.txt.recording_your_screen,HIGH,NO,LocalizationResources,Recording your screen,ANDROID_ONLY,,recording_your_screen; stop_recording_notification_title,0,4,
+localizationresources.txt.expand_alert_to_stop_rec,HIGH,NO,LocalizationResources,Expand this alert to stop the recording.,ANDROID_ONLY,,expand_alert_to_stop_rec,0,2,
+localizationresources.txt.avataruploadsuccessful,HIGH,NO,LocalizationResources,Thank you for adding an avatar.,ANDROID_ONLY,,avatarUploadSuccessful,0,2,
+localizationresources.txt.no_todo_tasks,HIGH,NO,LocalizationResources,You do not currently have any tasks to do.,ANDROID_ONLY,,no_todo_tasks,0,2,
+localizationresources.txt.large_text,HIGH,NO,LocalizationResources,"""Material is the metaphor. "" ""A material metaphor is the unifying theory of a rationalized space and a system of motion."" ""The material is grounded in tactile reality, inspired by the study of paper and ink, yet "" ""technologically advanced and open to imagination and magic. "" ""Surfaces and edges of the material provide visual cues that are grounded in reality. The "" ""use of familiar tactile attributes helps users quickly understand affordances. Yet the "" ""flexibility of the material creates new affordances that supercede those in the physical "" ""world, without breaking the rules of physics. "" ""The fundamentals of light, surface, and movement are key to conveying how objects move, "" ""interact, and exist in space and in relation to each other. Realistic lighting shows "" ""seams, divides space, and indicates moving parts. "" ""Bold, graphic, intentional. "" ""The foundational elements of print based design typography, grids, space, scale, color, "" ""and use of imagery guide visual treatments. These elements do far more than please the "" ""eye. They create hierarchy, meaning, and focus. Deliberate color choices, edge to edge "" ""imagery, large scale typography, and intentional white space create a bold and graphic "" ""interface that immerse the user in the experience. "" ""An emphasis on user actions makes core functionality immediately apparent and provides "" ""waypoints for the user. "" ""Motion provides meaning. "" ""Motion respects and reinforces the user as the prime mover. Primary user actions are "" ""inflection points that initiate motion, transforming the whole design. "" ""All action takes place in a single environment. Objects are presented to the user without "" ""breaking the continuity of experience even as they transform and reorganize. "" ""Motion is meaningful and appropriate, serving to focus attention and maintain continuity. "" ""Feedback is subtle yet clear. Transitions are efﬁcient yet coherent. "" ""3D world. "" ""The material environment is a 3D space, which means all objects have x, y, and z "" ""dimensions. The z-axis is perpendicularly aligned to the plane of the display, with the "" ""positive z-axis extending towards the viewer. Every sheet of material occupies a single "" ""position along the z-axis and has a standard 1dp thickness. "" ""On the web, the z-axis is used for layering and not for perspective. The 3D world is "" ""emulated by manipulating the y-axis. "" ""Light and shadow. "" ""Within the material environment, virtual lights illuminate the scene. Key lights create "" ""directional shadows, while ambient light creates soft shadows from all angles. "" ""Shadows in the material environment are cast by these two light sources. In Android "" ""development, shadows occur when light sources are blocked by sheets of material at "" ""various positions along the z-axis. On the web, shadows are depicted by manipulating the "" ""y-axis only. The following example shows the card with a height of 6dp. "" ""Resting elevation. "" ""All material objects, regardless of size, have a resting elevation, or default elevation "" ""that does not change. If an object changes elevation, it should return to its resting "" ""elevation as soon as possible. "" ""Component elevations. "" ""The resting elevation for a component type is consistent across apps (e.g., FAB elevation "" ""does not vary from 6dp in one app to 16dp in another app). "" ""Components may have different resting elevations across platforms, depending on the depth "" ""of the environment (e.g., TV has a greater depth than mobile or desktop). "" ""Responsive elevation and dynamic elevation offsets. "" ""Some component types have responsive elevation, meaning they change elevation in response "" ""to user input (e.g., normal, focused, and pressed) or system events. These elevation "" ""changes are consistently implemented using dynamic elevation offsets. "" ""Dynamic elevation offsets are the goal elevation that a component moves towards, relative "" ""to the component’s resting state. They ensure that elevation changes are consistent "" ""across actions and component types. For example, all components that lift on press have "" ""the same elevation change relative to their resting elevation. "" ""Once the input event is completed or cancelled, the component will return to its resting "" ""elevation. "" ""Avoiding elevation interference. "" ""Components with responsive elevations may encounter other components as they move between "" ""their resting elevations and dynamic elevation offsets. Because material cannot pass "" ""through other material, components avoid interfering with one another any number of ways, "" ""whether on a per component basis or using the entire app layout. "" ""On a component level, components can move or be removed before they cause interference. "" ""For example, a floating action button (FAB) can disappear or move off screen before a "" ""user picks up a card, or it can move if a snackbar appears. "" ""On the layout level, design your app layout to minimize opportunities for interference. "" ""For example, position the FAB to one side of stream of a cards so the FAB won’t interfere "" ""when a user tries to pick up one of cards. """,ANDROID_ONLY,,large_text,0,1,
+localizationresources.txt.the_video_file_is,HIGH,NO,LocalizationResources,The video file is no longer available to the app for upload.,ANDROID_ONLY,,video_final_error_source_unavailable,0,2,
+localizationresources.txt.video_final_error_file_invalid,HIGH,NO,LocalizationResources,The video file is corrupted or this format is not supported. Try selecting another file.,ANDROID_ONLY,,video_final_error_file_invalid,0,2,
+localizationresources.txt.video_insufficient_storage,HIGH,NO,LocalizationResources,There isn’t enough free storage to process this video. Free some space and tap Retry.,ANDROID_ONLY,,video_insufficient_storage,0,2,
+localizationresources.txt.show_video_upload_error,HIGH,NO,LocalizationResources,Show video upload error,ANDROID_ONLY,,video_final_error_icon_content_description,0,2,
+localizationresources.txt.app_name_2,HIGH,NO,LocalizationResources,HBRecorder,ANDROID_ONLY,,app_name,0,1,
+localizationresources.txt.max_file_reached,HIGH,NO,LocalizationResources,File size max has been reached.,ANDROID_ONLY,,max_file_reached,0,2,
+localizationresources.txt.drag_down_to_stop,HIGH,NO,LocalizationResources,Drag down to stop the recording,ANDROID_ONLY,,stop_recording_notification_message,0,2,
+surveys.lbl.this_is_question,HIGH,YES,Surveys,This is question,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+core.lbl.knklnnn,LOW,YES,Core,knklnnn,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate; uncertain_audit_classification
+mediacapture.btn.dummy_button,HIGH,NO,MediaCapture,@dummy_button,ANDROID_ONLY,,dummy_button,0,1,
+chat.lbl.media_label,HIGH,YES,Chat,media label,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+core.lbl.coffee,LOW,YES,Core,Coffee,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate; uncertain_audit_classification
+projectmanagement.btn.goto_my_tasks,HIGH,YES,ProjectManagement,Goto my Tasks,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+projectmanagement.lbl.caksnklcnak,LOW,YES,ProjectManagement,caksnklcnak,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate; uncertain_audit_classification
+projectmanagement.lbl.food_project,HIGH,YES,ProjectManagement,Food Project,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+projectmanagement.lbl.it_will_uncover_how,HIGH,YES,ProjectManagement,It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise. It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.\It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.It will uncover how families and couples behave at mealtimes and parties enjoyed together with a gift as a surprise.,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+help.lbl.1_click_open_to,HIGH,YES,Help,1. Click 'Open' to enter the project.,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+surveys.lbl.question,HIGH,YES,Surveys,Question?,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+chat.lbl.acjasc,LOW,YES,Chat,acjasc,ANDROID_ONLY,,,0,2,unlocalized_hardcoded_candidate; uncertain_audit_classification
+chat.lbl.asclmlsac,LOW,YES,Chat,asclmlsac,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate; uncertain_audit_classification
+chat.lbl.asckamc,LOW,YES,Chat,#asckamc,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate; uncertain_audit_classification
+core.lbl.9,HIGH,YES,Core,9+,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+core.lbl.test,LOW,YES,Core,test,ANDROID_ONLY,,,0,2,unlocalized_hardcoded_candidate; uncertain_audit_classification
+chat.lbl.user_name,HIGH,YES,Chat,User Name,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+surveys.lbl.happy,HIGH,YES,Surveys,happy,ANDROID_ONLY,,,0,2,unlocalized_hardcoded_candidate
+surveys.lbl.other_please_specify,HIGH,YES,Surveys,Other (please specify),ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+surveys.lbl.none_of_the_above,HIGH,YES,Surveys,None of the above,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+surveys.lbl.sad,HIGH,YES,Surveys,sad,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+surveys.lbl.bewildered,HIGH,YES,Surveys,bewildered,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+surveys.lbl.angry,HIGH,YES,Surveys,angry,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+surveys.lbl.shy,HIGH,YES,Surveys,shy,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+surveys.lbl.not_again,HIGH,YES,Surveys,not again,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+surveys.lbl.hopeful,HIGH,YES,Surveys,hopeful,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+surveys.lbl.sad_2,HIGH,YES,Surveys,Sad,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+core.lbl.textview,LOW,YES,Core,TextView,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate; uncertain_audit_classification
+tasks.lbl.take_a_video_of,HIGH,YES,Tasks,Take a video of your monitor,ANDROID_ONLY,,,0,2,unlocalized_hardcoded_candidate
+tasks.lbl.number_of_entries_3,HIGH,YES,Tasks,Number of Entries :3,ANDROID_ONLY,,,0,2,unlocalized_hardcoded_candidate
+tasks.title.title,HIGH,YES,Tasks,Title,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+navigation.menu.contact_us,HIGH,YES,Navigation,Contact Us,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+navigation.acc.nonotificationcontentdesc,LOW,YES,Navigation,noNotificationContentDesc,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate; uncertain_audit_classification
+navigation.menu.home_menu,LOW,YES,Navigation,Home_Menu,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate; uncertain_audit_classification
+navigation.menu.menu,HIGH,YES,Navigation,Menu,ANDROID_ONLY,,,0,1,unlocalized_hardcoded_candidate
+screenrecording.btn.stop_recording,HIGH,NO,ScreenRecording,STOP RECORDING,ANDROID_ONLY,,,0,1,
+chat.lbl.this_message_has_been_2,HIGH,NO,Chat,This message has been deleted,ANDROID_ONLY,,,0,1,
+chat.error.failed_to_load_group,HIGH,NO,Chat,Failed to load group chats,ANDROID_ONLY,,,0,1,
+core.dialog_msg.exc,HIGH,NO,Core,exc :,ANDROID_ONLY,,,0,1,
+chat.alert_msg.thank_you_for_completing,HIGH,NO,Chat,Thank you for completing the survey.,ANDROID_ONLY,,,0,1,
+chat.alert_title.survey_completed,HIGH,NO,Chat,Survey Completed,ANDROID_ONLY,,,0,1,
+authentication.error.invalid_email_address,HIGH,NO,Authentication,Invalid Email Address,ANDROID_ONLY,,,0,1,
+authentication.dialog_msg.please_enter_the_email,HIGH,NO,Authentication,Please Enter the Email Address,ANDROID_ONLY,,,0,1,
+core.lbl.not_mentioned,HIGH,NO,Core,not mentioned,ANDROID_ONLY,,,0,1,
+core.lbl.select_capture_image,HIGH,NO,Core,select_capture_image,ANDROID_ONLY,,select_capture_image,0,1,
+core.title.permission_denied,HIGH,NO,Core,Permission denied,ANDROID_ONLY,,,0,1,
+core.alert_msg.html_fromhtml_font_color,LOW,YES,Core,"Html.fromHtml(\""<font color='#000000'>Your user role is currently set to view only. To change your user role, please contact the project owner or moderator.</font>",ANDROID_ONLY,,,0,1,uncertain_audit_classification
+core.dialog_msg.dimen,HIGH,NO,Core,dimen:,ANDROID_ONLY,,,0,1,
+tasks.lbl.select_none_of_the,HIGH,NO,Tasks,Select none of the above,ANDROID_ONLY,,,0,1,
+tasks.lbl.other_than_above_kindly,HIGH,NO,Tasks,Other than above (Kindly specify),ANDROID_ONLY,,,0,1,
+tasks.error.you_need_to_specify,HIGH,NO,Tasks,You need to specify reason for this selection,ANDROID_ONLY,,,0,1,
+surveys.dialog_msg.please_enter_another_option,HIGH,NO,Surveys,Please enter another option first,ANDROID_ONLY,,,0,1,

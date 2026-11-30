@@ -51,7 +51,14 @@ def ingest_keys(payload_data: dict, auto_translate: bool = True) -> list:
     with open(CATALOG_PATH, "r", encoding="utf-8") as f:
         catalog = json.load(f)
 
-    catalog_keys = catalog.setdefault("keys", {})
+    keys_obj = catalog.get("keys")
+    is_list_format = isinstance(keys_obj, list)
+    if is_list_format:
+        existing_keys = {item.get("semantic_key") or item.get("key") for item in keys_obj if isinstance(item, dict)}
+    else:
+        catalog_keys = catalog.setdefault("keys", {})
+        existing_keys = set(catalog_keys.keys())
+
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     # 1. Update master catalog
@@ -62,14 +69,27 @@ def ingest_keys(payload_data: dict, auto_translate: bool = True) -> list:
         if not key:
             continue
 
-        if key not in catalog_keys:
-            catalog_keys[key] = {
-                "classification": "GLOBAL_UI",
-                "source_text": default_text,
-                "description": f"Auto-ingested from {source_repo} commit {commit_sha[:7]}",
-                "placeholders": extract_placeholders(default_text),
-                "added_at": now_iso
-            }
+        if key not in existing_keys:
+            if is_list_format:
+                keys_obj.append({
+                    "semantic_key": key,
+                    "module": key.split(".")[0].capitalize() if "." in key else "General",
+                    "description": f"Auto-ingested from {source_repo} commit {commit_sha[:7]}",
+                    "default_text": default_text,
+                    "key_lifecycle": "approved",
+                    "placeholders": extract_placeholders(default_text),
+                    "created_at": now_iso,
+                    "updated_at": now_iso
+                })
+            else:
+                catalog_keys[key] = {
+                    "classification": "GLOBAL_UI",
+                    "source_text": default_text,
+                    "description": f"Auto-ingested from {source_repo} commit {commit_sha[:7]}",
+                    "placeholders": extract_placeholders(default_text),
+                    "added_at": now_iso
+                }
+            existing_keys.add(key)
             added_keys.append((key, default_text))
             print(f"  [CATALOG] Added '{key}' (Source: '{default_text}')")
 

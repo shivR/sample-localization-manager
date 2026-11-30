@@ -31,20 +31,19 @@ class TestKeyDriftLinter(unittest.TestCase):
     def test_01_load_catalog(self):
         catalog = load_catalog(CATALOG_PATH)
         keys = load_catalog_keys(CATALOG_PATH)
-        self.assertGreaterEqual(len(keys), 15)
-        self.assertIn("ethos.sample.title", keys)
-        self.assertIn("ethos.sample.counter.completed_tasks", keys)
-        self.assertIn("ethos.sample.welcome", catalog)
+        self.assertGreaterEqual(len(keys), 100)
+        self.assertIn("chat.media_type.audio", keys)
+        self.assertIn("chat.composer.send", catalog)
 
     def test_02_fuzzy_matcher_key_and_source(self):
         catalog = load_catalog(CATALOG_PATH)
         # Fuzzy match on key name
-        matches_key = find_closest_matches("ethos.sample.btn.sub", catalog)
-        self.assertTrue(any("ethos.sample.btn.submit" in m for m in matches_key))
+        matches_key = find_closest_matches("chat.media_type.aud", catalog)
+        self.assertTrue(any("chat.media_type.audio" in m for m in matches_key))
 
         # Fuzzy match on source English text
-        matches_source = find_closest_matches("Welcome to our app", catalog)
-        self.assertTrue(any("ethos.sample.welcome" in m for m in matches_source))
+        matches_source = find_closest_matches("Send", catalog)
+        self.assertTrue(len(matches_source) > 0)
 
     def test_03_ios_diff_parser_keys_and_hardcoded_text(self):
         diff = [

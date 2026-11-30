@@ -1,0 +1,581 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-29T12:00:00Z",
+  "source_locale": "en",
+  "active_locales": [
+    {
+      "locale": "en",
+      "name": "English",
+      "native_name": "English",
+      "role": "source",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_two_forms",
+        "cardinal_forms": [
+          "one",
+          "other"
+        ],
+        "description": "one: n = 1; other: all other numbers (0, 2, 3...)"
+      },
+      "fallbacks": [],
+      "formatting": {
+        "date_format": "MM/dd/yyyy",
+        "time_format": "h:mm a",
+        "number_grouping": ",",
+        "number_decimal": "."
+      },
+      "notes": "Canonical source language for EthOS mobile and web client localization."
+    },
+    {
+      "locale": "de",
+      "name": "German",
+      "native_name": "Deutsch",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_two_forms",
+        "cardinal_forms": [
+          "one",
+          "other"
+        ],
+        "description": "one: i = 1 and v = 0; other: all other values"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd.MM.yyyy",
+        "time_format": "HH:mm",
+        "number_grouping": ".",
+        "number_decimal": ","
+      },
+      "notes": "Core project language (iosv2 de.lproj / ILocalizable_DE, androidv2 values-de)."
+    },
+    {
+      "locale": "es",
+      "name": "Spanish",
+      "native_name": "Español",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_spanish_three_forms",
+        "cardinal_forms": [
+          "one",
+          "many",
+          "other"
+        ],
+        "description": "one: n = 1; many: e = 0 and i != 0 and i % 1000000 = 0 and v = 0 or e != 0..5; other: all other numbers"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd/MM/yyyy",
+        "time_format": "HH:mm",
+        "number_grouping": ".",
+        "number_decimal": ","
+      },
+      "notes": "Core project language (iosv2 es.lproj / ILocalizable_ES, androidv2 values-es)."
+    },
+    {
+      "locale": "es-419",
+      "name": "Spanish (Latin America)",
+      "native_name": "Español (Latinoamérica)",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_spanish_three_forms",
+        "cardinal_forms": [
+          "one",
+          "many",
+          "other"
+        ],
+        "description": "one: n = 1; many: e = 0 and i != 0 and i % 1000000 = 0 and v = 0 or e != 0..5; other: all other numbers"
+      },
+      "fallbacks": [
+        "es",
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd/MM/yyyy",
+        "time_format": "h:mm a",
+        "number_grouping": ",",
+        "number_decimal": "."
+      },
+      "notes": "Latin American Spanish variant preserved by EthOSLanguageResolver (iosv2 es-419.lproj)."
+    },
+    {
+      "locale": "fr",
+      "name": "French",
+      "native_name": "Français",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_french",
+        "cardinal_forms": [
+          "one",
+          "many",
+          "other"
+        ],
+        "description": "one: i = 0,1; many: e = 0 and i != 0 and i % 1000000 = 0; other: all other"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd/MM/yyyy",
+        "time_format": "HH:mm",
+        "number_grouping": " ",
+        "number_decimal": ","
+      },
+      "notes": "Core project language (iosv2 fr.lproj / fr-CA.lproj / ILocalizable_FR, androidv2 values-fr)."
+    },
+    {
+      "locale": "hi",
+      "name": "Hindi",
+      "native_name": "हिन्दी",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Devanagari",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_two_forms_zero_one",
+        "cardinal_forms": [
+          "one",
+          "other"
+        ],
+        "description": "one: i = 0 or n = 1; other: all other"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd/MM/yyyy",
+        "time_format": "h:mm a",
+        "number_grouping": ",",
+        "number_decimal": "."
+      },
+      "notes": "Core project language (iosv2 hi.lproj / ILocalizable_HI, androidv2 values-hi)."
+    },
+    {
+      "locale": "it",
+      "name": "Italian",
+      "native_name": "Italiano",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_italian_three_forms",
+        "cardinal_forms": [
+          "one",
+          "many",
+          "other"
+        ],
+        "description": "one: i = 1 and v = 0; many: e = 0 and i != 0 and i % 1000000 = 0 and v = 0 or e != 0..5; other: all other numbers"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd/MM/yyyy",
+        "time_format": "HH:mm",
+        "number_grouping": ".",
+        "number_decimal": ","
+      },
+      "notes": "Core project language (iosv2 it.lproj / ILocalizable_IT, androidv2 values-it)."
+    },
+    {
+      "locale": "ja",
+      "name": "Japanese",
+      "native_name": "日本語",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Japanese",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_single_form",
+        "cardinal_forms": [
+          "other"
+        ],
+        "description": "other: all numbers (no grammatical plural inflection)"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "yyyy/MM/dd",
+        "time_format": "H:mm",
+        "number_grouping": ",",
+        "number_decimal": "."
+      },
+      "notes": "Core project language (iosv2 ja.lproj / ILocalizable_JP, androidv2 values-ja)."
+    },
+    {
+      "locale": "ko",
+      "name": "Korean",
+      "native_name": "한국어",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Hangul",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_single_form",
+        "cardinal_forms": [
+          "other"
+        ],
+        "description": "other: all numbers (no grammatical plural inflection)"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "yyyy. M. d.",
+        "time_format": "a h:mm",
+        "number_grouping": ",",
+        "number_decimal": "."
+      },
+      "notes": "Core project language (iosv2 ko.lproj / ILocalizable_KR, androidv2 values-ko)."
+    },
+    {
+      "locale": "nl",
+      "name": "Dutch",
+      "native_name": "Nederlands",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_two_forms",
+        "cardinal_forms": [
+          "one",
+          "other"
+        ],
+        "description": "one: i = 1 and v = 0; other: all other"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd-MM-yyyy",
+        "time_format": "HH:mm",
+        "number_grouping": ".",
+        "number_decimal": ","
+      },
+      "notes": "Core project language (iosv2 nl.lproj / nl-BE.lproj / ILocalizable_NL, androidv2 values-nl)."
+    },
+    {
+      "locale": "pt",
+      "name": "Portuguese",
+      "native_name": "Português",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_two_forms_zero_one",
+        "cardinal_forms": [
+          "one",
+          "many",
+          "other"
+        ],
+        "description": "one: i = 0..1; many: e = 0 and i != 0 and i % 1000000 = 0; other: all other"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd/MM/yyyy",
+        "time_format": "HH:mm",
+        "number_grouping": ".",
+        "number_decimal": ","
+      },
+      "notes": "Generic common Portuguese locale unifying iOS pt-BR/pt-PT/ILocalizable_PT and Android values-pt/values-pt-rBR."
+    },
+    {
+      "locale": "zh",
+      "name": "Chinese (Simplified)",
+      "native_name": "简体中文",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Hans",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_single_form",
+        "cardinal_forms": [
+          "other"
+        ],
+        "description": "other: all numbers (no grammatical plural inflection)"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "yyyy/MM/dd",
+        "time_format": "HH:mm",
+        "number_grouping": ",",
+        "number_decimal": "."
+      },
+      "notes": "Generic common Chinese locale unifying iOS zh-Hans/ILocalizable_ZH and Android values-zh."
+    },
+    {
+      "locale": "id",
+      "name": "Indonesian",
+      "native_name": "Bahasa Indonesia",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_single_form",
+        "cardinal_forms": [
+          "other"
+        ],
+        "description": "other: all numbers (no grammatical plural inflection)"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd/MM/yyyy",
+        "time_format": "HH.mm",
+        "number_grouping": ".",
+        "number_decimal": ","
+      },
+      "notes": "Standard Indonesian (formal/polite register for research participant interactions)."
+    },
+    {
+      "locale": "vi",
+      "name": "Vietnamese",
+      "native_name": "Tiếng Việt",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_single_form",
+        "cardinal_forms": [
+          "other"
+        ],
+        "description": "other: all numbers (no morphological plural declension)"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd/MM/yyyy",
+        "time_format": "HH:mm",
+        "number_grouping": ".",
+        "number_decimal": ","
+      },
+      "notes": "Modern Vietnamese with tone diacritics."
+    },
+    {
+      "locale": "th",
+      "name": "Thai",
+      "native_name": "ไทย",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Thai",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_single_form",
+        "cardinal_forms": [
+          "other"
+        ],
+        "description": "other: all numbers (Thai lacks noun inflection)"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd/MM/yyyy",
+        "time_format": "HH:mm",
+        "number_grouping": ",",
+        "number_decimal": "."
+      },
+      "notes": "Thai script; includes legacy Android Language Backup and iOS JSQMessages strings."
+    },
+    {
+      "locale": "pl",
+      "name": "Polish",
+      "native_name": "Polski",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_polish_three_forms",
+        "cardinal_forms": [
+          "one",
+          "few",
+          "many",
+          "other"
+        ],
+        "description": "one: n = 1; few: n % 10 in 2..4 and n % 100 not in 12..14; many: others; other: fractions"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd.MM.yyyy",
+        "time_format": "HH:mm",
+        "number_grouping": " ",
+        "number_decimal": ","
+      },
+      "notes": "Polish; includes legacy Android Language Backup and iOS JSQMessages strings."
+    },
+    {
+      "locale": "ar",
+      "name": "Arabic",
+      "native_name": "العربية",
+      "role": "target",
+      "status": "active",
+      "direction": "rtl",
+      "script": "Arabic",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_arabic_six_forms",
+        "cardinal_forms": [
+          "zero",
+          "one",
+          "two",
+          "few",
+          "many",
+          "other"
+        ],
+        "description": "zero: n = 0; one: n = 1; two: n = 2; few: n % 100 in 3..10; many: n % 100 in 11..99; other: 100+"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd/MM/yyyy",
+        "time_format": "h:mm a",
+        "number_grouping": ",",
+        "number_decimal": "."
+      },
+      "notes": "RTL locale; includes legacy Android Language Backup and iOS JSQMessages strings."
+    },
+    {
+      "locale": "nb",
+      "name": "Norwegian Bokmål",
+      "native_name": "Norsk bokmål",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_two_forms",
+        "cardinal_forms": [
+          "one",
+          "other"
+        ],
+        "description": "one: n = 1; other: all other"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd.MM.yyyy",
+        "time_format": "HH:mm",
+        "number_grouping": " ",
+        "number_decimal": ","
+      },
+      "notes": "Includes legacy Android Language Backup and iOS JSQMessages strings."
+    },
+    {
+      "locale": "ru",
+      "name": "Russian",
+      "native_name": "Русский",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Cyrl",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_slavic_three_forms",
+        "cardinal_forms": [
+          "one",
+          "few",
+          "many",
+          "other"
+        ],
+        "description": "one: mod 10 = 1 and mod 100 != 11; few: mod 10 in 2..4; many: mod 10 = 0 or 5..9 or mod 100 in 11..14; other: fractions"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd.MM.yyyy",
+        "time_format": "HH:mm",
+        "number_grouping": " ",
+        "number_decimal": ","
+      },
+      "notes": "Includes legacy Android Language Backup and iOS JSQMessages strings."
+    },
+    {
+      "locale": "sv",
+      "name": "Swedish",
+      "native_name": "Svenska",
+      "role": "target",
+      "status": "active",
+      "direction": "ltr",
+      "script": "Latin",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_two_forms",
+        "cardinal_forms": [
+          "one",
+          "other"
+        ],
+        "description": "one: i = 1 and v = 0; other: all other"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "yyyy-MM-dd",
+        "time_format": "HH:mm",
+        "number_grouping": " ",
+        "number_decimal": ","
+      },
+      "notes": "Includes legacy Android Language Backup and iOS JSQMessages strings."
+    },
+    {
+      "locale": "ur",
+      "name": "Urdu",
+      "native_name": "اردو",
+      "role": "target",
+      "status": "active",
+      "direction": "rtl",
+      "script": "Arab",
+      "plural_rules": {
+        "cldr_category": "cldr_cardinal_two_forms",
+        "cardinal_forms": [
+          "one",
+          "other"
+        ],
+        "description": "one: i = 1 and v = 0; other: all other"
+      },
+      "fallbacks": [
+        "en"
+      ],
+      "formatting": {
+        "date_format": "dd/MM/yyyy",
+        "time_format": "h:mm a",
+        "number_grouping": ",",
+        "number_decimal": "."
+      },
+      "notes": "RTL locale; includes legacy Android Language Backup strings."
+    }
+  ],
+  "roadmap_locales": []
+}

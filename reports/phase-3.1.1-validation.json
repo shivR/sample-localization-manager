@@ -1,0 +1,120 @@
+{
+  "validation_timestamp": "2026-11-06T22:50:00Z",
+  "audit_phase": "Phase 3.1.1 Translation Store Architecture Audit",
+  "overall_status": "PASSED",
+  "master_catalog": {
+    "path": "catalog/master-catalog.json",
+    "sha256": "26da2a657d1cdf991a7a36cdebae35daf7a66a253e24126df1542889d4f0a495",
+    "total_keys": 604,
+    "hash_integrity": "VERIFIED_NO_DRIFT"
+  },
+  "content_classification": {
+    "total_classified_keys": 604,
+    "class_counts": {
+      "GLOBAL_UI": 509,
+      "RESEARCHER_CONTENT": 80,
+      "RUNTIME_PARAMETER": 11,
+      "TECHNICAL": 4
+    },
+    "classification_audit_file": "reports/content-classification-audit.json",
+    "classification_integrity": "100% (every key assigned exactly one mutually exclusive category)"
+  },
+  "bundle_eligibility": {
+    "eligible_global_ui_keys": 509,
+    "segregated_researcher_content_keys": 80,
+    "excluded_runtime_parameters": 11,
+    "excluded_technical_records": 4,
+    "bundles": {
+      "en": {
+        "total_keys": 509,
+        "eligible_keys_present": 509,
+        "forbidden_keys_present": 0,
+        "status": "PASSED",
+        "approved_count": 509,
+        "untranslated_count": 0,
+        "coverage_percent": 100.0,
+        "payload_sha256": "b5aa283dfa219d23124eb552149a6e3a4569a43c675f2f6b4cc54b1f96c831b2",
+        "bundle_sha256": "e03c4ed9192ac189091c6112a0557eccdb08eb55ad5c73bac99780664bc4f894"
+      },
+      "id": {
+        "total_keys": 509,
+        "eligible_keys_present": 509,
+        "forbidden_keys_present": 0,
+        "status": "PASSED",
+        "approved_count": 0,
+        "untranslated_count": 509,
+        "coverage_percent": 0.0,
+        "payload_sha256": "0baa25e850bb86af4e7a60e0702770987e57e201c8e2585a0910d8c6347de267",
+        "bundle_sha256": "44bdb492410a3da0e9ab017cc3ef77c1ae7ae16c0041d307b49c4c38c92b553d"
+      },
+      "vi": {
+        "total_keys": 509,
+        "eligible_keys_present": 509,
+        "forbidden_keys_present": 0,
+        "status": "PASSED",
+        "approved_count": 0,
+        "untranslated_count": 509,
+        "coverage_percent": 0.0,
+        "payload_sha256": "4a6b6a377a6876e9a5c8082853b360b935804df83971ddfaf00432628eade2af",
+        "bundle_sha256": "e87e6af78da94a43fbfc1b2c66b57946d89716f476d460595f7fe152c44a2574"
+      },
+      "th": {
+        "total_keys": 509,
+        "eligible_keys_present": 509,
+        "forbidden_keys_present": 0,
+        "status": "PASSED",
+        "approved_count": 0,
+        "untranslated_count": 509,
+        "coverage_percent": 0.0,
+        "payload_sha256": "27e849d4caee8286dde488217557528bc112ff6e5471f1be1bc13c24dd1b0581",
+        "bundle_sha256": "441ab2d6aaa1f80b1fb2c932fadfcf5319cf75a95406d12c950eae0ec35b8bef"
+      },
+      "pl": {
+        "total_keys": 509,
+        "eligible_keys_present": 509,
+        "forbidden_keys_present": 0,
+        "status": "PASSED",
+        "approved_count": 0,
+        "untranslated_count": 509,
+        "coverage_percent": 0.0,
+        "payload_sha256": "a4c3999cfca4c125d0b4c5073f3de333471d6834f91ed5842e0c5850e0dca07a",
+        "bundle_sha256": "108c72f796726c858a3932136913767831198458da64f8cbd6bd32176b8412ef"
+      }
+    }
+  },
+  "lifecycle_independence": {
+    "key_lifecycle_independent": true,
+    "translation_lifecycle_independent": true,
+    "source_approval_bleed_to_targets": false,
+    "target_translations_null": true,
+    "target_status_not_translated": true
+  },
+  "translation_memory": {
+    "total_segments": 509,
+    "scope": "GLOBAL_UI_ONLY",
+    "researcher_content_segments": 0,
+    "runtime_parameter_segments": 0,
+    "require_semantic_context_match": true,
+    "unapproved_treated_as_approved": false
+  },
+  "researcher_content_segregation": {
+    "catalog_file": "translation-store/researcher-content/catalog.json",
+    "total_segregated_keys": 80,
+    "architecture_document": "translation-store/researcher-content/README.md",
+    "leakage_into_global_ui_bundles": 0
+  },
+  "source_hash_parity": {
+    "total_bundle_records_checked": 2545,
+    "researcher_content_records_checked": 80,
+    "hash_mismatches": 0,
+    "missing_keys": 0,
+    "extra_keys": 0,
+    "parity_rate": "100.0%"
+  },
+  "platform_repository_safety": {
+    "ios_repo_modified": false,
+    "android_repo_modified": false,
+    "firebase_connected": false,
+    "remote_push_attempted": false
+  }
+}

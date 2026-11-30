@@ -1,0 +1,97 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ethos.pcg.com/schemas/translation-assignment.schema.json",
+  "title": "EthOS Translation Assignment Schema",
+  "description": "Defines translator and reviewer task assignments across locales and modules for human translation governance",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "total_assignments",
+    "assignments"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": ["1.0.0"]
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "total_assignments": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "assignments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/AssignmentRecord"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "AssignmentRecord": {
+      "type": "object",
+      "required": [
+        "assignment_id",
+        "assignee_id",
+        "assignee_name",
+        "role",
+        "locale",
+        "assigned_modules",
+        "status",
+        "assigned_by",
+        "assigned_at"
+      ],
+      "properties": {
+        "assignment_id": {
+          "type": "string",
+          "pattern": "^asn-[a-z0-9_-]+$"
+        },
+        "assignee_id": {
+          "type": "string"
+        },
+        "assignee_name": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string",
+          "enum": ["translator", "reviewer", "administrator"]
+        },
+        "locale": {
+          "type": "string",
+          "pattern": "^[a-z]{2}(-[A-Z]{2}|-[A-Za-z0-9]+)?$"
+        },
+        "assigned_modules": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "assigned_keys_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "completed", "paused", "reassigned"]
+        },
+        "assigned_by": {
+          "type": "string"
+        },
+        "assigned_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "due_at": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        },
+        "notes": {
+          "type": ["string", "null"]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

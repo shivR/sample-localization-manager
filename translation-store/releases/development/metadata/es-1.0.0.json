@@ -1,36 +1,36 @@
 {
   "schema_version": "1.0.0",
-  "release_id": "rel-development-es-1.0.0-20261116111730",
+  "release_id": "rel-development-es-1.0.0-20261129065639",
   "environment": "development",
   "locale": "es",
   "version": "1.0.0",
   "bundle_path": "localization/locales/es/1.0.0/bundle.json",
-  "bundle_checksum": "dd5b94d551824158d78957e2416c9f9c9a6cfad7c7403e24ca2a1ab3da11ce3e",
-  "payload_hash": "82232649148bbed3b3a57664867a9f74fa99a031a4d6b8ac591b540b722491df",
+  "bundle_checksum": "66fb99e83fe4177ba384d9fc0d43e24e90ea0e8e34dcf84c045f226fcac2f35c",
+  "payload_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
   "source_catalog_version": "1.0.0",
-  "source_catalog_sha256": "f008949229e8c2ff7f663f618bb5fd32b9cd55e43e7159334c0fce0d3c355ec0",
+  "source_catalog_sha256": "0ca9cc52f5deffe1e8691165b1bc6bebef48e2fcef365f0fc9ea4a2c2eb9c3f1",
   "status": "PUBLISHED",
   "coverage": {
-    "total_catalog_keys": 19,
-    "approved_keys_count": 18,
-    "coverage_percent": 94.7,
+    "total_catalog_keys": 511,
+    "approved_keys_count": 0,
+    "coverage_percent": 0.0,
     "is_complete": false
   },
-  "created_at": "2026-11-16T11:17:30Z",
-  "published_at": "2026-11-16T11:17:30Z",
+  "created_at": "2026-11-29T06:56:39Z",
+  "published_at": "2026-11-29T06:56:39Z",
   "publisher": {
-    "id": "sample_publisher",
+    "id": "ci_publisher",
     "role": "ci_publisher"
   },
   "verification": {
-    "verified_at": "2026-11-16T11:17:30Z",
+    "verified_at": "2026-11-29T06:56:39Z",
     "checksum_matched": true,
     "read_back_verified": true,
     "schema_valid": true,
-    "read_back_size_bytes": 2172
+    "read_back_size_bytes": 901
   },
   "changelog": [
-    "Release of es v1.0.0 to development",
-    "Coverage: 18/19 keys (94.7%)"
+    "Automated release of es v1.0.0 to development",
+    "Coverage: 0/511 keys (0.0%)"
   ]
 }
